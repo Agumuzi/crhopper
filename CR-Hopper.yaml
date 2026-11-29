@@ -6,6 +6,22 @@ log-level: warning
 ipv6: false
 
 proxies:
+  - name: "🇬🇧GB-189M-[043653/c2964e]"
+    type: "vless"
+    server: "nl-pool-rw-04.hpdata.click"
+    port: 443
+    uuid: "12755d63-ea77-4c60-ad26-0d83ae7a2fed"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "wargaming.net"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "8O5GUxAy3ZldRJKKW6WirDwVYZNGY7ZS4b1sMeE8OSw"
+      short-id: "7df9182c9163d8f3"
+    network: "tcp"
+
   - name: "🇱🇺LU-182M-[0b8fe1/120b05]"
     type: "vless"
     server: "5.252.26.141"
@@ -557,6 +573,7 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
+      - "🇬🇧GB-189M-[043653/c2964e]"
       - "🇱🇺LU-182M-[0b8fe1/120b05]"
       - "🇳🇱NL-341M-[0fd5a7/80f00c]"
       - "🇩🇪DE-191M-[18d8b2/3b5da0]"
