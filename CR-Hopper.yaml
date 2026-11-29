@@ -6,7 +6,7 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇱🇺LU-208M-[0b8fe1/120b05]"
+  - name: "🇱🇺LU-182M-[0b8fe1/120b05]"
     type: "vless"
     server: "5.252.26.141"
     port: 443
@@ -21,6 +21,18 @@ proxies:
       public-key: "HuZZ87NzDQOGG3y3uvvEI-CVssXarfLE1x52DR2gNDU"
       short-id: "47627d90f0ae48eb"
     network: "tcp"
+
+  - name: "🇳🇱NL-341M-[0fd5a7/80f00c]"
+    type: "vless"
+    server: "160.5.217.204"
+    port: 80
+    uuid: "ecf6424f-b280-46c9-8522-08c814b3fb69"
+    udp: true
+    encryption: "none"
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
 
   - name: "🇩🇪DE-191M-[18d8b2/3b5da0]"
     type: "vless"
@@ -85,7 +97,7 @@ proxies:
       headers:
         Host: "sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev"
 
-  - name: "🇩🇪DE-232M-[264462/d7eeb8]"
+  - name: "🇩🇪DE-59M-[264462/d7eeb8]"
     type: "vless"
     server: "fra2-pool-rw.hpdata.click"
     port: 443
@@ -101,7 +113,7 @@ proxies:
       short-id: "d5edb85fa182f3c1"
     network: "tcp"
 
-  - name: "🇺🇸US-174M-[2b427d/ed9209]"
+  - name: "🇬🇧GB-159M-[2b427d/ed9209]"
     type: "vless"
     server: "141.193.213.20"
     port: 443
@@ -117,7 +129,7 @@ proxies:
       headers:
         Host: "Xs4wFIh1T8kV6w64DFX1aEEeA-Fx2.kAmran-25.WOrkErS.dev"
 
-  - name: "🇸🇦SA-70M-[2caf2d/ce019c]"
+  - name: "🇸🇦SA-49M-[2caf2d/ce019c]"
     type: "vless"
     server: "platform128.golnamakcert.top"
     port: 80
@@ -243,7 +255,7 @@ proxies:
       short-id: ""
     network: "tcp"
 
-  - name: "🇺🇸US-174M-[79dd91/f69204]"
+  - name: "🇺🇸US-90M-[79dd91/f69204]"
     type: "vless"
     server: "e293c7t.us3.h1clayd.click"
     port: 443
@@ -307,6 +319,22 @@ proxies:
       headers:
         Host: "1fckUssrNb.2eudh6Nc7l.workErs.deV"
 
+  - name: "🇺🇸US-31M-[9b89f4/6977a8]"
+    type: "vless"
+    server: "176.126.122.236"
+    port: 443
+    uuid: "431926d1-2d09-4952-a8cc-7e1927ffda1c"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "cdn2.worldoftanks.com"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4"
+      short-id: ""
+    network: "tcp"
+
   - name: "🇷🇺RU-251M-[bb6899/dce762]"
     type: "vless"
     server: "104.16.205.122"
@@ -369,6 +397,22 @@ proxies:
       public-key: "fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o"
       short-id: "99d2b87fbd"
     network: "tcp"
+
+  - name: "🇺🇸US-162M-[cc5007/95c041]"
+    type: "vless"
+    server: "151.101.193.242"
+    port: 443
+    uuid: "4612b62d-3bc7-4a12-9957-eda9797ddee6"
+    udp: true
+    encryption: "none"
+    servername: "barbered-mattocks.video-streams.org"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "barbered-mattocks.video-streams.org"
 
   - name: "🇳🇱NL-430M-[d53e57/75399a]"
     type: "vless"
@@ -440,7 +484,7 @@ proxies:
         max-connections: "3"
       x-padding-bytes: "100-500"
 
-  - name: "🇩🇪DE-164M-[edb5d6/83058e]"
+  - name: "🇩🇪DE-198M-[edb5d6/83058e]"
     type: "vless"
     server: "213.156.159.89"
     port: 443
@@ -456,7 +500,7 @@ proxies:
       short-id: "d5edb85fa182f3c1"
     network: "tcp"
 
-  - name: "🇵🇱PL-172M-[f1b0ee/bef375]"
+  - name: "🇵🇱PL-159M-[f1b0ee/bef375]"
     type: "vless"
     server: "85.234.79.18"
     port: 443
@@ -488,7 +532,7 @@ proxies:
       short-id: ""
     network: "tcp"
 
-  - name: "🇵🇱PL-183M-[fdfe71/61bcae]"
+  - name: "🇵🇱PL-142M-[fdfe71/61bcae]"
     type: "vless"
     server: "pl2r-a.hpdata.click"
     port: 443
@@ -513,14 +557,15 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
-      - "🇱🇺LU-208M-[0b8fe1/120b05]"
+      - "🇱🇺LU-182M-[0b8fe1/120b05]"
+      - "🇳🇱NL-341M-[0fd5a7/80f00c]"
       - "🇩🇪DE-191M-[18d8b2/3b5da0]"
       - "🇩🇪DE-200M-[1bada5/b0fef4]"
       - "🇩🇪DE-143M-[1e921e/87efac]"
       - "🇷🇺RU-266M-[2498ef/a8d0cc]"
-      - "🇩🇪DE-232M-[264462/d7eeb8]"
-      - "🇺🇸US-174M-[2b427d/ed9209]"
-      - "🇸🇦SA-70M-[2caf2d/ce019c]"
+      - "🇩🇪DE-59M-[264462/d7eeb8]"
+      - "🇬🇧GB-159M-[2b427d/ed9209]"
+      - "🇸🇦SA-49M-[2caf2d/ce019c]"
       - "🌐XX-49M-[37d62a/bc3193]"
       - "🇩🇪DE-362M-[3a32bb/89e7df]"
       - "🇺🇸US-137M-[47592b/1051c2]"
@@ -529,22 +574,24 @@ proxy-groups:
       - "🇩🇪DE-294M-[574a05/85c736]"
       - "🇪🇪EE-24M-[5f2183/c2fe04]"
       - "🇵🇱PL-45M-[63d43b/bb4df1]"
-      - "🇺🇸US-174M-[79dd91/f69204]"
+      - "🇺🇸US-90M-[79dd91/f69204]"
       - "🇬🇧GB-350M-[7d9d91/788a92]"
       - "🇮🇹IT-508M-[98d505/7e3185]"
       - "🇩🇪DE-346M-[9aca05/684536]"
+      - "🇺🇸US-31M-[9b89f4/6977a8]"
       - "🇷🇺RU-251M-[bb6899/dce762]"
       - "🇩🇪DE-285M-[bc744a/4e0dc8]"
       - "🇫🇮FI-169M-[c1b083/da4b55]"
       - "🇺🇸US-149M-[cbedd3/95f361]"
+      - "🇺🇸US-162M-[cc5007/95c041]"
       - "🇳🇱NL-430M-[d53e57/75399a]"
       - "🇷🇺RU-341M-[dd6ad7/865037]"
       - "🇫🇮FI-197M-[de3876/e7369b]"
       - "🇩🇪DE-115M-[eb2f67/dcb51a]"
-      - "🇩🇪DE-164M-[edb5d6/83058e]"
-      - "🇵🇱PL-172M-[f1b0ee/bef375]"
+      - "🇩🇪DE-198M-[edb5d6/83058e]"
+      - "🇵🇱PL-159M-[f1b0ee/bef375]"
       - "🇪🇸ES-178M-[fd2298/b15a6f]"
-      - "🇵🇱PL-183M-[fdfe71/61bcae]"
+      - "🇵🇱PL-142M-[fdfe71/61bcae]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
