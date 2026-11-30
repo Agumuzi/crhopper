@@ -6,7 +6,103 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇫🇷FR-179M-[52dd10/85f6e2]"
+  - name: "🇩🇪DE-177M-[18d8b2/3b5da0]"
+    type: "vless"
+    server: "213.145.87.240"
+    port: 443
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
+    udp: true
+    encryption: "none"
+    servername: "vip.freevpn.cloudns.biz"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/0bb8b560-b056-4245-8b9d-231a0a78c54b?ed=2048"
+      headers:
+        Host: "vip.freevpn.cloudns.biz"
+
+  - name: "🇩🇪DE-54M-[1e921e/87efac]"
+    type: "vless"
+    server: "82.139.238.73"
+    port: 443
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
+    udp: true
+    encryption: "none"
+    servername: "vip.freevpn.cloudns.biz"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/0bb8b560-b056-4245-8b9d-231a0a78c54b?ed=2048"
+      headers:
+        Host: "vip.freevpn.cloudns.biz"
+
+  - name: "🇷🇺RU-289M-[2498ef/a8d0cc]"
+    type: "vless"
+    server: "104.17.138.140"
+    port: 8443
+    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
+    udp: true
+    encryption: "none"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev"
+
+  - name: "🇺🇸US-185M-[2b427d/ed9209]"
+    type: "vless"
+    server: "141.193.213.20"
+    port: 443
+    uuid: "bcf71851-bbd9-4e6b-b2bf-6b6cb404fd16"
+    udp: true
+    encryption: "none"
+    servername: "Xs4wFIh1T8kV6w64DFX1aEEeA-Fx2.kAmran-25.WOrkErS.dev"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/vl/Kj8JyfMWURXjFWAQilQP4wXCAMy"
+      headers:
+        Host: "Xs4wFIh1T8kV6w64DFX1aEEeA-Fx2.kAmran-25.WOrkErS.dev"
+
+  - name: "🌐XX-39M-[37d62a/bc3193]"
+    type: "trojan"
+    server: "94.43.238.112"
+    port: 2053
+    password: "zhs000666"
+    udp: true
+    sni: "666-4sd.pages.dev"
+    skip-cert-verify: true
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560&proxyip=ts.hpc.tw"
+      headers:
+        Host: "666-4sd.pages.dev"
+
+  - name: "🇫🇷FR-223M-[4d09a2/dc8ade]"
+    type: "vless"
+    server: "178.104.77.229"
+    port: 8443
+    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    udp: true
+    encryption: "none"
+    packet-encoding: "xudp"
+    servername: "senflarelink-node-m3bfbn.pages.dev"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "senflarelink-node-m3bfbn.pages.dev"
+      max-early-data: 2560
+      early-data-header-name: "Sec-WebSocket-Protocol"
+
+  - name: "🇫🇷FR-263M-[52dd10/85f6e2]"
     type: "vless"
     server: "62.210.70.194"
     port: 37783
@@ -23,6 +119,120 @@ proxies:
     xhttp-opts:
       path: "/OCrp5Ajs"
 
+  - name: "🇺🇸US-196M-[79dd91/f69204]"
+    type: "vless"
+    server: "e293c7t.us3.h1clayd.click"
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "e293c7t.us3.h1clayd.click"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w"
+      short-id: "449f801b009f33f4"
+    network: "tcp"
+
+  - name: "🌐XX-277M-[9aca05/684536]"
+    type: "vless"
+    server: "94.247.142.1"
+    port: 443
+    uuid: "0a5df297-511f-411f-91a4-b7c86caec831"
+    udp: true
+    encryption: "none"
+    servername: "1fckUssrNb.2eudh6Nc7l.workErs.deV"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "1fckUssrNb.2eudh6Nc7l.workErs.deV"
+
+  - name: "🇳🇱NL-147M-[9efcea/17924f]"
+    type: "vless"
+    server: "185.117.0.42"
+    port: 4945
+    uuid: "2346c67d-698a-1830-8cc4-8b1aa4beefc9"
+    udp: true
+    encryption: "mlkem768x25519plus.random.0rtt.d5OanXeW89pFwnJGBIpiROt6zxO_bwFaoTM-_cca9ScNbaJLIJHPwRkd51E3a3rJXnhKaIOmVANTaneyo-eSPgcTckYaFOUVfqNl-SW5jyKvtJhudLC8njUC5ZvIr0Q-F1mvYvh6zFRnIypJoYi3NNJwLtKh8UKSMSUHdGgcMoZ9ZnN3uSSzLsS2tbeihGZKMJwNnABTCTqMefgSw3i36flIwQGqJXEznzuZl_xM5vpbEzXPZGiEPTxM7ZEbWZoAGmjKgdVK1EEPgyWmvBJ5SYUmYykRpGG_wlIxHqlR-cO45TUkPMcAQvYoRjR9uNFIj-TLTnUetmSvY6Ar0tkPnWYATwNJ27s5XfImf6JquOMtGyNMYRNZc3lApbqrzewmK7Eifkdc0AsZ7DOV0weDYUqFwcoo-MRWU-I9lLPPC-uSuyxEk7RdcbyZm_uG_Ws-JEmBMsMiqJAmcyuMq2yHqStJ1ddXJdtZPSalOSZ1YYiohfaB0rEcR3ZFETF5ZymIwExeKMOAIVN7z6SpVyO_jiXLU1oSUcxPAkytgLrLmcvLhyuU1rOvuJki9OugSLu_y0AxsSO5NuZi6xZql2Fpv4J35XqeEumnDLA9Y-HLYgh3fRmYIyAWcrEZvzSNXciUOQqTdYhz3-UJYStLWRwDelpcHPIe3lMK_WuBauGAGsh5OliQqHxCq1NZmrVwxjQP14szdYKGDnZKBYVn3dGmvtjCEgGmosovtbs6ctQ-ceK2gnZ6XorLH3GmlnlihuME4WO8GHduv0QgiLZdX5e2cSC7eSEmDslvJRxnblp5cymV6UQgtHTN8JOK36NWwqNMJgVOGDY0cyEERfM57cOx4aIpFKuUc4mN-pgEb6qU9WgH0ZtF9OmFodWt2bSwqWwx4sBFPsWsCfbJD1w7tyg-0iMD1UvGYhWQDOMcAOuy4gqjy5EmkeZHdnMzBIptFbAy00qljNgQsjYDwPdKo9YtoFC2dzEhPKWx6WemIAscqlVsI8Zk2zBnZVxIjZYX_Oy5XauVuxhas-oL-SMPdYB1Dyc7mgx1TfU-jLxjt-IfAbM9omY-YmNiIGxpJSlIMReeo-fO5btMIytCBPUf-GxIv7dThKTPC3laVFV_LBqgtLh80iCuYBY5fBYZDziDHwVLtKaeiJwOqKe-R5B7Cna2BQKdE8uevfgT3EBa2SVZm4p6LytsDVGr7VAZS7uWl5uPwwS-piBRb0wnd1q0cuZGxaWFu4p7nZFe9yZcP3YJH8uf-2hU24Z6UTia5ShRtQxLHZUWuXwskeYBeXbGm9lA_0UIPTaT8huYVDR0RiE5QNaoqjU5DleL1AS8XFmuYRUAB3G1NCDFTJOD2JKYDYCxKBZ_w8aK04NbwzGBgIwimvMLc2jHjfgy0pnN8qyWIVsie8cE5-cZXwgr1JgmglQPPtxi0ntKQlg0rZEjiCbC74B61jJ7HBd7uipsoKtTv0w8FRavN9etMPpaihkk5YGivZVAPlM5sBjPU4wHEogTXTcrZrwW_zRdWdK8rNWn5tC3rpcrWZ-P32giUN4NgXza8IfrryEmxGHRTi65DerTKlE"
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      v2ray-http-upgrade: true
+
+  - name: "🇺🇸US-172M-[a46296/182cbc]"
+    type: "vless"
+    server: "45.89.105.218"
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "e293c7t.us3.h1clayd.click"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w"
+      short-id: "449f801b009f33f4"
+    network: "tcp"
+
+  - name: "🇷🇺RU-200M-[bb6899/dce762]"
+    type: "vless"
+    server: "104.16.205.122"
+    port: 2087
+    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
+    udp: true
+    encryption: "none"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev"
+
+  - name: "🇷🇺RU-186M-[dd6ad7/b66583]"
+    type: "vless"
+    server: "103.116.7.10"
+    port: 2053
+    uuid: "50414e45-4c5f-5a45-5553-9c45f3fee7fb"
+    udp: true
+    encryption: "none"
+    servername: "dzzxiyeku44s.mahdihonarvar5.workers.dev"
+    client-fingerprint: "unsafe"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/stream/PANEL_ZEUS/9c45f3fee7fb"
+      headers:
+        Host: "dzzxiyeku44s.mahdihonarvar5.workers.dev"
+
+  - name: "🇩🇪DE-131M-[eb2f67/dcb51a]"
+    type: "vless"
+    server: "r4.pythonmakemigreat.wiki"
+    port: 8443
+    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
+    udp: true
+    encryption: "none"
+    packet-encoding: "xudp"
+    servername: "assets.study.golangwikito.cfd"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI"
+      short-id: "40a4b9403abe554c"
+    network: "xhttp"
+    xhttp-opts:
+      path: "/"
+      mode: "packet-up"
+      reuse-settings:
+        max-connections: "3"
+      x-padding-bytes: "100-500"
+
 proxy-groups:
   - name: "GLOBAL"
     type: select
@@ -32,7 +242,20 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
-      - "🇫🇷FR-179M-[52dd10/85f6e2]"
+      - "🇩🇪DE-177M-[18d8b2/3b5da0]"
+      - "🇩🇪DE-54M-[1e921e/87efac]"
+      - "🇷🇺RU-289M-[2498ef/a8d0cc]"
+      - "🇺🇸US-185M-[2b427d/ed9209]"
+      - "🌐XX-39M-[37d62a/bc3193]"
+      - "🇫🇷FR-223M-[4d09a2/dc8ade]"
+      - "🇫🇷FR-263M-[52dd10/85f6e2]"
+      - "🇺🇸US-196M-[79dd91/f69204]"
+      - "🌐XX-277M-[9aca05/684536]"
+      - "🇳🇱NL-147M-[9efcea/17924f]"
+      - "🇺🇸US-172M-[a46296/182cbc]"
+      - "🇷🇺RU-200M-[bb6899/dce762]"
+      - "🇷🇺RU-186M-[dd6ad7/b66583]"
+      - "🇩🇪DE-131M-[eb2f67/dcb51a]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
