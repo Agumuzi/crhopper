@@ -100,6 +100,22 @@ proxies:
       short-id: "6fddab1e1e358290"
     network: "tcp"
 
+  - name: "🇩🇪DE-273M-[16e14f/2f84c0]"
+    type: "vless"
+    server: "de2-gvky6v.vpvr4ib84nuv6hdkt.ru"
+    port: 3430
+    uuid: "6f1ac2ee-4382-4869-9049-1a07e3bdc3dd"
+    udp: true
+    encryption: "none"
+    servername: "de2-gvky6v.vpvr4ib84nuv6hdkt.ru"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+    tls: true
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
+
   - name: "🇩🇪DE-236M-[18d8b2/3b5da0]"
     type: "vless"
     server: "213.145.87.240"
@@ -839,6 +855,15 @@ proxies:
       short-id: "a67894cec8a930c4"
     network: "tcp"
 
+  - name: "🇸🇬SG-92M-[d4ebf9/f4ac69]"
+    type: "hysteria2"
+    server: "217.116.172.94"
+    port: 39003
+    password: "94262efe-135e-4b79-ba5a-bd8ba221e47c"
+    udp: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
+
   - name: "🇳🇱NL-248M-[da03ac/4ae44e]"
     type: "vless"
     server: "46.243.234.85"
@@ -855,7 +880,7 @@ proxies:
       short-id: "4c2f8435d7555b76"
     network: "tcp"
 
-  - name: "🇳🇱NL-446M-[da126b/836669]"
+  - name: "🇳🇱NL-286M-[da126b/836669]"
     type: "hysteria2"
     server: "153.52.144.31"
     port: 443
@@ -1082,6 +1107,7 @@ proxy-groups:
       - "🇫🇮FI-62M-[0fc528/0ead2c]"
       - "🇫🇷FR-439M-[108092/692198]"
       - "🇫🇮FI-292M-[16e090/1fa324]"
+      - "🇩🇪DE-273M-[16e14f/2f84c0]"
       - "🇩🇪DE-236M-[18d8b2/3b5da0]"
       - "🇳🇱NL-221M-[1bb554/b1c70c]"
       - "🇳🇱NL-129M-[1d437b/9b9c16]"
@@ -1129,8 +1155,9 @@ proxy-groups:
       - "🇨🇭CH-22M-[d04f75/0fe5bd]"
       - "🇳🇱NL-239M-[d0bdc9/371674]"
       - "🇵🇱PL-380M-[d1abd9/835935]"
+      - "🇸🇬SG-92M-[d4ebf9/f4ac69]"
       - "🇳🇱NL-248M-[da03ac/4ae44e]"
-      - "🇳🇱NL-446M-[da126b/836669]"
+      - "🇳🇱NL-286M-[da126b/836669]"
       - "🇩🇪DE-415M-[dae098/aa2f35]"
       - "🇷🇺RU-186M-[dd6ad7/b66583]"
       - "🇩🇪DE-538M-[de327d/f57223]"
