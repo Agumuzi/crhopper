@@ -877,7 +877,7 @@ proxies:
       short-id: "2f6a8c3e90b2d574"
     network: "tcp"
 
-  - name: "🇺🇸US-148M-[4afcb3/aa040c]"
+  - name: "🇺🇸US-149M-[4afcb3/aa040c]"
     type: "ss"
     server: "47.254.74.103"
     port: 443
@@ -1128,6 +1128,29 @@ proxies:
       public-key: "RH8zY6GSVhUlK6Syor-YAuSEzXHsat_8qjjFU9Bj_Bo"
       short-id: "124d6c010d03e1af"
     network: "tcp"
+
+  - name: "🇦🇹AT-516M-[604f39/0ad642]"
+    type: "vless"
+    server: "67.159.11.170"
+    port: 443
+    uuid: "82411ea4-94e5-4ff3-88b3-6ae28a3c8e23"
+    udp: true
+    encryption: "none"
+    servername: "atw-1.avito.business"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/api/v2/upload/8a3f1c5be24d2854"
+      mode: "stream-one"
+      no-grpc-header: false
+      reuse-settings:
+        h-keep-alive-period: 45
+        h-max-request-times: "1200-1800"
+        h-max-reusable-secs: "3600-6000"
+        max-connections: "2"
 
   - name: "🇭🇰HK-34M-[6084f2/b7d850]"
     type: "hysteria2"
@@ -1545,6 +1568,22 @@ proxies:
     sni: "6a134ba3-tpneo0-txkkcl-1fli7.hk3.hyhuawei.com"
     skip-cert-verify: true
 
+  - name: "🇵🇱PL-29M-[7f6b21/25fbf8]"
+    type: "vless"
+    server: "94.183.209.48"
+    port: 443
+    uuid: "89a4df1a-9b59-42e9-8dea-f859b0161d29"
+    udp: true
+    encryption: "none"
+    servername: "site1.codyplus.app"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/uploadfiles/"
+      host: "site1.codyplus.app"
+      mode: "stream-one"
+
   - name: "🇰🇿KZ-45M-[804da9/5f9501]"
     type: "hysteria2"
     server: "94.198.220.229"
@@ -1698,6 +1737,20 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "a1dee2fa589c"
+
+  - name: "🇰🇿KZ-73M-[9218cd/c4b7a7]"
+    type: "vless"
+    server: "93.152.217.175"
+    port: 443
+    uuid: "8aabd8e1-b0e5-0002-809e-7d9976ba0caa"
+    udp: true
+    encryption: "none"
+    servername: "insightfailover.ratethatrestaurant.org"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/media/ws/"
 
   - name: "🇫🇷FR-276M-[93e4d1/aaf08b]"
     type: "vless"
@@ -3288,7 +3341,7 @@ proxy-groups:
       - "🇳🇱NL-52M-[47d442/470f48]"
       - "🇭🇰HK-30M-[47de92/e4bb4c]"
       - "🌐XX-435M-[493b19/00c28e]"
-      - "🇺🇸US-148M-[4afcb3/aa040c]"
+      - "🇺🇸US-149M-[4afcb3/aa040c]"
       - "🇸🇪SE-407M-[4cfc17/d0b190]"
       - "🇩🇪DE-426M-[4d09a2/048a5b]"
       - "🇳🇱NL-459M-[4ee537/fda22f]"
@@ -3307,6 +3360,7 @@ proxy-groups:
       - "🇳🇱NL-116M-[5cddd8/b9be57]"
       - "🇺🇸US-113M-[5d0ebb/47c40a]"
       - "🇺🇸US-52M-[602591/e1c130]"
+      - "🇦🇹AT-516M-[604f39/0ad642]"
       - "🇭🇰HK-34M-[6084f2/b7d850]"
       - "🇨🇭CH-44M-[637923/262091]"
       - "🇵🇱PL-241M-[63d43b/bb4df1]"
@@ -3338,6 +3392,7 @@ proxy-groups:
       - "🇭🇰HK-47M-[7b1c3b/a55c91]"
       - "🇬🇧GB-424M-[7d9d91/788a92]"
       - "🇭🇰HK-22M-[7ed0b3/4e9c25]"
+      - "🇵🇱PL-29M-[7f6b21/25fbf8]"
       - "🇰🇿KZ-45M-[804da9/5f9501]"
       - "🇫🇷FR-276M-[80e35f/38c0c9]"
       - "🇭🇰HK-36M-[828025/bb6bc4]"
@@ -3348,6 +3403,7 @@ proxy-groups:
       - "🇱🇹LT-55M-[8caf72/4dfb48]"
       - "🇬🇧GB-277M-[8cda53/5cdae9]"
       - "🇺🇸US-68M-[8fc366/a57b32]"
+      - "🇰🇿KZ-73M-[9218cd/c4b7a7]"
       - "🇫🇷FR-276M-[93e4d1/aaf08b]"
       - "🇺🇸US-25M-[9607fa/a43672]"
       - "🇳🇱NL-312M-[96412e/a218fc]"
