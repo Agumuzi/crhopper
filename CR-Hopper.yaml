@@ -984,6 +984,25 @@ proxies:
     grpc-opts:
       grpc-service-name: "cdnsync.v2.Transfer"
 
+  - name: "🇷🇺RU-185M-[6ab521/8d319c]"
+    type: "vless"
+    server: "171.22.138.6"
+    port: 8413
+    uuid: "fb721937-6284-0009-9cbd-c3ba2cb66b4a"
+    udp: true
+    encryption: "none"
+    servername: "171-22-138-6.sslip.io"
+    client-fingerprint: "firefox"
+    alpn:
+      - "http/1.1"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/dn/upgrade"
+      headers:
+        Host: "171-22-138-6.sslip.io"
+      v2ray-http-upgrade: true
+
   - name: "🇳🇱NL-395M-[6b00b4/4b7700]"
     type: "vless"
     server: "31.77.13.245"
@@ -2258,6 +2277,7 @@ proxy-groups:
       - "🇨🇭CH-131M-[685211/822834]"
       - "🇭🇰HK-44M-[687e38/9687ef]"
       - "🇳🇱NL-377M-[6883c2/f4154f]"
+      - "🇷🇺RU-185M-[6ab521/8d319c]"
       - "🇳🇱NL-395M-[6b00b4/4b7700]"
       - "🇳🇱NL-66M-[6beeab/889841]"
       - "🇸🇪SE-57M-[6c2bc8/68eda4]"
