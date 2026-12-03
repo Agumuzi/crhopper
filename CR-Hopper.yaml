@@ -92,7 +92,7 @@ proxies:
     sni: "eaadc64b-tpneo0-tpw4i4-1pckg.hk3.hyhuawei.com"
     skip-cert-verify: true
 
-  - name: "🇺🇸US-131M-[1b3073/1c10dd]"
+  - name: "🇺🇸US-176M-[1b3073/1c10dd]"
     type: "hysteria2"
     server: "144.34.151.116"
     port: 8443
@@ -908,6 +908,24 @@ proxies:
     grpc-opts:
       grpc-service-name: "8cafe89a2a70"
 
+  - name: "🇳🇱NL-277M-[c2a320/0c0c95]"
+    type: "vless"
+    server: "50.7.122.246"
+    port: 8443
+    uuid: "7b65c3fe-8afa-4e97-9d7f-bad90a585289"
+    udp: true
+    encryption: "none"
+    servername: "iadcbwhmj.psiswldqkbkd.bid"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/"
+      mode: "stream-up"
+
   - name: "🇭🇰HK-89M-[c5e88d/27cde7]"
     type: "hysteria2"
     server: "a51e1808-tpneo0-tpda83-1lkbs.hk3.hyhuawei.com"
@@ -1138,7 +1156,7 @@ proxies:
       short-id: ""
     network: "tcp"
 
-  - name: "🇺🇸US-67M-[f2de7c/a32f4a]"
+  - name: "🇺🇸US-74M-[f2de7c/a32f4a]"
     type: "hysteria2"
     server: "185.180.18.95"
     port: 18443
@@ -1242,7 +1260,7 @@ proxy-groups:
       - "🇭🇰HK-29M-[0f1ef0/971ef5]"
       - "🇭🇰HK-25M-[1a6b03/12a498]"
       - "🇭🇰HK-104M-[1a6b03/2181e0]"
-      - "🇺🇸US-131M-[1b3073/1c10dd]"
+      - "🇺🇸US-176M-[1b3073/1c10dd]"
       - "🇭🇰HK-59M-[1beaae/73cc26]"
       - "🇭🇰HK-45M-[247e98/2d0644]"
       - "🇭🇰HK-24M-[268303/d535a7]"
@@ -1313,6 +1331,7 @@ proxy-groups:
       - "🇭🇰HK-20M-[c056d6/40695d]"
       - "🇭🇰HK-74M-[c100df/43afdc]"
       - "🇳🇱NL-28M-[c11f0c/1ec307]"
+      - "🇳🇱NL-277M-[c2a320/0c0c95]"
       - "🇭🇰HK-89M-[c5e88d/27cde7]"
       - "🇭🇰HK-39M-[c63201/12f007]"
       - "🇪🇪EE-167M-[c85683/d1c26d]"
@@ -1336,7 +1355,7 @@ proxy-groups:
       - "🇵🇱PL-260M-[ed2ad2/d3556a]"
       - "🇭🇰HK-56M-[ee2b55/7a7c7e]"
       - "🇩🇪DE-262M-[f2af86/27aacc]"
-      - "🇺🇸US-67M-[f2de7c/a32f4a]"
+      - "🇺🇸US-74M-[f2de7c/a32f4a]"
       - "🇭🇰HK-22M-[f74c04/9c8648]"
       - "🇪🇪EE-116M-[f76fe9/bd6808]"
       - "🇭🇰HK-102M-[fa58ba/23902e]"
