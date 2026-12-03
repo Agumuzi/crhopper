@@ -92,6 +92,14 @@ proxies:
     sni: "eaadc64b-tpneo0-tpw4i4-1pckg.hk3.hyhuawei.com"
     skip-cert-verify: true
 
+  - name: "🇺🇸US-131M-[1b3073/1c10dd]"
+    type: "hysteria2"
+    server: "144.34.151.116"
+    port: 8443
+    password: "WwoVPdcJTkVjpAGwDMXG6F"
+    udp: true
+    sni: "144.34.151.116.nip.io"
+
   - name: "🇭🇰HK-59M-[1beaae/73cc26]"
     type: "hysteria2"
     server: "d86b403e-tpneo0-tyn7s3-1q3dm.hk3.hyhuawei.com"
@@ -401,6 +409,22 @@ proxies:
     sni: "610dd534-tpneo0-u2e9xs-2b2n.hk3.hyhuawei.com"
     skip-cert-verify: true
 
+  - name: "🇦🇱AL-60M-[54bd8c/08620e]"
+    type: "vless"
+    server: "lineal1.linespan.stream"
+    port: 443
+    uuid: "0bb4e02a-50c5-415b-ba15-3fbbe2f95893"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "lineal1.linespan.stream"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "bWDkTeV8-2yczIsQZrwYfRj9CzCFQ2C3l3AO7kBFpGM"
+      short-id: "722ebb7adf0cd048"
+    network: "tcp"
+
   - name: "🇳🇱NL-26M-[569241/5d1ede]"
     type: "vless"
     server: "6576a2x.nl28.h1clayd.shop"
@@ -695,6 +719,14 @@ proxies:
     udp: true
     sni: "2aaf7d84-tpneo0-tw661e-1isea.hk3.hyhuawei.com"
     skip-cert-verify: true
+
+  - name: "🇩🇪DE-80M-[9f19df/0ccfac]"
+    type: "ss"
+    server: "e5.cover20.ir"
+    port: 31973
+    cipher: "chacha20-ietf-poly1305"
+    password: "areVfJNC08Zgoqzs/8TVbqJZdim07cbw0WDj+Fy4ays="
+    udp: true
 
   - name: "🇭🇰HK-28M-[a005b1/8b4846]"
     type: "hysteria2"
@@ -1106,6 +1138,14 @@ proxies:
       short-id: ""
     network: "tcp"
 
+  - name: "🇺🇸US-67M-[f2de7c/a32f4a]"
+    type: "hysteria2"
+    server: "185.180.18.95"
+    port: 18443
+    password: "y2eOo5BA-G6amdKYjc7dh7ai"
+    udp: true
+    sni: "131.143.181.81.nip.io"
+
   - name: "🇭🇰HK-22M-[f74c04/9c8648]"
     type: "hysteria2"
     server: "31cde195-tpneo0-trg4wh-z65w.hk3.hyhuawei.com"
@@ -1202,6 +1242,7 @@ proxy-groups:
       - "🇭🇰HK-29M-[0f1ef0/971ef5]"
       - "🇭🇰HK-25M-[1a6b03/12a498]"
       - "🇭🇰HK-104M-[1a6b03/2181e0]"
+      - "🇺🇸US-131M-[1b3073/1c10dd]"
       - "🇭🇰HK-59M-[1beaae/73cc26]"
       - "🇭🇰HK-45M-[247e98/2d0644]"
       - "🇭🇰HK-24M-[268303/d535a7]"
@@ -1228,6 +1269,7 @@ proxy-groups:
       - "🇭🇰HK-90M-[501f11/a18501]"
       - "🇭🇰HK-99M-[502758/155ed7]"
       - "🇭🇰HK-65M-[502758/d16154]"
+      - "🇦🇱AL-60M-[54bd8c/08620e]"
       - "🇳🇱NL-26M-[569241/5d1ede]"
       - "🇭🇰HK-71M-[58b758/32edf8]"
       - "🇭🇰HK-40M-[58e707/688c81]"
@@ -1254,6 +1296,7 @@ proxy-groups:
       - "🇭🇰HK-45M-[930d95/bd228e]"
       - "🇩🇪DE-333M-[9aca05/684536]"
       - "🇭🇰HK-57M-[9e1c9b/fe3385]"
+      - "🇩🇪DE-80M-[9f19df/0ccfac]"
       - "🇭🇰HK-28M-[a005b1/8b4846]"
       - "🇭🇰HK-78M-[a005b1/c29be1]"
       - "🇩🇪DE-176M-[a1928b/20cdef]"
@@ -1293,6 +1336,7 @@ proxy-groups:
       - "🇵🇱PL-260M-[ed2ad2/d3556a]"
       - "🇭🇰HK-56M-[ee2b55/7a7c7e]"
       - "🇩🇪DE-262M-[f2af86/27aacc]"
+      - "🇺🇸US-67M-[f2de7c/a32f4a]"
       - "🇭🇰HK-22M-[f74c04/9c8648]"
       - "🇪🇪EE-116M-[f76fe9/bd6808]"
       - "🇭🇰HK-102M-[fa58ba/23902e]"
