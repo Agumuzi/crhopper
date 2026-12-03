@@ -775,6 +775,22 @@ proxies:
       short-id: ""
     network: "tcp"
 
+  - name: "🇳🇱NL-89M-[a438a8/f6955b]"
+    type: "vless"
+    server: "95.129.236.149"
+    port: 443
+    uuid: "774c9b17-929d-464a-bff6-08fa22cc5742"
+    udp: true
+    encryption: "none"
+    servername: "d.nehtar.ru"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357"
+      headers:
+        Host: "d.nehtar.ru"
+
   - name: "🇭🇰HK-37M-[a708fa/ac263a]"
     type: "hysteria2"
     server: "64d3ec36-tpneo0-tw2fdz-1s824.hk3.hyhuawei.com"
@@ -1333,6 +1349,7 @@ proxy-groups:
       - "🇭🇰HK-28M-[a005b1/8b4846]"
       - "🇭🇰HK-78M-[a005b1/c29be1]"
       - "🇩🇪DE-176M-[a1928b/20cdef]"
+      - "🇳🇱NL-89M-[a438a8/f6955b]"
       - "🇭🇰HK-37M-[a708fa/ac263a]"
       - "🇭🇰HK-105M-[acc3e6/5841b1]"
       - "🇭🇰HK-58M-[acc3e6/ad4e56]"
