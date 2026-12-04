@@ -6,6 +6,24 @@ log-level: warning
 ipv6: false
 
 proxies:
+  - name: "🇭🇰HK-38M-[0407bc/909f03]"
+    type: "hysteria2"
+    server: "3c9aeca5-tpp9c0-tq2wks-zn8y.hk3.hyhuawei.com"
+    port: 443
+    password: "44e76f8c-7362-11ec-bb74-f23c9164ca5d"
+    udp: true
+    sni: "3c9aeca5-tpp9c0-tq2wks-zn8y.hk3.hyhuawei.com"
+    skip-cert-verify: true
+
+  - name: "🇭🇰HK-29M-[04f4df/01cb3e]"
+    type: "hysteria2"
+    server: "7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com"
+    port: 443
+    password: "20f87b02-0eaa-11eb-8684-f23c913c8d2b"
+    udp: true
+    sni: "7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com"
+    skip-cert-verify: true
+
   - name: "🇺🇸US-175M-[0b4642/6ec88b]"
     type: "vless"
     server: "159.195.233.11"
@@ -22,7 +40,131 @@ proxies:
       headers:
         Host: "jszzlanand.pages.dev"
 
-  - name: "🇩🇪DE-292M-[9aca05/684536]"
+  - name: "🇩🇪DE-46M-[0fb5d6/a13f24]"
+    type: "vless"
+    server: "www.wjzhx.com"
+    port: 443
+    uuid: "bf9cb7b9-48d8-480a-b391-17b324565b53"
+    udp: true
+    encryption: "mlkem768x25519plus.native.0rtt.iqnXaQPt9c10ZFihvdjnPE3Aw2vRFvgf6igl0KkMJHg"
+    servername: "www.wjzhx.com"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/css"
+      headers:
+        Host: "d1w.ircloud.space"
+
+  - name: "🇭🇰HK-23M-[1beaae/73cc26]"
+    type: "hysteria2"
+    server: "d86b403e-tpneo0-tyn7s3-1q3dm.hk3.hyhuawei.com"
+    port: 443
+    password: "c1785de0-212f-11ef-92aa-f23c9164ca5d"
+    udp: true
+    sni: "d86b403e-tpneo0-tyn7s3-1q3dm.hk3.hyhuawei.com"
+    skip-cert-verify: true
+
+  - name: "🇭🇰HK-26M-[247e98/2d0644]"
+    type: "hysteria2"
+    server: "7fd7c72c-tlsio0-trg4wh-z65w.hk3.hyhuawei.com"
+    port: 443
+    password: "a2313fba-74a6-11ed-a8bf-f23c91cfbbc9"
+    udp: true
+    sni: "7fd7c72c-tlsio0-trg4wh-z65w.hk3.hyhuawei.com"
+
+  - name: "🇩🇪DE-49M-[2d6f96/200f4d]"
+    type: "vless"
+    server: "46.29.251.47"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    encryption: "none"
+    servername: "a8083et.de21.nodegate.club"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM"
+      short-id: "39496c3904d5ab31"
+    network: "tcp"
+
+  - name: "🇭🇰HK-50M-[313936/3e5fca]"
+    type: "hysteria2"
+    server: "dbf9ecf7-tpneo0-unh4sc-xm0q.hk3.hyhuawei.com"
+    port: 443
+    password: "3437f34e-1b77-11eb-8684-f23c913c8d2b"
+    udp: true
+    sni: "dbf9ecf7-tpneo0-unh4sc-xm0q.hk3.hyhuawei.com"
+
+  - name: "🇭🇰HK-21M-[3646a5/5c76ae]"
+    type: "hysteria2"
+    server: "755802e4-tmm5c0-trnd2c-jjv2.hk3.hyhuawei.com"
+    port: 443
+    password: "31676725-b0fd-fed2-c857-2da8ce5a6e4f"
+    udp: true
+    sni: "755802e4-tmm5c0-trnd2c-jjv2.hk3.hyhuawei.com"
+    skip-cert-verify: true
+
+  - name: "🇭🇰HK-25M-[58b758/9d49d8]"
+    type: "hysteria2"
+    server: "e40c3fff-tpneo0-tqqtmn-6gn6.hk3.hyhuawei.com"
+    port: 443
+    password: "c12f73f6-e8c7-11ed-9246-f23c9164ca5d"
+    udp: true
+    sni: "e40c3fff-tpneo0-tqqtmn-6gn6.hk3.hyhuawei.com"
+
+  - name: "🇩🇪DE-61M-[60f38e/92b11c]"
+    type: "vless"
+    server: "api.yppp.net"
+    port: 443
+    uuid: "bf9cb7b9-48d8-480a-b391-17b324565b53"
+    udp: true
+    encryption: "mlkem768x25519plus.native.0rtt.4GYLpIgQ6A1StZ3QQGHGTbzd_tFXO-XWovQyK37BgB4"
+    servername: "api.yppp.net"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/up"
+      headers:
+        Host: "d1h.ircloud.space"
+      v2ray-http-upgrade: true
+
+  - name: "🇵🇱PL-277M-[77adf1/84c72a]"
+    type: "vless"
+    server: "94.183.167.221"
+    port: 443
+    uuid: "d165a2bd-4e77-4d88-a8d8-912c5232827b"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "pl.srv.hiddenmedia.pw"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00"
+      short-id: "e496f788cd4b7402"
+    network: "tcp"
+
+  - name: "🇭🇰HK-21M-[77b15a/f545c5]"
+    type: "hysteria2"
+    server: "da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com"
+    port: 443
+    password: "af7ddbb2-3567-11ec-bd7c-f23c913c8d2b"
+    udp: true
+    sni: "da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com"
+    skip-cert-verify: true
+
+  - name: "🇭🇰HK-37M-[8906e3/4fec9c]"
+    type: "hysteria2"
+    server: "d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com"
+    port: 443
+    password: "336501b6-51d2-11ee-a993-f23c9164ca5d"
+    udp: true
+    sni: "d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com"
+    skip-cert-verify: true
+
+  - name: "🇩🇪DE-285M-[9aca05/684536]"
     type: "vless"
     server: "94.247.142.1"
     port: 443
@@ -38,7 +180,35 @@ proxies:
       headers:
         Host: "1fckUssrNb.2eudh6Nc7l.workErs.deV"
 
-  - name: "🇳🇱NL-405M-[a438a8/f6955b]"
+  - name: "🇭🇰HK-28M-[9d14a6/4d5a28]"
+    type: "hysteria2"
+    server: "bff4b219-tmkao0-tnnrly-g43g.hk3.hyhuawei.com"
+    port: 443
+    password: "6ddb6a68-d5f5-ca30-3943-cf0c9876d50c"
+    udp: true
+    sni: "bff4b219-tmkao0-tnnrly-g43g.hk3.hyhuawei.com"
+    skip-cert-verify: true
+
+  - name: "🇭🇰HK-28M-[9e1c9b/fe3385]"
+    type: "hysteria2"
+    server: "2aaf7d84-tpneo0-tw661e-1isea.hk3.hyhuawei.com"
+    port: 443
+    password: "d6abdbda-fe9d-11ec-bb74-f23c9164ca5d"
+    udp: true
+    sni: "2aaf7d84-tpneo0-tw661e-1isea.hk3.hyhuawei.com"
+    skip-cert-verify: true
+
+  - name: "🇫🇮FI-56M-[a20190/eba9e7]"
+    type: "vmess"
+    server: "94.182.145.114"
+    port: 5390
+    uuid: "3929a20c-2bd9-4feb-a8c1-ec3e0d486d60"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+
+  - name: "🇳🇱NL-273M-[a438a8/f6955b]"
     type: "vless"
     server: "95.129.236.149"
     port: 443
@@ -53,6 +223,30 @@ proxies:
       path: "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357"
       headers:
         Host: "d.nehtar.ru"
+
+  - name: "🇭🇰HK-20M-[a708fa/c16b8a]"
+    type: "hysteria2"
+    server: "64d3ec36-tpneo0-tw2fdz-1s824.hk3.hyhuawei.com"
+    port: 443
+    password: "6d4abac0-86e6-11ef-83cc-f23c913c8d2b"
+    udp: true
+    sni: "64d3ec36-tpneo0-tw2fdz-1s824.hk3.hyhuawei.com"
+
+  - name: "🇸🇪SE-125M-[a7208c/4283da]"
+    type: "vless"
+    server: "45.133.245.28"
+    port: 8443
+    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    udp: true
+    encryption: "none"
+    servername: "senflarelink-node-m3bfbn.pages.dev"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/flow="
+      headers:
+        Host: "senflarelink-node-m3bfbn.pages.dev"
 
   - name: "🇺🇸US-74M-[b5821b/d5ba24]"
     type: "vless"
@@ -70,6 +264,40 @@ proxies:
       headers:
         Host: "jszzlanand.pages.dev"
 
+  - name: "🇸🇪SE-441M-[c18415/b5792f]"
+    type: "vless"
+    server: "perplexity.ai"
+    port: 443
+    uuid: "53898a0c-ccc7-493b-b2aa-bf5201047d6e"
+    udp: true
+    encryption: "mlkem768x25519plus.native.0rtt.1NcyCu6ue5CKimjX6AHfULKg5BOqMRfT6UoU0-kIXVU"
+    flow: "xtls-rprx-vision"
+    servername: "server39.subgift.ir"
+    client-fingerprint: "unsafe"
+    alpn:
+      - "http/1.1"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/t.me-SubGift"
+      headers:
+        Host: "server39.subgift.ir"
+
+  - name: "🇩🇪DE-57M-[c3b154/649c8b]"
+    type: "vless"
+    server: "a8083et.de21.nodegate.club"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    encryption: "none"
+    servername: "a8083et.de21.nodegate.club"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM"
+      short-id: "39496c3904d5ab31"
+    network: "tcp"
+
   - name: "🇳🇱NL-24M-[d2c973/c80d9b]"
     type: "vless"
     server: "193.27.90.200"
@@ -82,6 +310,15 @@ proxies:
     client-fingerprint: "firefox"
     tls: true
     network: "tcp"
+
+  - name: "🇭🇰HK-33M-[d40a23/2398e6]"
+    type: "hysteria2"
+    server: "4455c49c-tpneo0-tvb36r-1qwom.hk3.hyhuawei.com"
+    port: 443
+    password: "8d0ec7cc-eefa-11ee-9b59-f23c91cfbbc9"
+    udp: true
+    sni: "4455c49c-tpneo0-tvb36r-1qwom.hk3.hyhuawei.com"
+    skip-cert-verify: true
 
   - name: "🇷🇺RU-348M-[dd6ad7/81e607]"
     type: "vless"
@@ -100,6 +337,40 @@ proxies:
       headers:
         Host: "dzzxiyeku44s.mahdihonarvar5.workers.dev"
 
+  - name: "🇷🇺RU-364M-[dd6ad7/865037]"
+    type: "vless"
+    server: "103.116.7.10"
+    port: 2053
+    uuid: "50414e45-4c5f-5a45-5553-9c45f3fee7fb"
+    udp: true
+    encryption: "none"
+    servername: "dzzxiyeku44s.mahdihonarvar5.workers.dev"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/stream/PANEL_ZEUS/9c45f3fee7fb"
+      headers:
+        Host: "dzzxiyeku44s.mahdihonarvar5.workers.dev"
+
+  - name: "🌐XX-202M-[de829b/e58531]"
+    type: "vless"
+    server: "188.132.174.237"
+    port: 55164
+    uuid: "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
+    udp: true
+    encryption: "none"
+    tls: false
+    network: "tcp"
+
+  - name: "🇭🇰HK-31M-[e54ba4/5f44c1]"
+    type: "hysteria2"
+    server: "19b31441-tpneo0-ttx5yr-1j0y6.hk3.hyhuawei.com"
+    port: 443
+    password: "1cce7df2-251c-11ee-9409-f23c9164ca5d"
+    udp: true
+    sni: "19b31441-tpneo0-ttx5yr-1j0y6.hk3.hyhuawei.com"
+
   - name: "🇩🇪DE-332M-[e5fedd/88111f]"
     type: "vless"
     server: "206.1.101.206"
@@ -116,6 +387,15 @@ proxies:
       short-id: "c161c7fe4fbaa196"
     network: "tcp"
 
+  - name: "🇭🇰HK-26M-[eb6c22/01406d]"
+    type: "hysteria2"
+    server: "211220a2-tpneo0-u7lsyt-1khwf.hk3.hyhuawei.com"
+    port: 443
+    password: "92bd8c68-6434-11ee-b644-f23c91cfbbc9"
+    udp: true
+    sni: "211220a2-tpneo0-u7lsyt-1khwf.hk3.hyhuawei.com"
+    skip-cert-verify: true
+
 proxy-groups:
   - name: "GLOBAL"
     type: select
@@ -125,13 +405,38 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
+      - "🇭🇰HK-38M-[0407bc/909f03]"
+      - "🇭🇰HK-29M-[04f4df/01cb3e]"
       - "🇺🇸US-175M-[0b4642/6ec88b]"
-      - "🇩🇪DE-292M-[9aca05/684536]"
-      - "🇳🇱NL-405M-[a438a8/f6955b]"
+      - "🇩🇪DE-46M-[0fb5d6/a13f24]"
+      - "🇭🇰HK-23M-[1beaae/73cc26]"
+      - "🇭🇰HK-26M-[247e98/2d0644]"
+      - "🇩🇪DE-49M-[2d6f96/200f4d]"
+      - "🇭🇰HK-50M-[313936/3e5fca]"
+      - "🇭🇰HK-21M-[3646a5/5c76ae]"
+      - "🇭🇰HK-25M-[58b758/9d49d8]"
+      - "🇩🇪DE-61M-[60f38e/92b11c]"
+      - "🇵🇱PL-277M-[77adf1/84c72a]"
+      - "🇭🇰HK-21M-[77b15a/f545c5]"
+      - "🇭🇰HK-37M-[8906e3/4fec9c]"
+      - "🇩🇪DE-285M-[9aca05/684536]"
+      - "🇭🇰HK-28M-[9d14a6/4d5a28]"
+      - "🇭🇰HK-28M-[9e1c9b/fe3385]"
+      - "🇫🇮FI-56M-[a20190/eba9e7]"
+      - "🇳🇱NL-273M-[a438a8/f6955b]"
+      - "🇭🇰HK-20M-[a708fa/c16b8a]"
+      - "🇸🇪SE-125M-[a7208c/4283da]"
       - "🇺🇸US-74M-[b5821b/d5ba24]"
+      - "🇸🇪SE-441M-[c18415/b5792f]"
+      - "🇩🇪DE-57M-[c3b154/649c8b]"
       - "🇳🇱NL-24M-[d2c973/c80d9b]"
+      - "🇭🇰HK-33M-[d40a23/2398e6]"
       - "🇷🇺RU-348M-[dd6ad7/81e607]"
+      - "🇷🇺RU-364M-[dd6ad7/865037]"
+      - "🌐XX-202M-[de829b/e58531]"
+      - "🇭🇰HK-31M-[e54ba4/5f44c1]"
       - "🇩🇪DE-332M-[e5fedd/88111f]"
+      - "🇭🇰HK-26M-[eb6c22/01406d]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
