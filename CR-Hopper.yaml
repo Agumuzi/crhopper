@@ -6,7 +6,39 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇳🇱NL-484M-[a438a8/f6955b]"
+  - name: "🇺🇸US-175M-[0b4642/6ec88b]"
+    type: "vless"
+    server: "159.195.233.11"
+    port: 8443
+    uuid: "b95ed9ae-517c-4905-b051-b8873c99a1b6"
+    udp: true
+    encryption: "none"
+    servername: "jszzlanand.pages.dev"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "jszzlanand.pages.dev"
+
+  - name: "🇩🇪DE-292M-[9aca05/684536]"
+    type: "vless"
+    server: "94.247.142.1"
+    port: 443
+    uuid: "0a5df297-511f-411f-91a4-b7c86caec831"
+    udp: true
+    encryption: "none"
+    servername: "1fckUssrNb.2eudh6Nc7l.workErs.deV"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "1fckUssrNb.2eudh6Nc7l.workErs.deV"
+
+  - name: "🇳🇱NL-405M-[a438a8/f6955b]"
     type: "vless"
     server: "95.129.236.149"
     port: 443
@@ -22,6 +54,68 @@ proxies:
       headers:
         Host: "d.nehtar.ru"
 
+  - name: "🇺🇸US-74M-[b5821b/d5ba24]"
+    type: "vless"
+    server: "23.165.104.123"
+    port: 8443
+    uuid: "b95ed9ae-517c-4905-b051-b8873c99a1b6"
+    udp: true
+    encryption: "none"
+    servername: "jszzlanand.pages.dev"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "jszzlanand.pages.dev"
+
+  - name: "🇳🇱NL-24M-[d2c973/c80d9b]"
+    type: "vless"
+    server: "193.27.90.200"
+    port: 443
+    uuid: "1609f791-7e5f-4903-8bf6-0b59859ccf3b"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "nl7b.yndx-game.com"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "tcp"
+
+  - name: "🇷🇺RU-348M-[dd6ad7/81e607]"
+    type: "vless"
+    server: "103.116.7.10"
+    port: 2053
+    uuid: "50414e45-4c5f-5a45-5553-9c45f3fee7fb"
+    udp: true
+    encryption: "none"
+    packet-encoding: "xudp"
+    servername: "dzzxiyeku44s.mahdihonarvar5.workers.dev"
+    client-fingerprint: "unsafe"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/stream/PANEL_ZEUS/9c45f3fee7fb"
+      headers:
+        Host: "dzzxiyeku44s.mahdihonarvar5.workers.dev"
+
+  - name: "🇩🇪DE-332M-[e5fedd/88111f]"
+    type: "vless"
+    server: "206.1.101.206"
+    port: 443
+    uuid: "a3b65e6f-da5e-408b-ad9a-e3f648e6ccec"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "e8024et.de15.hopnode.icu"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "uWAyI2dQWyd0LuFqLKQk-odbuWTrsgKyf641WWd9tBc"
+      short-id: "c161c7fe4fbaa196"
+    network: "tcp"
+
 proxy-groups:
   - name: "GLOBAL"
     type: select
@@ -31,7 +125,13 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
-      - "🇳🇱NL-484M-[a438a8/f6955b]"
+      - "🇺🇸US-175M-[0b4642/6ec88b]"
+      - "🇩🇪DE-292M-[9aca05/684536]"
+      - "🇳🇱NL-405M-[a438a8/f6955b]"
+      - "🇺🇸US-74M-[b5821b/d5ba24]"
+      - "🇳🇱NL-24M-[d2c973/c80d9b]"
+      - "🇷🇺RU-348M-[dd6ad7/81e607]"
+      - "🇩🇪DE-332M-[e5fedd/88111f]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
