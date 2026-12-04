@@ -137,6 +137,22 @@ proxies:
       short-id: "c36a92e068"
     network: "tcp"
 
+  - name: "🇩🇪DE-292M-[58771c/870891]"
+    type: "vless"
+    server: "lastvbot.barnikle1.me"
+    port: 1050
+    uuid: "dae349a0-804a-462f-a422-4cd9584c7fbf"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "www.linkedin.com"
+    client-fingerprint: "chrome"
+    tls: true
+    reality-opts:
+      public-key: "bNpg56GtTArrVyrnonNlMA-3JyYIAFATdgsH_wn0gmc"
+      short-id: "4ea6a183"
+    network: "tcp"
+
   - name: "🇭🇰HK-25M-[58b758/9d49d8]"
     type: "hysteria2"
     server: "e40c3fff-tpneo0-tqqtmn-6gn6.hk3.hyhuawei.com"
@@ -259,6 +275,24 @@ proxies:
     udp: true
     sni: "d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com"
     skip-cert-verify: true
+
+  - name: "🇳🇱NL-63M-[8ee6e1/bb46ce]"
+    type: "vless"
+    server: "196.240.4.21"
+    port: 443
+    uuid: "ad6d0d32-04dc-4b84-8177-60bb56df2fbb"
+    udp: true
+    encryption: "none"
+    servername: "ad6d0d32.ferrin.uk"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/"
+      host: "api.ferrin.uk"
+      mode: "auto"
 
   - name: "🇩🇪DE-285M-[9aca05/684536]"
     type: "vless"
@@ -428,6 +462,14 @@ proxies:
       short-id: "39496c3904d5ab31"
     network: "tcp"
 
+  - name: "🌐XX-58M-[cb7193/a9a0b2]"
+    type: "ss"
+    server: "47.254.200.156"
+    port: 443
+    cipher: "aes-256-cfb"
+    password: "amazonskr05"
+    udp: true
+
   - name: "🇳🇱NL-24M-[d2c973/c80d9b]"
     type: "vless"
     server: "193.27.90.200"
@@ -586,6 +628,7 @@ proxy-groups:
       - "🇭🇰HK-50M-[313936/3e5fca]"
       - "🇭🇰HK-21M-[3646a5/5c76ae]"
       - "🇰🇿KZ-319M-[45d2c1/57f36b]"
+      - "🇩🇪DE-292M-[58771c/870891]"
       - "🇭🇰HK-25M-[58b758/9d49d8]"
       - "🇩🇪DE-61M-[60f38e/92b11c]"
       - "🇳🇱NL-168M-[74cd8b/28726e]"
@@ -595,6 +638,7 @@ proxy-groups:
       - "🇺🇸US-318M-[84b28f/820498]"
       - "🇩🇪DE-225M-[853439/f9521e]"
       - "🇭🇰HK-37M-[8906e3/4fec9c]"
+      - "🇳🇱NL-63M-[8ee6e1/bb46ce]"
       - "🇩🇪DE-285M-[9aca05/684536]"
       - "🇭🇰HK-28M-[9d14a6/4d5a28]"
       - "🇭🇰HK-28M-[9e1c9b/fe3385]"
@@ -608,6 +652,7 @@ proxy-groups:
       - "🇺🇸US-74M-[b5821b/d5ba24]"
       - "🇸🇪SE-525M-[c18415/b5792f]"
       - "🇩🇪DE-57M-[c3b154/649c8b]"
+      - "🌐XX-58M-[cb7193/a9a0b2]"
       - "🇳🇱NL-24M-[d2c973/c80d9b]"
       - "🇭🇰HK-33M-[d40a23/2398e6]"
       - "🇷🇺RU-348M-[dd6ad7/81e607]"
