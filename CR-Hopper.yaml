@@ -249,6 +249,22 @@ proxies:
     password: "amazonskr05"
     udp: true
 
+  - name: "🇩🇪DE-339M-[bd88a5/d85de4]"
+    type: "vless"
+    server: "main10.ecom-crm.top"
+    port: 443
+    uuid: "6a3c68b1-d4b8-0002-975f-a01da4184225"
+    udp: true
+    encryption: "none"
+    servername: "main10.ecom-crm.top"
+    client-fingerprint: "firefox"
+    alpn:
+      - "http/1.1"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/api/v2/search"
+
   - name: "🌐XX-122M-[c31f55/a37fee]"
     type: "ss"
     server: "47.89.193.25"
@@ -380,6 +396,22 @@ proxies:
     sni: "243ebfd7-tpneo0-tph9hh-tng5.hk3.hyhuawei.com"
     skip-cert-verify: true
 
+  - name: "🇺🇸US-22M-[fad7b4/e90372]"
+    type: "vless"
+    server: "3.253.19.74"
+    port: 443
+    uuid: "fad6c240-14d0-47ce-9264-21c5f18689c1"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "www.amazon.com"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "ZODw0ijKEfbSpHjvQqTyYzsbLpnlnA3j9Io5PfmZ-Ts"
+      short-id: ""
+    network: "tcp"
+
 proxy-groups:
   - name: "GLOBAL"
     type: select
@@ -404,6 +436,7 @@ proxy-groups:
       - "🇺🇸US-130M-[9b09cc/221a42]"
       - "🇬🇧GB-276M-[9b1698/58e331]"
       - "🇲🇾MY-79M-[b34336/b81ded]"
+      - "🇩🇪DE-339M-[bd88a5/d85de4]"
       - "🌐XX-122M-[c31f55/a37fee]"
       - "🇬🇧GB-57M-[c4a7fc/3f7219]"
       - "🇺🇸US-107M-[c7a66d/de3fdb]"
@@ -414,6 +447,7 @@ proxy-groups:
       - "🇷🇺RU-237M-[dd6ad7/b66583]"
       - "🇸🇪SE-72M-[e0c64a/dec271]"
       - "🇭🇰HK-71M-[ee2b55/7a7c7e]"
+      - "🇺🇸US-22M-[fad7b4/e90372]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
