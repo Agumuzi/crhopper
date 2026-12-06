@@ -27,7 +27,117 @@ proxies:
         max-connections: "3"
       x-padding-bytes: "100-500"
 
-  - name: "🇭🇰HK-30M-[ee2b55/7a7c7e]"
+  - name: "🇩🇪DE-121M-[4c3e77/d255f8]"
+    type: "vless"
+    server: "2dfe33t.de9.hopnode.icu"
+    port: 443
+    uuid: "bce0bca0-e75a-466c-b660-911a0f656586"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "2dfe33t.de9.hopnode.icu"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "ALRtUb9faEZlCRWEsoTcfWoQQps_xb6VQGgBgXV32W8"
+      short-id: "644974a8892e1c7a"
+    network: "tcp"
+
+  - name: "🇩🇪DE-363M-[9aca05/a8ff88]"
+    type: "vless"
+    server: "94.247.142.1"
+    port: 443
+    uuid: "528dbfe8-d8bc-4fc6-b043-7f8997cffbfe"
+    udp: true
+    encryption: "none"
+    servername: "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
+
+  - name: "🇫🇮FI-115M-[9ae8a5/dd116a]"
+    type: "vless"
+    server: "storage-finland.peregrine-sub.net"
+    port: 25353
+    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "storage-finland.peregrine-sub.net"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY"
+      short-id: "664b92f5168dd1b4"
+    network: "tcp"
+
+  - name: "🇺🇸US-206M-[9b09cc/221a42]"
+    type: "vless"
+    server: "206.1.101.220"
+    port: 25037
+    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "portal-usa.peregrine-sub.net"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw"
+      short-id: "c25cd373738c2b47"
+    network: "tcp"
+
+  - name: "🇬🇧GB-30M-[c4a7fc/3f7219]"
+    type: "trojan"
+    server: "77.239.98.161"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    udp: true
+    sni: "0o3vr2n5k2.bpuk2026.top"
+    skip-cert-verify: true
+    network: "ws"
+    ws-opts:
+      path: "/images"
+      headers:
+        Host: "0o3vr2n5k2.bpuk2026.top"
+
+  - name: "🇺🇸US-228M-[c7a66d/de3fdb]"
+    type: "vless"
+    server: "portal-usa.peregrine-sub.net"
+    port: 25037
+    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "portal-usa.peregrine-sub.net"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw"
+      short-id: "c25cd373738c2b47"
+    network: "tcp"
+
+  - name: "🇷🇺RU-237M-[dd6ad7/b66583]"
+    type: "vless"
+    server: "103.116.7.10"
+    port: 2053
+    uuid: "50414e45-4c5f-5a45-5553-9c45f3fee7fb"
+    udp: true
+    encryption: "none"
+    servername: "dzzxiyeku44s.mahdihonarvar5.workers.dev"
+    client-fingerprint: "unsafe"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/stream/PANEL_ZEUS/9c45f3fee7fb"
+      headers:
+        Host: "dzzxiyeku44s.mahdihonarvar5.workers.dev"
+
+  - name: "🇭🇰HK-86M-[ee2b55/7a7c7e]"
     type: "hysteria2"
     server: "243ebfd7-tpneo0-tph9hh-tng5.hk3.hyhuawei.com"
     port: 443
@@ -46,7 +156,14 @@ proxy-groups:
     type: select
     proxies:
       - "🌐XX-28M-[3f957b/1c9fa2]"
-      - "🇭🇰HK-30M-[ee2b55/7a7c7e]"
+      - "🇩🇪DE-121M-[4c3e77/d255f8]"
+      - "🇩🇪DE-363M-[9aca05/a8ff88]"
+      - "🇫🇮FI-115M-[9ae8a5/dd116a]"
+      - "🇺🇸US-206M-[9b09cc/221a42]"
+      - "🇬🇧GB-30M-[c4a7fc/3f7219]"
+      - "🇺🇸US-228M-[c7a66d/de3fdb]"
+      - "🇷🇺RU-237M-[dd6ad7/b66583]"
+      - "🇭🇰HK-86M-[ee2b55/7a7c7e]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
