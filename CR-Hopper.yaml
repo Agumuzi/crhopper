@@ -6,6 +6,21 @@ log-level: warning
 ipv6: false
 
 proxies:
+  - name: "🇵🇱PL-24M-[12b04a/33766d]"
+    type: "vless"
+    server: "8.6.112.0"
+    port: 443
+    uuid: "2e52995e-daf9-55cf-8040-117616f60ef5"
+    udp: true
+    encryption: "none"
+    servername: "pl1.v2less.site"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "pl1.v2less.site"
+
   - name: "🌐XX-28M-[3f957b/1c9fa2]"
     type: "vless"
     server: "r7.pythonmakemigreat.wiki"
@@ -43,6 +58,38 @@ proxies:
       short-id: "644974a8892e1c7a"
     network: "tcp"
 
+  - name: "🇺🇸US-22M-[6c854c/4e3747]"
+    type: "vless"
+    server: "16b245t.us15.safetunn.shop"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "16b245t.us15.safetunn.shop"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc"
+      short-id: "3cf39a81d92c6ad4"
+    network: "tcp"
+
+  - name: "🇩🇪DE-320M-[9aca05/684536]"
+    type: "vless"
+    server: "94.247.142.1"
+    port: 443
+    uuid: "0a5df297-511f-411f-91a4-b7c86caec831"
+    udp: true
+    encryption: "none"
+    servername: "1fckUssrNb.2eudh6Nc7l.workErs.deV"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "1fckUssrNb.2eudh6Nc7l.workErs.deV"
+
   - name: "🇩🇪DE-363M-[9aca05/a8ff88]"
     type: "vless"
     server: "94.247.142.1"
@@ -75,7 +122,7 @@ proxies:
       short-id: "664b92f5168dd1b4"
     network: "tcp"
 
-  - name: "🇺🇸US-206M-[9b09cc/221a42]"
+  - name: "🇺🇸US-102M-[9b09cc/221a42]"
     type: "vless"
     server: "206.1.101.220"
     port: 25037
@@ -91,7 +138,7 @@ proxies:
       short-id: "c25cd373738c2b47"
     network: "tcp"
 
-  - name: "🇬🇧GB-30M-[c4a7fc/3f7219]"
+  - name: "🇬🇧GB-57M-[c4a7fc/3f7219]"
     type: "trojan"
     server: "77.239.98.161"
     port: 443
@@ -105,7 +152,7 @@ proxies:
       headers:
         Host: "0o3vr2n5k2.bpuk2026.top"
 
-  - name: "🇺🇸US-228M-[c7a66d/de3fdb]"
+  - name: "🇺🇸US-145M-[c7a66d/de3fdb]"
     type: "vless"
     server: "portal-usa.peregrine-sub.net"
     port: 25037
@@ -137,7 +184,7 @@ proxies:
       headers:
         Host: "dzzxiyeku44s.mahdihonarvar5.workers.dev"
 
-  - name: "🇭🇰HK-86M-[ee2b55/7a7c7e]"
+  - name: "🇭🇰HK-71M-[ee2b55/7a7c7e]"
     type: "hysteria2"
     server: "243ebfd7-tpneo0-tph9hh-tng5.hk3.hyhuawei.com"
     port: 443
@@ -155,15 +202,18 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
+      - "🇵🇱PL-24M-[12b04a/33766d]"
       - "🌐XX-28M-[3f957b/1c9fa2]"
       - "🇩🇪DE-121M-[4c3e77/d255f8]"
+      - "🇺🇸US-22M-[6c854c/4e3747]"
+      - "🇩🇪DE-320M-[9aca05/684536]"
       - "🇩🇪DE-363M-[9aca05/a8ff88]"
       - "🇫🇮FI-115M-[9ae8a5/dd116a]"
-      - "🇺🇸US-206M-[9b09cc/221a42]"
-      - "🇬🇧GB-30M-[c4a7fc/3f7219]"
-      - "🇺🇸US-228M-[c7a66d/de3fdb]"
+      - "🇺🇸US-102M-[9b09cc/221a42]"
+      - "🇬🇧GB-57M-[c4a7fc/3f7219]"
+      - "🇺🇸US-145M-[c7a66d/de3fdb]"
       - "🇷🇺RU-237M-[dd6ad7/b66583]"
-      - "🇭🇰HK-86M-[ee2b55/7a7c7e]"
+      - "🇭🇰HK-71M-[ee2b55/7a7c7e]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
