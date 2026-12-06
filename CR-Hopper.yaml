@@ -305,6 +305,22 @@ proxies:
     tls: true
     network: "tcp"
 
+  - name: "🇺🇸US-142M-[d5ec91/208420]"
+    type: "vless"
+    server: "anecdotal-part.video-streams.org"
+    port: 443
+    uuid: "5f8a578b-f5c0-46aa-b580-36c6ee616978"
+    udp: true
+    encryption: "none"
+    servername: "anecdotal-part.video-streams.org"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "anecdotal-part.video-streams.org"
+
   - name: "🇸🇪SE-25M-[dc847c/b2044a]"
     type: "vless"
     server: "188.130.231.30"
@@ -384,6 +400,7 @@ proxy-groups:
       - "🇺🇸US-107M-[c7a66d/de3fdb]"
       - "🇳🇱NL-277M-[cad97c/583e3c]"
       - "🇩🇪DE-276M-[d2c5a5/0588cb]"
+      - "🇺🇸US-142M-[d5ec91/208420]"
       - "🇸🇪SE-25M-[dc847c/b2044a]"
       - "🇷🇺RU-237M-[dd6ad7/b66583]"
       - "🇸🇪SE-72M-[e0c64a/dec271]"
