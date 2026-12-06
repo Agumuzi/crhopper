@@ -6,7 +6,7 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇩🇪DE-276M-[01f376/e8e15e]"
+  - name: "🇩🇪DE-479M-[01f376/e8e15e]"
     type: "vless"
     server: "test.shahankhan.ir"
     port: 443
@@ -60,6 +60,44 @@ proxies:
         max-connections: "3"
       x-padding-bytes: "100-500"
 
+  - name: "🇩🇪DE-407M-[473244/3cc0b2]"
+    type: "vless"
+    server: "velaroorts.ir"
+    port: 443
+    uuid: "9d8bab78-bd7d-44e9-a5c4-75a71a6d5826"
+    udp: true
+    encryption: "none"
+    servername: "velaroorts.ir"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/DE-frank"
+      host: "velaroorts.ir"
+      mode: "stream-one"
+      headers:
+        User-Agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"
+      no-grpc-header: true
+      reuse-settings:
+        h-keep-alive-period: 19
+        max-concurrency: "3"
+      session-placement: "header"
+
+  - name: "🌐XX-246M-[4b3440/72589c]"
+    type: "vless"
+    server: "89.125.234.71"
+    port: 443
+    uuid: "4ffc5c57-3242-4422-88de-25fb0f7e97bc"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "raw-pl.pantera-radio.ru"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "tcp"
+
   - name: "🇩🇪DE-121M-[4c3e77/d255f8]"
     type: "vless"
     server: "2dfe33t.de9.hopnode.icu"
@@ -76,7 +114,7 @@ proxies:
       short-id: "644974a8892e1c7a"
     network: "tcp"
 
-  - name: "🇸🇬SG-61M-[4e5501/b6e39b]"
+  - name: "🇸🇬SG-125M-[4e5501/b6e39b]"
     type: "vless"
     server: "sg-sgp03.altare.global"
     port: 26371
@@ -90,6 +128,22 @@ proxies:
     reality-opts:
       public-key: "mNLaLsFzsFstgiztKLVX7pfze7aNowGp_47NIFnCm14"
       short-id: "0492679d"
+    network: "tcp"
+
+  - name: "🇸🇬SG-89M-[63fa32/2503f8]"
+    type: "vless"
+    server: "163.128.98.104"
+    port: 443
+    uuid: "ea4aec36-df85-4369-b8f1-1d8da83ab1c7"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "safari"
+    tls: true
+    reality-opts:
+      public-key: "fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs"
+      short-id: "147ee475565ba91c"
     network: "tcp"
 
   - name: "🇺🇸US-22M-[6c854c/4e3747]"
@@ -187,7 +241,7 @@ proxies:
       path: "/"
       mode: "stream-one"
 
-  - name: "🇲🇾MY-123M-[b34336/b81ded]"
+  - name: "🇲🇾MY-79M-[b34336/b81ded]"
     type: "ss"
     server: "47.250.88.209"
     port: 443
@@ -311,18 +365,21 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
-      - "🇩🇪DE-276M-[01f376/e8e15e]"
+      - "🇩🇪DE-479M-[01f376/e8e15e]"
       - "🇵🇱PL-22M-[12b04a/33766d]"
       - "🌐XX-28M-[3f957b/1c9fa2]"
+      - "🇩🇪DE-407M-[473244/3cc0b2]"
+      - "🌐XX-246M-[4b3440/72589c]"
       - "🇩🇪DE-121M-[4c3e77/d255f8]"
-      - "🇸🇬SG-61M-[4e5501/b6e39b]"
+      - "🇸🇬SG-125M-[4e5501/b6e39b]"
+      - "🇸🇬SG-89M-[63fa32/2503f8]"
       - "🇺🇸US-22M-[6c854c/4e3747]"
       - "🇩🇪DE-320M-[9aca05/684536]"
       - "🇩🇪DE-363M-[9aca05/a8ff88]"
       - "🇫🇮FI-115M-[9ae8a5/dd116a]"
       - "🇺🇸US-130M-[9b09cc/221a42]"
       - "🇬🇧GB-276M-[9b1698/58e331]"
-      - "🇲🇾MY-123M-[b34336/b81ded]"
+      - "🇲🇾MY-79M-[b34336/b81ded]"
       - "🇬🇧GB-57M-[c4a7fc/3f7219]"
       - "🇺🇸US-107M-[c7a66d/de3fdb]"
       - "🇳🇱NL-277M-[cad97c/583e3c]"
