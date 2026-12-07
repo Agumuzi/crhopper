@@ -96,7 +96,7 @@ proxies:
       short-id: "1222"
     network: "tcp"
 
-  - name: "🇲🇾MY-131M-[168df4/6ae8e0]"
+  - name: "🇲🇾MY-88M-[168df4/6ae8e0]"
     type: "ss"
     server: "47.250.209.214"
     port: 443
@@ -124,6 +124,20 @@ proxies:
     client-fingerprint: "edge"
     tls: true
     network: "tcp"
+
+  - name: "🇮🇳IN-123M-[17a7b8/3308d8]"
+    type: "vless"
+    server: "insightfailover.ratethatrestaurant.org"
+    port: 443
+    uuid: "cb37b50d-6568-0003-a138-793bc34e02ca"
+    udp: true
+    encryption: "none"
+    servername: "insightfailover.ratethatrestaurant.org"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/media/ws/"
 
   - name: "🇳🇱NL-477M-[1942dd/7763dc]"
     type: "vless"
@@ -220,7 +234,7 @@ proxies:
       short-id: "1121"
     network: "tcp"
 
-  - name: "🇲🇾MY-133M-[21bfa9/fff12b]"
+  - name: "🇲🇾MY-141M-[21bfa9/fff12b]"
     type: "ss"
     server: "47.250.219.141"
     port: 443
@@ -1336,6 +1350,14 @@ proxies:
       short-id: "c25cd373738c2b47"
     network: "tcp"
 
+  - name: "🇲🇾MY-140M-[c7c13d/9d2bbf]"
+    type: "ss"
+    server: "47.250.51.167"
+    port: 443
+    cipher: "aes-256-cfb"
+    password: "amazonskr05"
+    udp: true
+
   - name: "🇩🇪DE-274M-[c80357/95b79b]"
     type: "vless"
     server: "94.228.161.188"
@@ -1388,6 +1410,19 @@ proxies:
       short-id: "f29a40c384d08fe7"
     network: "tcp"
 
+  - name: "🌐XX-472M-[cad97c/3694c8]"
+    type: "vless"
+    server: "50.7.95.222"
+    port: 443
+    uuid: "9f2abb32-5245-4e3a-a027-e9cfd1f4a22e"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "app.streamru13.net"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "tcp"
+
   - name: "🇹🇷TR-426M-[d46685/bc7291]"
     type: "vless"
     server: "185.123.101.21"
@@ -1436,6 +1471,20 @@ proxies:
       public-key: "bvAHfybPk0Le9AIocG5_5CwOSosN8vOmm79FDv-igS4"
       short-id: "51d1cd14610a2189"
     network: "tcp"
+
+  - name: "🇺🇸US-178M-[e0f03d/23ba53]"
+    type: "vless"
+    server: "www.wto.org"
+    port: 2095
+    uuid: "86c50e3a-5b87-49dd-bd20-03c7f2735e40"
+    udp: true
+    encryption: "none"
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "openapi.letmeshow.dpdns.org"
 
   - name: "🇷🇺RU-437M-[e0f53d/35f83d]"
     type: "vless"
@@ -1658,16 +1707,17 @@ proxy-groups:
       - "🇲🇾MY-145M-[0f63d2/2e2cfa]"
       - "🇩🇪DE-311M-[12df1c/05fb9e]"
       - "🇳🇴NO-435M-[14d61a/9a9099]"
-      - "🇲🇾MY-131M-[168df4/6ae8e0]"
+      - "🇲🇾MY-88M-[168df4/6ae8e0]"
       - "🇫🇮FI-361M-[173a6b/72e8cb]"
       - "🇫🇮FI-527M-[173a6b/ca2162]"
+      - "🇮🇳IN-123M-[17a7b8/3308d8]"
       - "🇳🇱NL-477M-[1942dd/7763dc]"
       - "🇩🇪DE-338M-[1a6265/36f663]"
       - "🇪🇸ES-22M-[2018c7/ed2e5d]"
       - "🇨🇭CH-227M-[207ede/fd9f71]"
       - "🇫🇮FI-123M-[21798a/6f704f]"
       - "🇲🇽MX-145M-[217dea/2685fc]"
-      - "🇲🇾MY-133M-[21bfa9/fff12b]"
+      - "🇲🇾MY-141M-[21bfa9/fff12b]"
       - "🇫🇮FI-61M-[241aae/3eba47]"
       - "🇳🇱NL-102M-[24cc7d/23eb3d]"
       - "🇺🇸US-24M-[25434d/a8acac]"
@@ -1740,12 +1790,15 @@ proxy-groups:
       - "🇮🇳IN-82M-[c656f3/910b7f]"
       - "🇵🇱PL-298M-[c78bb9/4eb45e]"
       - "🇺🇸US-142M-[c7a66d/de3fdb]"
+      - "🇲🇾MY-140M-[c7c13d/9d2bbf]"
       - "🇩🇪DE-274M-[c80357/95b79b]"
       - "🌐XX-97M-[c9ea8a/43ff32]"
       - "🇳🇱NL-60M-[c9ea8a/e6f033]"
+      - "🌐XX-472M-[cad97c/3694c8]"
       - "🇹🇷TR-426M-[d46685/bc7291]"
       - "🇷🇺RU-405M-[dd6ad7/81e607]"
       - "🇫🇷FR-401M-[dfee05/7889c0]"
+      - "🇺🇸US-178M-[e0f03d/23ba53]"
       - "🇷🇺RU-437M-[e0f53d/35f83d]"
       - "🇳🇱NL-425M-[e17c03/ae594e]"
       - "🇳🇱NL-129M-[e97126/442b9d]"
