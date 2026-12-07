@@ -25,6 +25,23 @@ proxies:
       host: "fn3.opopopok.xyz"
       mode: "stream-up"
 
+  - name: "🇬🇧GB-147M-[0ae831/94afd6]"
+    type: "vless"
+    server: "lond-1.turbo-tunnel.com"
+    port: 443
+    uuid: "afaa13a7-f578-4d29-9396-caf1cc7fe49b"
+    udp: true
+    encryption: "none"
+    servername: "lond-1.turbo-tunnel.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+    tls: true
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "assets0949de8b9829"
+      grpc-authority: "lond-1.turbo-tunnel.com"
+
   - name: "🇳🇬NG-119M-[0b286e/62d676]"
     type: "vless"
     server: "152.234.243.214"
@@ -211,6 +228,28 @@ proxies:
     password: "amazonskr05"
     udp: true
 
+  - name: "🇫🇮FI-61M-[241aae/3eba47]"
+    type: "vless"
+    server: "r9.pythonmakemigreat.wiki"
+    port: 8443
+    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
+    udp: true
+    encryption: "none"
+    packet-encoding: "xudp"
+    servername: "stream.study.golangwikito.cfd"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI"
+      short-id: ""
+    network: "xhttp"
+    xhttp-opts:
+      path: "/"
+      mode: "packet-up"
+      reuse-settings:
+        max-connections: "3"
+      x-padding-bytes: "100-500"
+
   - name: "🇳🇱NL-102M-[24cc7d/23eb3d]"
     type: "hysteria2"
     server: "157.228.182.174"
@@ -232,7 +271,7 @@ proxies:
     tls: true
     network: "tcp"
 
-  - name: "🇪🇸ES-70M-[26d612/7fc804]"
+  - name: "🇪🇸ES-56M-[26d612/7fc804]"
     type: "vless"
     server: "206.1.101.221"
     port: 443
@@ -830,6 +869,22 @@ proxies:
       short-id: "c2692c1ffe6b3b64"
     network: "tcp"
 
+  - name: "🇮🇳IN-151M-[8fcfc4/f105fe]"
+    type: "vless"
+    server: "145.223.19.117"
+    port: 443
+    uuid: "73615ac1-d383-4a53-a362-7de354de74ec"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "n1-in.sys-api-gateway.net"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "qs_0t7KsEHxksJRpZ3WzO6pyvV39PQ0e9gsJfIrpBUs"
+      short-id: "112661"
+    network: "tcp"
+
   - name: "🇳🇱NL-235M-[90e9ae/6f236f]"
     type: "vless"
     server: "48.102.217.187"
@@ -935,6 +990,14 @@ proxies:
     client-fingerprint: "firefox"
     tls: true
     network: "tcp"
+
+  - name: "🇲🇾MY-63M-[9cf8b2/f9ab70]"
+    type: "ss"
+    server: "47.250.37.244"
+    port: 443
+    cipher: "aes-256-cfb"
+    password: "amazonskr05"
+    udp: true
 
   - name: "🇱🇻LV-332M-[9e88d1/281396]"
     type: "vless"
@@ -1257,7 +1320,7 @@ proxies:
     udp: true
     sni: "pl3-g75.wcloud.su"
 
-  - name: "🇺🇸US-239M-[c7a66d/de3fdb]"
+  - name: "🇺🇸US-142M-[c7a66d/de3fdb]"
     type: "vless"
     server: "portal-usa.peregrine-sub.net"
     port: 25037
@@ -1590,6 +1653,7 @@ proxy-groups:
     type: select
     proxies:
       - "🇫🇮FI-290M-[09bd74/f0eb0f]"
+      - "🇬🇧GB-147M-[0ae831/94afd6]"
       - "🇳🇬NG-119M-[0b286e/62d676]"
       - "🇲🇾MY-145M-[0f63d2/2e2cfa]"
       - "🇩🇪DE-311M-[12df1c/05fb9e]"
@@ -1604,9 +1668,10 @@ proxy-groups:
       - "🇫🇮FI-123M-[21798a/6f704f]"
       - "🇲🇽MX-145M-[217dea/2685fc]"
       - "🇲🇾MY-133M-[21bfa9/fff12b]"
+      - "🇫🇮FI-61M-[241aae/3eba47]"
       - "🇳🇱NL-102M-[24cc7d/23eb3d]"
       - "🇺🇸US-24M-[25434d/a8acac]"
-      - "🇪🇸ES-70M-[26d612/7fc804]"
+      - "🇪🇸ES-56M-[26d612/7fc804]"
       - "🇩🇪DE-197M-[27e009/73f4f8]"
       - "🇩🇪DE-480M-[2a9882/704c8f]"
       - "🇳🇱NL-340M-[2cf1ef/0b5951]"
@@ -1646,6 +1711,7 @@ proxy-groups:
       - "🇩🇪DE-352M-[85dca9/2bba82]"
       - "🇪🇪EE-206M-[8b1d53/c23141]"
       - "🇺🇸US-82M-[8cec4b/d8cd6b]"
+      - "🇮🇳IN-151M-[8fcfc4/f105fe]"
       - "🇳🇱NL-235M-[90e9ae/6f236f]"
       - "🇵🇱PL-473M-[969b6e/1b1cf9]"
       - "🇳🇱NL-113M-[96aae6/709ad1]"
@@ -1653,6 +1719,7 @@ proxy-groups:
       - "🇩🇪DE-295M-[98ec28/96b2db]"
       - "🇩🇪DE-325M-[9aca05/a8ff88]"
       - "🇫🇮FI-387M-[9ccdf2/530e69]"
+      - "🇲🇾MY-63M-[9cf8b2/f9ab70]"
       - "🇱🇻LV-332M-[9e88d1/281396]"
       - "🇨🇭CH-146M-[9ec470/1c1cf8]"
       - "🇩🇪DE-460M-[a24d44/35b192]"
@@ -1672,7 +1739,7 @@ proxy-groups:
       - "🇵🇱PL-80M-[c59545/7acdb6]"
       - "🇮🇳IN-82M-[c656f3/910b7f]"
       - "🇵🇱PL-298M-[c78bb9/4eb45e]"
-      - "🇺🇸US-239M-[c7a66d/de3fdb]"
+      - "🇺🇸US-142M-[c7a66d/de3fdb]"
       - "🇩🇪DE-274M-[c80357/95b79b]"
       - "🌐XX-97M-[c9ea8a/43ff32]"
       - "🇳🇱NL-60M-[c9ea8a/e6f033]"
