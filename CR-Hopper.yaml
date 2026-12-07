@@ -6,7 +6,310 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇩🇪DE-276M-[f7a221/c6c0cb]"
+  - name: "🇩🇪DE-338M-[1a6265/36f663]"
+    type: "vless"
+    server: "206.1.96.127"
+    port: 443
+    uuid: "fdfd03d4-ba56-477d-b76d-ed7076a8f747"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "efdbect.de2.nodegate.club"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "yeXTH-kmORnUK1fPkXOa1yI8VkFmGPHd0Zdrc051cTc"
+      short-id: "ed7319f5ae27a88a"
+    network: "tcp"
+
+  - name: "🇩🇪DE-197M-[27e009/73f4f8]"
+    type: "vless"
+    server: "160.202.132.80"
+    port: 8080
+    uuid: "17dd06a7-df2b-4222-93ed-02d2f4d92a6e"
+    udp: true
+    encryption: "none"
+    tls: false
+    network: "tcp"
+
+  - name: "🇺🇸US-249M-[3064d9/004594]"
+    type: "trojan"
+    server: "95.182.93.183"
+    port: 8443
+    password: "2izngiskogrhpolv"
+    udp: true
+    client-fingerprint: "firefox"
+    skip-cert-verify: true
+    alpn:
+      - "http/1.1"
+      - "h3"
+      - "h2"
+    network: "ws"
+    ws-opts:
+      path: "/YektaCloud----@YektaCloud----@YektaCloud----@YektaCloud----@YektaCloud----@YektaCloud----@YektaCloud----@YektaCloud----@YektaCloud----@YektaCloud----@YektaCloud----@YektaCloud----@YektaCloud----@YektaCloud----@YektaCloud----@YektaCloud"
+
+  - name: "🇮🇳IN-132M-[35f5b8/671d1e]"
+    type: "vless"
+    server: "94.183.152.185"
+    port: 443
+    uuid: "868f8edb-1dad-4ce5-bb3a-57eee507650b"
+    udp: true
+    encryption: "none"
+    servername: "in1front.alexdevtool.com"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "_Z236vkOuFBlnbKGLG8Zs2PTjmaBpbgvPoUV3Tl4HCo"
+      short-id: "e60e1388372dca23"
+    network: "xhttp"
+    xhttp-opts:
+      path: "/static/js/vendor.2f9b6c1a.chunk.js"
+      mode: "stream-up"
+
+  - name: "🇫🇮FI-289M-[3b8ae6/6bccf7]"
+    type: "vless"
+    server: "143.246.200.104"
+    port: 443
+    uuid: "f8ac019a-c54a-4a7b-b191-3aea35eff80e"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "fi3.yndx-game.com"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "tcp"
+
+  - name: "🇮🇳IN-78M-[4fa33e/4aab84]"
+    type: "vless"
+    server: "in1front.alexdevtool.com"
+    port: 8443
+    uuid: "868f8edb-1dad-4ce5-bb3a-57eee507650b"
+    udp: true
+    encryption: "none"
+    servername: "in1front.alexdevtool.com"
+    client-fingerprint: "edge"
+    tls: true
+    reality-opts:
+      public-key: "_Z236vkOuFBlnbKGLG8Zs2PTjmaBpbgvPoUV3Tl4HCo"
+      short-id: "e60e1388372dca23"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
+
+  - name: "🇮🇳IN-138M-[650d8c/389018]"
+    type: "vless"
+    server: "in1front.alexdevtool.com"
+    port: 443
+    uuid: "868f8edb-1dad-4ce5-bb3a-57eee507650b"
+    udp: true
+    encryption: "none"
+    servername: "in1front.alexdevtool.com"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "_Z236vkOuFBlnbKGLG8Zs2PTjmaBpbgvPoUV3Tl4HCo"
+      short-id: "e60e1388372dca23"
+    network: "xhttp"
+    xhttp-opts:
+      path: "/static/js/vendor.2f9b6c1a.chunk.js"
+      mode: "stream-up"
+      reuse-settings:
+        c-max-reuse-times: 0
+        h-keep-alive-period: 30
+        h-max-request-times: "600-900"
+        h-max-reusable-secs: "3600-7200"
+        max-concurrency: "64-128"
+      x-padding-bytes: "100-1000"
+
+  - name: "🇩🇪DE-352M-[85dca9/2bba82]"
+    type: "vless"
+    server: "8.208.117.23"
+    port: 59352
+    uuid: "435255f9-7793-4971-a719-7b80ac4d5919"
+    udp: true
+    encryption: "none"
+    servername: "linode.com"
+    client-fingerprint: "chrome"
+    tls: true
+    reality-opts:
+      public-key: "jiHS06KRyiM9aXXhrl7o1LiEbvPaXsU1IdeKdJQAKDY"
+      short-id: ""
+    network: "tcp"
+
+  - name: "🇩🇪DE-283M-[98ec28/96b2db]"
+    type: "vless"
+    server: "198.202.211.1"
+    port: 2096
+    uuid: "da252e28-741d-41d5-b6c6-c0a515962173"
+    udp: true
+    encryption: "none"
+    servername: "zyx4stgz71g3etl.zuga36jzvs.workers.dev"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/eyJqdW5rIjoidUJSNEdPeWpZQWwwcyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0="
+      headers:
+        Host: "zyx4stgz71g3etl.zuga36jzvs.workers.dev"
+
+  - name: "🇩🇪DE-325M-[9aca05/a8ff88]"
+    type: "vless"
+    server: "94.247.142.1"
+    port: 443
+    uuid: "528dbfe8-d8bc-4fc6-b043-7f8997cffbfe"
+    udp: true
+    encryption: "none"
+    servername: "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
+
+  - name: "🇨🇭CH-146M-[9ec470/1c1cf8]"
+    type: "vless"
+    server: "143.246.202.102"
+    port: 8010
+    uuid: "43875cea-4940-4e9c-8362-b3858171968f"
+    udp: true
+    encryption: "none"
+    servername: "ch2.skskks.top"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/xh"
+      host: "ch2.skskks.top"
+      mode: "auto"
+
+  - name: "🇩🇪DE-381M-[a8505d/f2295c]"
+    type: "vless"
+    server: "workers.dev"
+    port: 2096
+    uuid: "f536315a-16db-445b-ae94-a1f7617f1d6e"
+    udp: true
+    encryption: "mlkem768x25519plus.native.0rtt.jXWufL1RP7lRtR9eobsWBGB2mKR-x1NMziqwpdaQLEQ"
+    servername: "Mmdtlsger.hafezsportclub.ir"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h3"
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/"
+      host: "Mmdtlsger.hafezsportclub.ir"
+      mode: "auto"
+
+  - name: "🇳🇱NL-279M-[b409d4/fe2ed6]"
+    type: "vless"
+    server: "176.117.107.63"
+    port: 4388
+    uuid: "40b0a66c-6791-43db-b924-f8ea24b6239c"
+    udp: true
+    encryption: "mlkem768x25519plus.native.0rtt.uVyYDgdishebAr-AKhKGYjccpNftwFvGaO-4DPK2JAU"
+    servername: "176.117.107.63"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "176.117.107.63"
+
+  - name: "🇫🇮FI-384M-[bd3048/72ddf5]"
+    type: "vless"
+    server: "152.234.246.184"
+    port: 443
+    uuid: "868f8edb-1dad-4ce5-bb3a-57eee507650b"
+    udp: true
+    encryption: "none"
+    servername: "fin3.alexdevtool.com"
+    client-fingerprint: "edge"
+    tls: true
+    reality-opts:
+      public-key: "je52KJYHkxuyegptA4pN2ncnLDco9clYzJzHBXISrUI"
+      short-id: "5c1392454bdbdf4d"
+    network: "xhttp"
+    xhttp-opts:
+      path: "/cdn/assets/stream"
+      mode: "stream-up"
+
+  - name: "🇺🇸US-93M-[c40340/7a09d7]"
+    type: "vless"
+    server: "18571ex.us6.nodegate.club"
+    port: 443
+    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
+    udp: true
+    encryption: "none"
+    servername: "18571ex.us6.nodegate.club"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "MvPBMdEqjWt8xrtiBKiVRHsdviPx9aBQKg4gXN3Haw0"
+      short-id: "cf7f0ad2e222f3f7"
+    network: "xhttp"
+    xhttp-opts:
+      path: "/013f4e42e8a3"
+      mode: "auto"
+
+  - name: "🇮🇳IN-82M-[c656f3/910b7f]"
+    type: "vless"
+    server: "94.183.152.185"
+    port: 8443
+    uuid: "868f8edb-1dad-4ce5-bb3a-57eee507650b"
+    udp: true
+    encryption: "none"
+    servername: "in1front.alexdevtool.com"
+    client-fingerprint: "edge"
+    tls: true
+    reality-opts:
+      public-key: "_Z236vkOuFBlnbKGLG8Zs2PTjmaBpbgvPoUV3Tl4HCo"
+      short-id: "e60e1388372dca23"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
+
+  - name: "🇷🇺RU-405M-[dd6ad7/81e607]"
+    type: "vless"
+    server: "103.116.7.10"
+    port: 2053
+    uuid: "50414e45-4c5f-5a45-5553-9c45f3fee7fb"
+    udp: true
+    encryption: "none"
+    packet-encoding: "xudp"
+    servername: "dzzxiyeku44s.mahdihonarvar5.workers.dev"
+    client-fingerprint: "unsafe"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/stream/PANEL_ZEUS/9c45f3fee7fb"
+      headers:
+        Host: "dzzxiyeku44s.mahdihonarvar5.workers.dev"
+
+  - name: "🇳🇱NL-126M-[e97126/442b9d]"
+    type: "vless"
+    server: "196.240.4.23"
+    port: 443
+    uuid: "0a6d793d-c0a7-4085-ab1e-7a8273c6516e"
+    udp: true
+    encryption: "none"
+    servername: "0a6d793d.ferrin.uk"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/"
+      mode: "auto"
+
+  - name: "🇩🇪DE-370M-[f7a221/c6c0cb]"
     type: "vless"
     server: "doi.org"
     port: 2083
@@ -24,6 +327,22 @@ proxies:
       host: "xlssx.hafezsportclub.ir"
       mode: "auto"
 
+  - name: "🇩🇪DE-382M-[fad7b4/e90372]"
+    type: "vless"
+    server: "3.253.19.74"
+    port: 443
+    uuid: "fad6c240-14d0-47ce-9264-21c5f18689c1"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "www.amazon.com"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "ZODw0ijKEfbSpHjvQqTyYzsbLpnlnA3j9Io5PfmZ-Ts"
+      short-id: ""
+    network: "tcp"
+
 proxy-groups:
   - name: "GLOBAL"
     type: select
@@ -33,7 +352,26 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
-      - "🇩🇪DE-276M-[f7a221/c6c0cb]"
+      - "🇩🇪DE-338M-[1a6265/36f663]"
+      - "🇩🇪DE-197M-[27e009/73f4f8]"
+      - "🇺🇸US-249M-[3064d9/004594]"
+      - "🇮🇳IN-132M-[35f5b8/671d1e]"
+      - "🇫🇮FI-289M-[3b8ae6/6bccf7]"
+      - "🇮🇳IN-78M-[4fa33e/4aab84]"
+      - "🇮🇳IN-138M-[650d8c/389018]"
+      - "🇩🇪DE-352M-[85dca9/2bba82]"
+      - "🇩🇪DE-283M-[98ec28/96b2db]"
+      - "🇩🇪DE-325M-[9aca05/a8ff88]"
+      - "🇨🇭CH-146M-[9ec470/1c1cf8]"
+      - "🇩🇪DE-381M-[a8505d/f2295c]"
+      - "🇳🇱NL-279M-[b409d4/fe2ed6]"
+      - "🇫🇮FI-384M-[bd3048/72ddf5]"
+      - "🇺🇸US-93M-[c40340/7a09d7]"
+      - "🇮🇳IN-82M-[c656f3/910b7f]"
+      - "🇷🇺RU-405M-[dd6ad7/81e607]"
+      - "🇳🇱NL-126M-[e97126/442b9d]"
+      - "🇩🇪DE-370M-[f7a221/c6c0cb]"
+      - "🇩🇪DE-382M-[fad7b4/e90372]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
