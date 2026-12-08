@@ -145,7 +145,7 @@ proxies:
       short-id: "a8"
     network: "tcp"
 
-  - name: "🇳🇱NL-44M-[3dabe9/885539]"
+  - name: "🇳🇱NL-81M-[3dabe9/885539]"
     type: "hysteria2"
     server: "5.175.236.195"
     port: 14443
@@ -240,6 +240,22 @@ proxies:
     password: "amazonskr05"
     udp: true
 
+  - name: "🇵🇱PL-418M-[b2568b/cbb4b9]"
+    type: "vless"
+    server: "pl2-balancer.gmsc.store"
+    port: 443
+    uuid: "dab82fd3-2ca5-4379-bf52-28aff793c106"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "pl2-balancer.gmsc.store"
+    client-fingerprint: "qq"
+    tls: true
+    reality-opts:
+      public-key: "FLQuXYIBNP3fvac0E06vV99qN-643NkUvTEVaDDD83Q"
+      short-id: "4b"
+    network: "tcp"
+
   - name: "🇺🇸US-151M-[bba9f7/450c93]"
     type: "vless"
     server: "176.126.122.121"
@@ -254,6 +270,38 @@ proxies:
     reality-opts:
       public-key: "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4"
       short-id: ""
+    network: "tcp"
+
+  - name: "🇺🇸US-137M-[bba9f7/5f9b94]"
+    type: "vless"
+    server: "176.126.122.121"
+    port: 443
+    uuid: "8cfde37c-2c69-427d-a94b-066d110a3597"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "rss.worldoftanks.eu"
+    client-fingerprint: "chrome"
+    tls: true
+    reality-opts:
+      public-key: "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4"
+      short-id: ""
+    network: "tcp"
+
+  - name: "🇺🇸US-210M-[c7a66d/de3fdb]"
+    type: "vless"
+    server: "portal-usa.peregrine-sub.net"
+    port: 25037
+    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "portal-usa.peregrine-sub.net"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw"
+      short-id: "c25cd373738c2b47"
     network: "tcp"
 
   - name: "🇲🇾MY-82M-[c7c13d/9d2bbf]"
@@ -297,6 +345,22 @@ proxies:
     grpc-opts:
       grpc-service-name: "27275890f08a"
 
+  - name: "🇺🇸US-22M-[ff09d3/72f37f]"
+    type: "vless"
+    server: "hostelers-vocatives.freevideochats.org"
+    port: 443
+    uuid: "8cfde37c-2c69-427d-a94b-066d110a3597"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "rss.worldoftanks.eu"
+    client-fingerprint: "chrome"
+    tls: true
+    reality-opts:
+      public-key: "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4"
+      short-id: ""
+    network: "tcp"
+
 proxy-groups:
   - name: "GLOBAL"
     type: select
@@ -314,7 +378,7 @@ proxy-groups:
       - "🇭🇷HR-86M-[39c31b/5f180e]"
       - "🇪🇪EE-22M-[3a2349/be420e]"
       - "🇫🇷FR-152M-[3d908b/143242]"
-      - "🇳🇱NL-44M-[3dabe9/885539]"
+      - "🇳🇱NL-81M-[3dabe9/885539]"
       - "🇷🇸RS-228M-[452747/098506]"
       - "🇭🇷HR-64M-[708ab3/2363e7]"
       - "🇳🇱NL-362M-[835089/1cc4b8]"
@@ -322,10 +386,14 @@ proxy-groups:
       - "🇬🇧GB-408M-[9b1698/58e331]"
       - "🇲🇾MY-123M-[9cf8b2/f9ab70]"
       - "🇲🇾MY-135M-[a74d4d/3f378f]"
+      - "🇵🇱PL-418M-[b2568b/cbb4b9]"
       - "🇺🇸US-151M-[bba9f7/450c93]"
+      - "🇺🇸US-137M-[bba9f7/5f9b94]"
+      - "🇺🇸US-210M-[c7a66d/de3fdb]"
       - "🇲🇾MY-82M-[c7c13d/9d2bbf]"
       - "🇸🇬SG-96M-[cdf32f/192c7e]"
       - "🇺🇸US-65M-[ebd88b/8105d8]"
+      - "🇺🇸US-22M-[ff09d3/72f37f]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
