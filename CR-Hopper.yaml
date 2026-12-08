@@ -51,6 +51,22 @@ proxies:
         max-concurrency: 0
         max-connections: 2
 
+  - name: "🇺🇸US-276M-[139882/2a662d]"
+    type: "vless"
+    server: "178.214.127.1"
+    port: 8443
+    uuid: "84c88aab-dc85-4f1f-b514-7abc16868fb6"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "stream.selectus.ru"
+    client-fingerprint: "qq"
+    tls: true
+    reality-opts:
+      public-key: "XqDFAqo3BBi_qmTzK2Kb7ZENPHQaC_aRiHRiJ6_YQxM"
+      short-id: "4b660f507ca8c748"
+    network: "tcp"
+
   - name: "🇮🇳IN-137M-[17a7b8/3308d8]"
     type: "vless"
     server: "insightfailover.ratethatrestaurant.org"
@@ -64,6 +80,22 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/media/ws/"
+
+  - name: "🇪🇪EE-183M-[197012/a527a5]"
+    type: "vless"
+    server: "77.239.126.156"
+    port: 443
+    uuid: "dab82fd3-2ca5-4379-bf52-28aff793c106"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "ee2-balancer.gmsc.store"
+    client-fingerprint: "qq"
+    tls: true
+    reality-opts:
+      public-key: "kEa6jlXPBrk-7NQGGR-mN6An1eXHEwSd2DMMNhtLQEU"
+      short-id: "0922ca730299d13f"
+    network: "tcp"
 
   - name: "🇹🇷TR-81M-[1d697c/244784]"
     type: "vless"
@@ -193,6 +225,32 @@ proxies:
     udp: true
     sni: "de.vitalbest.site"
 
+  - name: "🇩🇪DE-62M-[94ac4d/de1770]"
+    type: "hysteria2"
+    server: "n-eu-oidh.amberfieldtech.com"
+    port: 8444
+    password: "PxIE6CPCwqanLO9RUSz88f9jELFR1H5B"
+    udp: true
+    sni: "n-eu-oidh.amberfieldtech.com"
+    obfs: "salamander"
+    obfs-password: "s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv"
+
+  - name: "🇱🇻LV-132M-[9587d1/c3b296]"
+    type: "vless"
+    server: "fi-sn.shelter-vpn.site"
+    port: 443
+    uuid: "d5b9b669-40f8-4cbb-9920-073e63301391"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "fi-sn.shelter-vpn.site"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk"
+      short-id: "fd68f2d46eb72c06"
+    network: "tcp"
+
   - name: "🇩🇪DE-354M-[9aca05/684536]"
     type: "vless"
     server: "94.247.142.1"
@@ -224,7 +282,7 @@ proxies:
       path: "/"
       mode: "stream-one"
 
-  - name: "🇲🇾MY-123M-[9cf8b2/f9ab70]"
+  - name: "🇲🇾MY-124M-[9cf8b2/f9ab70]"
     type: "ss"
     server: "47.250.37.244"
     port: 443
@@ -240,7 +298,7 @@ proxies:
     password: "amazonskr05"
     udp: true
 
-  - name: "🇵🇱PL-418M-[b2568b/cbb4b9]"
+  - name: "🇵🇱PL-416M-[b2568b/cbb4b9]"
     type: "vless"
     server: "pl2-balancer.gmsc.store"
     port: 443
@@ -254,6 +312,32 @@ proxies:
     reality-opts:
       public-key: "FLQuXYIBNP3fvac0E06vV99qN-643NkUvTEVaDDD83Q"
       short-id: "4b"
+    network: "tcp"
+
+  - name: "🇩🇪DE-24M-[b4c8aa/e10e28]"
+    type: "hysteria2"
+    server: "n-eu-kdcs.cedarloopsync.com"
+    port: 8444
+    password: "/ePbb0p3SYbaNNNHIaV+f9jineCeAv0h"
+    udp: true
+    sni: "n-eu-kdcs.cedarloopsync.com"
+    obfs: "salamander"
+    obfs-password: "sKt8jyHeuoAfPlYZqNqULtZAknPZatHF"
+
+  - name: "🇸🇪SE-368M-[b60812/c090a3]"
+    type: "vless"
+    server: "84.32.154.98"
+    port: 443
+    uuid: "ab22d4c0-89b4-4bbe-9684-144ee00e9fb8"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "nordway.superbuba.top"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "aqhW-AAQ4dYuBAb-gldLxd5s-8inorx4yWc1qVU061Q"
+      short-id: "4fa44664f6a566d3"
     network: "tcp"
 
   - name: "🇺🇸US-151M-[bba9f7/450c93]"
@@ -345,6 +429,38 @@ proxies:
     grpc-opts:
       grpc-service-name: "27275890f08a"
 
+  - name: "🇩🇪DE-22M-[ec1c3d/91c9ab]"
+    type: "vless"
+    server: "n-eu-oidh.amberfieldtech.com"
+    port: 3443
+    uuid: "b8f74944-eece-4b77-bd5e-d7a37a737275"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "cdn.jsdelivr.net"
+    client-fingerprint: "chrome"
+    tls: true
+    reality-opts:
+      public-key: "BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw"
+      short-id: "3b729f8520c65f30"
+    network: "tcp"
+
+  - name: "🇵🇱PL-415M-[f891c5/c5c4a7]"
+    type: "vless"
+    server: "2.26.188.42"
+    port: 443
+    uuid: "dab82fd3-2ca5-4379-bf52-28aff793c106"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "pl2-balancer.gmsc.store"
+    client-fingerprint: "qq"
+    tls: true
+    reality-opts:
+      public-key: "FLQuXYIBNP3fvac0E06vV99qN-643NkUvTEVaDDD83Q"
+      short-id: "4b"
+    network: "tcp"
+
   - name: "🇺🇸US-22M-[ff09d3/72f37f]"
     type: "vless"
     server: "hostelers-vocatives.freevideochats.org"
@@ -372,7 +488,9 @@ proxy-groups:
     proxies:
       - "🇬🇧GB-367M-[0591b9/8789c2]"
       - "🇬🇧GB-366M-[0591b9/df525e]"
+      - "🇺🇸US-276M-[139882/2a662d]"
       - "🇮🇳IN-137M-[17a7b8/3308d8]"
+      - "🇪🇪EE-183M-[197012/a527a5]"
       - "🇹🇷TR-81M-[1d697c/244784]"
       - "🇭🇷HR-120M-[33f749/98e5c5]"
       - "🇭🇷HR-86M-[39c31b/5f180e]"
@@ -382,17 +500,23 @@ proxy-groups:
       - "🇷🇸RS-228M-[452747/098506]"
       - "🇭🇷HR-64M-[708ab3/2363e7]"
       - "🇳🇱NL-362M-[835089/1cc4b8]"
+      - "🇩🇪DE-62M-[94ac4d/de1770]"
+      - "🇱🇻LV-132M-[9587d1/c3b296]"
       - "🇩🇪DE-354M-[9aca05/684536]"
       - "🇬🇧GB-408M-[9b1698/58e331]"
-      - "🇲🇾MY-123M-[9cf8b2/f9ab70]"
+      - "🇲🇾MY-124M-[9cf8b2/f9ab70]"
       - "🇲🇾MY-135M-[a74d4d/3f378f]"
-      - "🇵🇱PL-418M-[b2568b/cbb4b9]"
+      - "🇵🇱PL-416M-[b2568b/cbb4b9]"
+      - "🇩🇪DE-24M-[b4c8aa/e10e28]"
+      - "🇸🇪SE-368M-[b60812/c090a3]"
       - "🇺🇸US-151M-[bba9f7/450c93]"
       - "🇺🇸US-137M-[bba9f7/5f9b94]"
       - "🇺🇸US-210M-[c7a66d/de3fdb]"
       - "🇲🇾MY-82M-[c7c13d/9d2bbf]"
       - "🇸🇬SG-96M-[cdf32f/192c7e]"
       - "🇺🇸US-65M-[ebd88b/8105d8]"
+      - "🇩🇪DE-22M-[ec1c3d/91c9ab]"
+      - "🇵🇱PL-415M-[f891c5/c5c4a7]"
       - "🇺🇸US-22M-[ff09d3/72f37f]"
 
 rules:
