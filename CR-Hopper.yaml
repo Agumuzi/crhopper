@@ -51,6 +51,22 @@ proxies:
         max-concurrency: 0
         max-connections: 2
 
+  - name: "🇺🇸US-130M-[08c80c/02a726]"
+    type: "vless"
+    server: "65.49.200.230"
+    port: 443
+    uuid: "a4716322-c719-403d-a011-f48edb9cd7a1"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    tls: true
+    reality-opts:
+      public-key: "a-Z21pa6UJgctF4D6kbEfHX8bbOvJtWU6t8AKWt4Z1Y"
+      short-id: "bb7cbfbc01837933"
+    network: "tcp"
+
   - name: "🇺🇸US-276M-[139882/2a662d]"
     type: "vless"
     server: "178.214.127.1"
@@ -488,6 +504,7 @@ proxy-groups:
     proxies:
       - "🇬🇧GB-367M-[0591b9/8789c2]"
       - "🇬🇧GB-366M-[0591b9/df525e]"
+      - "🇺🇸US-130M-[08c80c/02a726]"
       - "🇺🇸US-276M-[139882/2a662d]"
       - "🇮🇳IN-137M-[17a7b8/3308d8]"
       - "🇪🇪EE-183M-[197012/a527a5]"
