@@ -6,6 +6,25 @@ log-level: warning
 ipv6: false
 
 proxies:
+  - name: "🇬🇧GB-367M-[0591b9/8789c2]"
+    type: "vless"
+    server: "46.33.9.244"
+    port: 443
+    uuid: "6bdb99f8-ff57-48de-bc83-f81339e95337"
+    udp: true
+    encryption: "none"
+    servername: "net.happ-soft.com"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/assets/v2/push/imuDlbSfrJ"
+      host: "net.happ-soft.com"
+      mode: "stream-up"
+
   - name: "🇬🇧GB-366M-[0591b9/df525e]"
     type: "vless"
     server: "46.33.9.244"
@@ -32,7 +51,7 @@ proxies:
         max-concurrency: 0
         max-connections: 2
 
-  - name: "🇭🇷HR-47M-[33f749/98e5c5]"
+  - name: "🇭🇷HR-120M-[33f749/98e5c5]"
     type: "vless"
     server: "shop-2pbd.sagereef.org"
     port: 443
@@ -48,7 +67,7 @@ proxies:
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
 
-  - name: "🇭🇷HR-40M-[39c31b/5f180e]"
+  - name: "🇭🇷HR-86M-[39c31b/5f180e]"
     type: "vless"
     server: "45.95.169.35"
     port: 443
@@ -64,7 +83,31 @@ proxies:
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
 
-  - name: "🇷🇸RS-264M-[452747/098506]"
+  - name: "🇫🇷FR-355M-[3d908b/143242]"
+    type: "vless"
+    server: "api.videodolina.cc"
+    port: 443
+    uuid: "6a54be24-0e4a-4f5d-868e-770485188fb4"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "api.riveatlas.cc"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+    network: "tcp"
+
+  - name: "🇳🇱NL-60M-[3dabe9/885539]"
+    type: "hysteria2"
+    server: "5.175.236.195"
+    port: 14443
+    password: "7ce0ea0c-34d8-4e4b-b4ed-cac22487e158"
+    udp: true
+    sni: "top8hs.online"
+
+  - name: "🇷🇸RS-228M-[452747/098506]"
     type: "vless"
     server: "store-s73x.sagereef.org"
     port: 443
@@ -96,6 +139,22 @@ proxies:
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
 
+  - name: "🇩🇪DE-225M-[9aca05/684536]"
+    type: "vless"
+    server: "94.247.142.1"
+    port: 443
+    uuid: "0a5df297-511f-411f-91a4-b7c86caec831"
+    udp: true
+    encryption: "none"
+    servername: "1fckUssrNb.2eudh6Nc7l.workErs.deV"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "1fckUssrNb.2eudh6Nc7l.workErs.deV"
+
   - name: "🇬🇧GB-408M-[9b1698/58e331]"
     type: "vless"
     server: "185.250.72.155"
@@ -119,6 +178,22 @@ proxies:
     password: "amazonskr05"
     udp: true
 
+  - name: "🇺🇸US-21M-[bba9f7/450c93]"
+    type: "vless"
+    server: "176.126.122.121"
+    port: 443
+    uuid: "231311a2-2999-423a-9670-5e63604fdc30"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "cdn2.worldoftanks.com"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4"
+      short-id: ""
+    network: "tcp"
+
   - name: "🇲🇾MY-82M-[c7c13d/9d2bbf]"
     type: "ss"
     server: "47.250.51.167"
@@ -126,6 +201,39 @@ proxies:
     cipher: "aes-256-cfb"
     password: "amazonskr05"
     udp: true
+
+  - name: "🇸🇬SG-114M-[cdf32f/192c7e]"
+    type: "vless"
+    server: "96.9.212.155"
+    port: 443
+    uuid: "e8bc7c8c-835c-485c-844d-d6cec6d2d3b0"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    tls: true
+    reality-opts:
+      public-key: "2oBpjESCS0Np7XA3MbuPIsImBCZi-Cx3dO1zmuU-vkc"
+      short-id: "cf2d7ad45f0bca98"
+    network: "tcp"
+
+  - name: "🇺🇸US-65M-[ebd88b/8105d8]"
+    type: "vless"
+    server: "a67a39g.us12.safetunn.shop"
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    udp: true
+    encryption: "none"
+    servername: "a67a39g.us12.safetunn.shop"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs"
+      short-id: "28b99a1914c6d218"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "27275890f08a"
 
 proxy-groups:
   - name: "GLOBAL"
@@ -136,14 +244,21 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
+      - "🇬🇧GB-367M-[0591b9/8789c2]"
       - "🇬🇧GB-366M-[0591b9/df525e]"
-      - "🇭🇷HR-47M-[33f749/98e5c5]"
-      - "🇭🇷HR-40M-[39c31b/5f180e]"
-      - "🇷🇸RS-264M-[452747/098506]"
+      - "🇭🇷HR-120M-[33f749/98e5c5]"
+      - "🇭🇷HR-86M-[39c31b/5f180e]"
+      - "🇫🇷FR-355M-[3d908b/143242]"
+      - "🇳🇱NL-60M-[3dabe9/885539]"
+      - "🇷🇸RS-228M-[452747/098506]"
       - "🇭🇷HR-64M-[708ab3/2363e7]"
+      - "🇩🇪DE-225M-[9aca05/684536]"
       - "🇬🇧GB-408M-[9b1698/58e331]"
       - "🇲🇾MY-81M-[9cf8b2/f9ab70]"
+      - "🇺🇸US-21M-[bba9f7/450c93]"
       - "🇲🇾MY-82M-[c7c13d/9d2bbf]"
+      - "🇸🇬SG-114M-[cdf32f/192c7e]"
+      - "🇺🇸US-65M-[ebd88b/8105d8]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
