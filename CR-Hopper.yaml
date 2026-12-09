@@ -28,7 +28,59 @@ proxies:
         max-connections: "3"
       x-padding-bytes: "100-500"
 
-  - name: "🇩🇪DE-342M-[9aca05/a8ff88]"
+  - name: "🇳🇱NL-167M-[2b7997/758799]"
+    type: "vless"
+    server: "atelier.marmeliones.ru"
+    port: 30123
+    uuid: "b214c5ce-6da1-492d-a166-da051607878b"
+    udp: true
+    encryption: "none"
+    servername: "atelier.marmeliones.ru"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+    tls: true
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "studio.asset.v2.SyncService"
+
+  - name: "🇹🇷TR-94M-[3068ac/a1b3bb]"
+    type: "vless"
+    server: "tr.trapxan.ir"
+    port: 2087
+    uuid: "2807bbe1-112e-4af2-b35b-772b9ab43d61"
+    udp: true
+    encryption: "none"
+    servername: "tr.trapxan.ir"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+      - "h3"
+    tls: true
+    network: "tcp"
+
+  - name: "🇹🇷TR-51M-[83548b/f241a7]"
+    type: "vless"
+    server: "tr.trapxan.ir"
+    port: 2053
+    uuid: "2807bbe1-112e-4af2-b35b-772b9ab43d61"
+    udp: true
+    encryption: "none"
+    servername: "tr.trapxan.ir"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+      - "h3"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/Telegram---BaleNet---BaleNet---BaleNet---BaleNet"
+      headers:
+        Host: "tr.trapxan.ir"
+
+  - name: "🇩🇪DE-202M-[9aca05/a8ff88]"
     type: "vless"
     server: "94.247.142.1"
     port: 443
@@ -61,6 +113,57 @@ proxies:
     grpc-opts:
       grpc-service-name: "Arma2ra"
 
+  - name: "🇳🇱NL-270M-[ad4cc8/855c0c]"
+    type: "vless"
+    server: "45.9.14.2"
+    port: 30123
+    uuid: "b214c5ce-6da1-492d-a166-da051607878b"
+    udp: true
+    encryption: "none"
+    packet-encoding: "xudp"
+    servername: "atelier.marmeliones.ru"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+    tls: true
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "studio.asset.v2.SyncService"
+
+  - name: "🇫🇷FR-475M-[bee05d/8b47a3]"
+    type: "vless"
+    server: "222.167.237.177"
+    port: 443
+    uuid: "f4a16e97-d212-4693-aca6-156e7ae21d28"
+    udp: true
+    encryption: "none"
+    servername: "myrtle-sound.cdn.cachefleet.com"
+    client-fingerprint: "qq"
+    tls: true
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "86851c9f1da3ba07"
+
+  - name: "🇹🇷TR-280M-[e4ec74/5ce2b9]"
+    type: "vless"
+    server: "tr.trapxan.ir"
+    port: 8443
+    uuid: "2807bbe1-112e-4af2-b35b-772b9ab43d61"
+    udp: true
+    encryption: "none"
+    servername: "tr.trapxan.ir"
+    client-fingerprint: "firefox"
+    alpn:
+      - "http/1.1"
+      - "h2"
+      - "h3"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/Telegram---BaleNet---BaleNet---BaleNet---BaleNet"
+      headers:
+        Host: "tr.trapxan.ir"
+
 proxy-groups:
   - name: "GLOBAL"
     type: select
@@ -71,8 +174,14 @@ proxy-groups:
     type: select
     proxies:
       - "🇫🇮FI-490M-[241aae/3eba47]"
-      - "🇩🇪DE-342M-[9aca05/a8ff88]"
+      - "🇳🇱NL-167M-[2b7997/758799]"
+      - "🇹🇷TR-94M-[3068ac/a1b3bb]"
+      - "🇹🇷TR-51M-[83548b/f241a7]"
+      - "🇩🇪DE-202M-[9aca05/a8ff88]"
       - "🇳🇱NL-107M-[aae6f7/ee6089]"
+      - "🇳🇱NL-270M-[ad4cc8/855c0c]"
+      - "🇫🇷FR-475M-[bee05d/8b47a3]"
+      - "🇹🇷TR-280M-[e4ec74/5ce2b9]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
