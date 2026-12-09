@@ -6,6 +6,44 @@ log-level: warning
 ipv6: false
 
 proxies:
+  - name: "🇫🇮FI-490M-[241aae/3eba47]"
+    type: "vless"
+    server: "r9.pythonmakemigreat.wiki"
+    port: 8443
+    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
+    udp: true
+    encryption: "none"
+    packet-encoding: "xudp"
+    servername: "stream.study.golangwikito.cfd"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI"
+      short-id: ""
+    network: "xhttp"
+    xhttp-opts:
+      path: "/"
+      mode: "packet-up"
+      reuse-settings:
+        max-connections: "3"
+      x-padding-bytes: "100-500"
+
+  - name: "🇩🇪DE-342M-[9aca05/a8ff88]"
+    type: "vless"
+    server: "94.247.142.1"
+    port: 443
+    uuid: "528dbfe8-d8bc-4fc6-b043-7f8997cffbfe"
+    udp: true
+    encryption: "none"
+    servername: "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
+
   - name: "🇳🇱NL-107M-[aae6f7/ee6089]"
     type: "vless"
     server: "89.150.34.120"
@@ -32,6 +70,8 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
+      - "🇫🇮FI-490M-[241aae/3eba47]"
+      - "🇩🇪DE-342M-[9aca05/a8ff88]"
       - "🇳🇱NL-107M-[aae6f7/ee6089]"
 
 rules:
