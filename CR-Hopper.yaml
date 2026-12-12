@@ -6,7 +6,7 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇫🇮FI-277M-[241aae/3eba47]"
+  - name: "🇫🇮FI-200M-[241aae/3eba47]"
     type: "vless"
     server: "r9.pythonmakemigreat.wiki"
     port: 8443
@@ -27,6 +27,18 @@ proxies:
       reuse-settings:
         max-connections: "3"
       x-padding-bytes: "100-500"
+
+  - name: "🇳🇱NL-275M-[3306a1/cbd233]"
+    type: "trojan"
+    server: "nltrj2.cryposikel.ru"
+    port: 443
+    password: "AQnjHrSSU8Lrc1pXsydoVRKAo-fp_04j"
+    udp: true
+    sni: "nltrj2.cryposikel.ru"
+    client-fingerprint: "qq"
+    network: "ws"
+    ws-opts:
+      path: "/trojan"
 
   - name: "🇳🇱NL-269M-[382b8e/cad7fa]"
     type: "vless"
@@ -60,6 +72,22 @@ proxies:
       short-id: "76fcb5564b425e62"
     network: "tcp"
 
+  - name: "🇹🇷TR-351M-[854177/335064]"
+    type: "vless"
+    server: "laptop.samesung.tr"
+    port: 16400
+    uuid: "4eb6facf-58d3-4fd9-8fe7-e98f24e47c55"
+    udp: true
+    encryption: "none"
+    tls: false
+    network: "http"
+    http-opts:
+      path:
+        - "/"
+      headers:
+        Host:
+          - "www.dynu.com"
+
   - name: "🇳🇱NL-187M-[98c1b0/d4b887]"
     type: "vless"
     server: "194.113.106.211"
@@ -92,6 +120,23 @@ proxies:
       short-id: "efdd4e2f7510d814"
     network: "tcp"
 
+  - name: "🇩🇪DE-306M-[da1f1a/7f5fc6]"
+    type: "vless"
+    server: "94.228.173.144"
+    port: 443
+    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "avacado.chick-chirik.com"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+    tls: true
+    reality-opts:
+      public-key: "bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY"
+      short-id: "4098a82e9c343413"
+    network: "tcp"
+
 proxy-groups:
   - name: "GLOBAL"
     type: select
@@ -101,11 +146,14 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
-      - "🇫🇮FI-277M-[241aae/3eba47]"
+      - "🇫🇮FI-200M-[241aae/3eba47]"
+      - "🇳🇱NL-275M-[3306a1/cbd233]"
       - "🇳🇱NL-269M-[382b8e/cad7fa]"
       - "🇳🇱NL-277M-[739c44/5ac429]"
+      - "🇹🇷TR-351M-[854177/335064]"
       - "🇳🇱NL-187M-[98c1b0/d4b887]"
       - "🇩🇪DE-306M-[9ba526/bd23dd]"
+      - "🇩🇪DE-306M-[da1f1a/7f5fc6]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
