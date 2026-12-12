@@ -56,6 +56,23 @@ proxies:
       short-id: "efdd4e2f7510d814"
     network: "tcp"
 
+  - name: "🇵🇱PL-177M-[719bd4/9ee1dd]"
+    type: "vless"
+    server: "fenjournal.novacelestia.live"
+    port: 443
+    uuid: "48289373-b721-437e-88bf-643d4ba37d5f"
+    udp: true
+    encryption: "none"
+    servername: "fenjournal.novacelestia.live"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+    tls: true
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "glush.pl.wifi.v1"
+      grpc-authority: "fenjournal.novacelestia.live"
+
   - name: "🇳🇱NL-277M-[739c44/5ac429]"
     type: "vless"
     server: "5.255.121.5"
@@ -72,7 +89,23 @@ proxies:
       short-id: "76fcb5564b425e62"
     network: "tcp"
 
-  - name: "🇹🇷TR-351M-[854177/335064]"
+  - name: "🇰🇿KZ-98M-[7db68f/e5a5a9]"
+    type: "vless"
+    server: "176.108.255.7"
+    port: 443
+    uuid: "2c503dae-01ce-48f3-9cca-2bfd360d0e5a"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "kz2.nfnpx.online"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "if1tUCGOslh60ZU0LF1OxjdcN-PzifjL0AIg2DwA7WQ"
+      short-id: "c47eebaddf019503"
+    network: "tcp"
+
+  - name: "🇹🇷TR-26M-[854177/335064]"
     type: "vless"
     server: "laptop.samesung.tr"
     port: 16400
@@ -120,7 +153,7 @@ proxies:
       short-id: "efdd4e2f7510d814"
     network: "tcp"
 
-  - name: "🇩🇪DE-306M-[da1f1a/7f5fc6]"
+  - name: "🇩🇪DE-124M-[da1f1a/7f5fc6]"
     type: "vless"
     server: "94.228.173.144"
     port: 443
@@ -149,11 +182,13 @@ proxy-groups:
       - "🇫🇮FI-200M-[241aae/3eba47]"
       - "🇳🇱NL-275M-[3306a1/cbd233]"
       - "🇳🇱NL-269M-[382b8e/cad7fa]"
+      - "🇵🇱PL-177M-[719bd4/9ee1dd]"
       - "🇳🇱NL-277M-[739c44/5ac429]"
-      - "🇹🇷TR-351M-[854177/335064]"
+      - "🇰🇿KZ-98M-[7db68f/e5a5a9]"
+      - "🇹🇷TR-26M-[854177/335064]"
       - "🇳🇱NL-187M-[98c1b0/d4b887]"
       - "🇩🇪DE-306M-[9ba526/bd23dd]"
-      - "🇩🇪DE-306M-[da1f1a/7f5fc6]"
+      - "🇩🇪DE-124M-[da1f1a/7f5fc6]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
