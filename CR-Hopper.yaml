@@ -6,6 +6,44 @@ log-level: warning
 ipv6: false
 
 proxies:
+  - name: "🇫🇮FI-277M-[241aae/3eba47]"
+    type: "vless"
+    server: "r9.pythonmakemigreat.wiki"
+    port: 8443
+    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
+    udp: true
+    encryption: "none"
+    packet-encoding: "xudp"
+    servername: "stream.study.golangwikito.cfd"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI"
+      short-id: ""
+    network: "xhttp"
+    xhttp-opts:
+      path: "/"
+      mode: "packet-up"
+      reuse-settings:
+        max-connections: "3"
+      x-padding-bytes: "100-500"
+
+  - name: "🇳🇱NL-269M-[382b8e/cad7fa]"
+    type: "vless"
+    server: "48.103.141.23"
+    port: 443
+    uuid: "122153a9-76e6-459e-a41c-415406cd9505"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "48.103.141.23"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "_jUsh1nhmRzSt51GOSIdkDpS9vgH-pKVfLC_--V0k3c"
+      short-id: "efdd4e2f7510d814"
+    network: "tcp"
+
   - name: "🇳🇱NL-277M-[739c44/5ac429]"
     type: "vless"
     server: "5.255.121.5"
@@ -22,7 +60,7 @@ proxies:
       short-id: "76fcb5564b425e62"
     network: "tcp"
 
-  - name: "🇳🇱NL-132M-[98c1b0/d4b887]"
+  - name: "🇳🇱NL-187M-[98c1b0/d4b887]"
     type: "vless"
     server: "194.113.106.211"
     port: 20115
@@ -38,6 +76,22 @@ proxies:
     grpc-opts:
       grpc-service-name: "vosk-grpc"
 
+  - name: "🇩🇪DE-306M-[9ba526/bd23dd]"
+    type: "vless"
+    server: "195.226.89.5"
+    port: 443
+    uuid: "122153a9-76e6-459e-a41c-415406cd9505"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "195.226.89.5"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "_jUsh1nhmRzSt51GOSIdkDpS9vgH-pKVfLC_--V0k3c"
+      short-id: "efdd4e2f7510d814"
+    network: "tcp"
+
 proxy-groups:
   - name: "GLOBAL"
     type: select
@@ -47,8 +101,11 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
+      - "🇫🇮FI-277M-[241aae/3eba47]"
+      - "🇳🇱NL-269M-[382b8e/cad7fa]"
       - "🇳🇱NL-277M-[739c44/5ac429]"
-      - "🇳🇱NL-132M-[98c1b0/d4b887]"
+      - "🇳🇱NL-187M-[98c1b0/d4b887]"
+      - "🇩🇪DE-306M-[9ba526/bd23dd]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
