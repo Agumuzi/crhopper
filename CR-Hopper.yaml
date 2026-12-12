@@ -6,7 +6,52 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇫🇮FI-193M-[241aae/3eba47]"
+  - name: "🇫🇮FI-276M-[00f50f/50ab17]"
+    type: "vless"
+    server: "gw4.securecdn-app.xyz"
+    port: 24805
+    uuid: "7150c321-206b-48f8-a037-ea6daba433a4"
+    udp: true
+    encryption: "none"
+    servername: "manitu.de"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "UtW9-8Qiu1WuAyEtU1fi03ACTTxKRGuNPzX4jUq7WRs"
+      short-id: "81d75a75bd101798"
+    network: "xhttp"
+    xhttp-opts:
+      path: "/x"
+      mode: "packet-up"
+      reuse-settings:
+        c-max-reuse-times: "300-400"
+        h-keep-alive-period: 15
+        h-max-request-times: "600-900"
+        h-max-reusable-secs: "1800-3000"
+        max-connections: 3
+      x-padding-header: "X-Request-Token"
+      x-padding-key: "auth"
+      x-padding-method: "tokenish"
+      x-padding-obfs-mode: true
+      x-padding-placement: "header"
+
+  - name: "🇳🇱NL-276M-[22a6ce/3c3f6f]"
+    type: "vless"
+    server: "84.75.64.157"
+    port: 443
+    uuid: "639beca6-8b7c-4f26-b0ea-b06148eec3ce"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "3f5607t.nl20.safetunn.shop"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk"
+      short-id: "9efb5271d6c5a1c1"
+    network: "tcp"
+
+  - name: "🇫🇮FI-276M-[241aae/3eba47]"
     type: "vless"
     server: "r9.pythonmakemigreat.wiki"
     port: 8443
@@ -28,35 +73,7 @@ proxies:
         max-connections: "3"
       x-padding-bytes: "100-500"
 
-  - name: "🇳🇱NL-275M-[3306a1/cbd233]"
-    type: "trojan"
-    server: "nltrj2.cryposikel.ru"
-    port: 443
-    password: "AQnjHrSSU8Lrc1pXsydoVRKAo-fp_04j"
-    udp: true
-    sni: "nltrj2.cryposikel.ru"
-    client-fingerprint: "qq"
-    network: "ws"
-    ws-opts:
-      path: "/trojan"
-
-  - name: "🇳🇱NL-269M-[382b8e/cad7fa]"
-    type: "vless"
-    server: "48.103.141.23"
-    port: 443
-    uuid: "122153a9-76e6-459e-a41c-415406cd9505"
-    udp: true
-    encryption: "none"
-    flow: "xtls-rprx-vision"
-    servername: "48.103.141.23"
-    client-fingerprint: "firefox"
-    tls: true
-    reality-opts:
-      public-key: "_jUsh1nhmRzSt51GOSIdkDpS9vgH-pKVfLC_--V0k3c"
-      short-id: "efdd4e2f7510d814"
-    network: "tcp"
-
-  - name: "🇩🇪DE-277M-[3a0a5e/aba586]"
+  - name: "🌐XX-276M-[3a0a5e/aba586]"
     type: "vless"
     server: "hozix.ge.takrah.xyz"
     port: 22
@@ -72,118 +89,59 @@ proxies:
         Host:
           - "hubspot.com"
 
-  - name: "🇵🇱PL-26M-[719bd4/9ee1dd]"
+  - name: "🇷🇺RU-276M-[3bacaa/e05b8b]"
     type: "vless"
-    server: "fenjournal.novacelestia.live"
+    server: "45.151.30.250"
     port: 443
-    uuid: "48289373-b721-437e-88bf-643d4ba37d5f"
-    udp: true
-    encryption: "none"
-    servername: "fenjournal.novacelestia.live"
-    client-fingerprint: "firefox"
-    alpn:
-      - "h2"
-    tls: true
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "glush.pl.wifi.v1"
-      grpc-authority: "fenjournal.novacelestia.live"
-
-  - name: "🇳🇱NL-277M-[739c44/5ac429]"
-    type: "vless"
-    server: "5.255.121.5"
-    port: 443
-    uuid: "2c503dae-01ce-48f3-9cca-2bfd360d0e5a"
+    uuid: "7e38bd8f-c4b6-49c4-8b53-4efb7055dce5"
     udp: true
     encryption: "none"
     flow: "xtls-rprx-vision"
-    servername: "nl4.nfnpx.online"
+    servername: "user-ru24.nfnpx.online"
     client-fingerprint: "firefox"
     tls: true
     reality-opts:
-      public-key: "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I"
-      short-id: "76fcb5564b425e62"
+      public-key: "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30"
+      short-id: "ce4cd8d433634055"
     network: "tcp"
 
-  - name: "🇰🇿KZ-98M-[7db68f/e5a5a9]"
-    type: "vless"
-    server: "176.108.255.7"
-    port: 443
-    uuid: "2c503dae-01ce-48f3-9cca-2bfd360d0e5a"
+  - name: "🇳🇱NL-35M-[7c0ad2/e7887a]"
+    type: "ss"
+    server: "netherlandemg.zeromusix.top"
+    port: 6464
+    cipher: "chacha20-ietf-poly1305"
+    password: "I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM"
     udp: true
-    encryption: "none"
-    flow: "xtls-rprx-vision"
-    servername: "kz2.nfnpx.online"
-    client-fingerprint: "firefox"
-    tls: true
-    reality-opts:
-      public-key: "if1tUCGOslh60ZU0LF1OxjdcN-PzifjL0AIg2DwA7WQ"
-      short-id: "c47eebaddf019503"
-    network: "tcp"
 
-  - name: "🇹🇷TR-26M-[854177/335064]"
+  - name: "🇳🇱NL-141M-[a190f7/ed8b9a]"
     type: "vless"
-    server: "laptop.samesung.tr"
-    port: 16400
-    uuid: "4eb6facf-58d3-4fd9-8fe7-e98f24e47c55"
+    server: "170.114.45.239"
+    port: 2095
+    uuid: "ed809ef1-338d-4355-b9e8-2de0e522202f"
     udp: true
     encryption: "none"
+    servername: "render.com"
     tls: false
-    network: "http"
-    http-opts:
-      path:
-        - "/"
+    network: "ws"
+    ws-opts:
+      path: "/"
       headers:
-        Host:
-          - "www.dynu.com"
+        Host: "xn--alspeedtest.net.onlinewebsite24.ir"
+      v2ray-http-upgrade: true
 
-  - name: "🇳🇱NL-187M-[98c1b0/d4b887]"
+  - name: "🇺🇸US-32M-[feac54/daddc1]"
     type: "vless"
-    server: "194.113.106.211"
-    port: 20115
-    uuid: "9900b5a6-b584-433b-80f9-6fb63cf28a1d"
-    udp: true
-    encryption: "none"
-    servername: "multilocation.voskvpn.ru"
-    client-fingerprint: "firefox"
-    alpn:
-      - "h2"
-    tls: true
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "vosk-grpc"
-
-  - name: "🇩🇪DE-306M-[9ba526/bd23dd]"
-    type: "vless"
-    server: "195.226.89.5"
+    server: "usa-tcp.h1.vpnprime.ru"
     port: 443
-    uuid: "122153a9-76e6-459e-a41c-415406cd9505"
+    uuid: "cd600c44-1030-4a83-aab0-39ce3504c22d"
     udp: true
     encryption: "none"
-    flow: "xtls-rprx-vision"
-    servername: "195.226.89.5"
+    servername: "794b2ft.us9.hopnode.icu"
     client-fingerprint: "firefox"
     tls: true
     reality-opts:
-      public-key: "_jUsh1nhmRzSt51GOSIdkDpS9vgH-pKVfLC_--V0k3c"
-      short-id: "efdd4e2f7510d814"
-    network: "tcp"
-
-  - name: "🇩🇪DE-124M-[da1f1a/7f5fc6]"
-    type: "vless"
-    server: "94.228.173.144"
-    port: 443
-    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
-    udp: true
-    encryption: "none"
-    flow: "xtls-rprx-vision"
-    servername: "avacado.chick-chirik.com"
-    client-fingerprint: "chrome"
-    skip-cert-verify: true
-    tls: true
-    reality-opts:
-      public-key: "bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY"
-      short-id: "4098a82e9c343413"
+      public-key: "TdAhn-R7afHIL9xeIgjd6yJ62UNTA3NAaJuN9DM5oBE"
+      short-id: "8885adebb7620569"
     network: "tcp"
 
 proxy-groups:
@@ -195,17 +153,14 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
-      - "🇫🇮FI-193M-[241aae/3eba47]"
-      - "🇳🇱NL-275M-[3306a1/cbd233]"
-      - "🇳🇱NL-269M-[382b8e/cad7fa]"
-      - "🇩🇪DE-277M-[3a0a5e/aba586]"
-      - "🇵🇱PL-26M-[719bd4/9ee1dd]"
-      - "🇳🇱NL-277M-[739c44/5ac429]"
-      - "🇰🇿KZ-98M-[7db68f/e5a5a9]"
-      - "🇹🇷TR-26M-[854177/335064]"
-      - "🇳🇱NL-187M-[98c1b0/d4b887]"
-      - "🇩🇪DE-306M-[9ba526/bd23dd]"
-      - "🇩🇪DE-124M-[da1f1a/7f5fc6]"
+      - "🇫🇮FI-276M-[00f50f/50ab17]"
+      - "🇳🇱NL-276M-[22a6ce/3c3f6f]"
+      - "🇫🇮FI-276M-[241aae/3eba47]"
+      - "🌐XX-276M-[3a0a5e/aba586]"
+      - "🇷🇺RU-276M-[3bacaa/e05b8b]"
+      - "🇳🇱NL-35M-[7c0ad2/e7887a]"
+      - "🇳🇱NL-141M-[a190f7/ed8b9a]"
+      - "🇺🇸US-32M-[feac54/daddc1]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
