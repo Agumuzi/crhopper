@@ -56,6 +56,22 @@ proxies:
       short-id: "efdd4e2f7510d814"
     network: "tcp"
 
+  - name: "🌐XX-539M-[3a0a5e/aba586]"
+    type: "vless"
+    server: "hozix.ge.takrah.xyz"
+    port: 22
+    uuid: "4bc774b9-d313-4db1-badf-8c11fca077ac"
+    udp: true
+    encryption: "mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE"
+    tls: false
+    network: "http"
+    http-opts:
+      path:
+        - "/"
+      headers:
+        Host:
+          - "hubspot.com"
+
   - name: "🇵🇱PL-26M-[719bd4/9ee1dd]"
     type: "vless"
     server: "fenjournal.novacelestia.live"
@@ -182,6 +198,7 @@ proxy-groups:
       - "🇫🇮FI-193M-[241aae/3eba47]"
       - "🇳🇱NL-275M-[3306a1/cbd233]"
       - "🇳🇱NL-269M-[382b8e/cad7fa]"
+      - "🌐XX-539M-[3a0a5e/aba586]"
       - "🇵🇱PL-26M-[719bd4/9ee1dd]"
       - "🇳🇱NL-277M-[739c44/5ac429]"
       - "🇰🇿KZ-98M-[7db68f/e5a5a9]"
