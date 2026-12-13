@@ -67,7 +67,7 @@ proxies:
       short-id: "9efb5271d6c5a1c1"
     network: "tcp"
 
-  - name: "🇫🇮FI-276M-[241aae/3eba47]"
+  - name: "🇫🇮FI-461M-[241aae/3eba47]"
     type: "vless"
     server: "r9.pythonmakemigreat.wiki"
     port: 8443
@@ -216,6 +216,19 @@ proxies:
       - "http/1.1"
     tls: true
     network: "tcp"
+
+  - name: "🇵🇱PL-29M-[719bd4/02a4a6]"
+    type: "vless"
+    server: "fenjournal.novacelestia.live"
+    port: 443
+    uuid: "37f72dc8-0cac-4cab-a820-9c911d0011f7"
+    udp: true
+    encryption: "none"
+    servername: "fenjournal.novacelestia.live"
+    tls: true
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "glush.pl.wifi.v1"
 
   - name: "🇵🇹PT-266M-[75604c/4f7e87]"
     type: "trojan"
@@ -486,7 +499,7 @@ proxies:
       short-id: "e4df9a46ae4246b7"
     network: "tcp"
 
-  - name: "🇵🇱PL-156M-[e878d8/1e71b1]"
+  - name: "🇵🇱PL-30M-[e878d8/1e71b1]"
     type: "vless"
     server: "152.234.239.150"
     port: 443
@@ -543,7 +556,7 @@ proxy-groups:
       - "🇫🇮FI-442M-[00f50f/50ab17]"
       - "🇩🇪DE-434M-[12b04a/504aff]"
       - "🇳🇱NL-380M-[22a6ce/3c3f6f]"
-      - "🇫🇮FI-276M-[241aae/3eba47]"
+      - "🇫🇮FI-461M-[241aae/3eba47]"
       - "🇷🇺RU-24M-[2f5084/5818c4]"
       - "🇺🇸US-58M-[37f4f9/bb2302]"
       - "🇩🇪DE-584M-[3a0a5e/aba586]"
@@ -552,6 +565,7 @@ proxy-groups:
       - "🇺🇸US-368M-[4ba719/ae802d]"
       - "🇫🇷FR-124M-[4f44ec/8c56cb]"
       - "🇩🇪DE-285M-[6f13d4/7fc378]"
+      - "🇵🇱PL-29M-[719bd4/02a4a6]"
       - "🇵🇹PT-266M-[75604c/4f7e87]"
       - "🇳🇱NL-35M-[7c0ad2/e7887a]"
       - "🇺🇸US-136M-[7d73d3/cb4417]"
@@ -570,7 +584,7 @@ proxy-groups:
       - "🇩🇪DE-52M-[bdf364/d9037d]"
       - "🇳🇱NL-272M-[c25783/81d689]"
       - "🇫🇮FI-46M-[ceb49c/ad7b25]"
-      - "🇵🇱PL-156M-[e878d8/1e71b1]"
+      - "🇵🇱PL-30M-[e878d8/1e71b1]"
       - "🇫🇮FI-292M-[f4846d/dd614c]"
       - "🇺🇸US-101M-[feac54/daddc1]"
 
