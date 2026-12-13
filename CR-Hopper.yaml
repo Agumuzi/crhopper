@@ -6,7 +6,7 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇫🇮FI-276M-[00f50f/50ab17]"
+  - name: "🇫🇮FI-442M-[00f50f/50ab17]"
     type: "vless"
     server: "gw4.securecdn-app.xyz"
     port: 24805
@@ -35,7 +35,23 @@ proxies:
       x-padding-obfs-mode: true
       x-padding-placement: "header"
 
-  - name: "🇳🇱NL-276M-[22a6ce/3c3f6f]"
+  - name: "🇩🇪DE-434M-[12b04a/504aff]"
+    type: "vless"
+    server: "8.6.112.0"
+    port: 443
+    uuid: "eac64826-e281-49c2-88bf-cd0078675b09"
+    udp: true
+    encryption: "none"
+    servername: "worker3.cexewob845.workers.dev"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/Nu2VsE5wrioADb0C"
+      headers:
+        Host: "worker3.cexewob845.workers.dev"
+
+  - name: "🇳🇱NL-401M-[22a6ce/3c3f6f]"
     type: "vless"
     server: "84.75.64.157"
     port: 443
@@ -51,7 +67,7 @@ proxies:
       short-id: "9efb5271d6c5a1c1"
     network: "tcp"
 
-  - name: "🇫🇮FI-276M-[241aae/3eba47]"
+  - name: "🇫🇮FI-424M-[241aae/3eba47]"
     type: "vless"
     server: "r9.pythonmakemigreat.wiki"
     port: 8443
@@ -73,7 +89,7 @@ proxies:
         max-connections: "3"
       x-padding-bytes: "100-500"
 
-  - name: "🌐XX-276M-[3a0a5e/aba586]"
+  - name: "🇩🇪DE-584M-[3a0a5e/aba586]"
     type: "vless"
     server: "hozix.ge.takrah.xyz"
     port: 22
@@ -105,6 +121,63 @@ proxies:
       short-id: "ce4cd8d433634055"
     network: "tcp"
 
+  - name: "🇺🇸US-67M-[40f41d/fe786e]"
+    type: "vless"
+    server: "45.80.228.94"
+    port: 443
+    uuid: "1cb47241-7a0b-4c21-85b6-b4833772487c"
+    udp: true
+    encryption: "none"
+    servername: "iok.yunn.me"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560"
+      headers:
+        Host: "iok.yunn.me"
+
+  - name: "🇺🇸US-368M-[4ba719/ae802d]"
+    type: "vless"
+    server: "31.77.219.26"
+    port: 8443
+    uuid: "1cb47241-7a0b-4c21-85b6-b4833772487c"
+    udp: true
+    encryption: "none"
+    servername: "iok.yunn.me"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560"
+      headers:
+        Host: "iok.yunn.me"
+
+  - name: "🇫🇷FR-124M-[4f44ec/8c56cb]"
+    type: "trojan"
+    server: "185.239.48.154"
+    port: 8443
+    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    udp: true
+    sni: "likejennie.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+
+  - name: "🇵🇹PT-266M-[75604c/4f7e87]"
+    type: "trojan"
+    server: "194.9.62.42"
+    port: 8443
+    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    udp: true
+    sni: "likejennie.pages.dev"
+    client-fingerprint: "firefox"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "likejennie.pages.dev"
+
   - name: "🇳🇱NL-35M-[7c0ad2/e7887a]"
     type: "ss"
     server: "netherlandemg.zeromusix.top"
@@ -113,7 +186,74 @@ proxies:
     password: "I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM"
     udp: true
 
-  - name: "🇳🇱NL-141M-[a190f7/ed8b9a]"
+  - name: "🇺🇸US-136M-[7d73d3/cb4417]"
+    type: "vless"
+    server: "185.34.52.197"
+    port: 443
+    uuid: "1cb47241-7a0b-4c21-85b6-b4833772487c"
+    udp: true
+    encryption: "none"
+    servername: "iok.yunn.me"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560"
+      headers:
+        Host: "iok.yunn.me"
+
+  - name: "🇷🇺RU-65M-[9294d5/0ef912]"
+    type: "vless"
+    server: "chatgpt.com"
+    port: 443
+    uuid: "64726966-0000-4000-8000-740000000000"
+    udp: true
+    encryption: "none"
+    packet-encoding: "xudp"
+    servername: "parsa-panel-dy55x.railway1385-2a46.workers.dev"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/drift"
+      headers:
+        Host: "parsa-panel-dy55x.railway1385-2a46.workers.dev"
+
+  - name: "🇩🇪DE-375M-[9aca05/03296e]"
+    type: "vless"
+    server: "94.247.142.1"
+    port: 443
+    uuid: "528dbfe8-d8bc-4fc6-b043-7f8997cffbfe"
+    udp: true
+    encryption: "none"
+    servername: "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
+
+  - name: "🇺🇸US-345M-[a1421c/f827aa]"
+    type: "vless"
+    server: "217.60.60.38"
+    port: 443
+    uuid: "1cb47241-7a0b-4c21-85b6-b4833772487c"
+    udp: true
+    encryption: "none"
+    servername: "iok.yunn.me"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560"
+      headers:
+        Host: "iok.yunn.me"
+
+  - name: "🇳🇱NL-24M-[a190f7/ed8b9a]"
     type: "vless"
     server: "170.114.45.239"
     port: 2095
@@ -129,7 +269,58 @@ proxies:
         Host: "xn--alspeedtest.net.onlinewebsite24.ir"
       v2ray-http-upgrade: true
 
-  - name: "🇺🇸US-32M-[feac54/daddc1]"
+  - name: "🇩🇪DE-68M-[a341b1/51dab6]"
+    type: "hysteria2"
+    server: "188.225.39.176"
+    port: 443
+    password: "0xJ5rAQVkpnQxcwec26DWh"
+    udp: true
+    sni: "www.godotengine.org"
+    skip-cert-verify: true
+
+  - name: "🇩🇪DE-321M-[b26059/9379b9]"
+    type: "vless"
+    server: "www.buydomains.com"
+    port: 443
+    uuid: "4d945644-69ab-47e0-98b3-d43a6313135d"
+    udp: true
+    encryption: "none"
+    packet-encoding: "xudp"
+    servername: "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/vl/SaXqikbSPA3ImtmZKAFin?ed=2560"
+      headers:
+        Host: "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
+
+  - name: "🇩🇪DE-72M-[bdf364/d9037d]"
+    type: "hysteria2"
+    server: "188.225.38.181"
+    port: 443
+    password: "0xJ5rAQVkpnQxcwec26DWh"
+    udp: true
+    sni: "www.godotengine.org"
+    skip-cert-verify: true
+
+  - name: "🇫🇮FI-292M-[f4846d/dd614c]"
+    type: "vless"
+    server: "66.81.247.6"
+    port: 2096
+    uuid: "619266a9-9278-4727-8608-e6927b3d4afc"
+    udp: true
+    encryption: "none"
+    servername: "Mp4HRxZWokFDt8e5z9.7GDi7bdlmm.WoRKerS.DEv"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "Mp4HRxZWokFDt8e5z9.7GDi7bdlmm.WoRKerS.DEv"
+
+  - name: "🇺🇸US-69M-[feac54/daddc1]"
     type: "vless"
     server: "usa-tcp.h1.vpnprime.ru"
     port: 443
@@ -153,14 +344,27 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
-      - "🇫🇮FI-276M-[00f50f/50ab17]"
-      - "🇳🇱NL-276M-[22a6ce/3c3f6f]"
-      - "🇫🇮FI-276M-[241aae/3eba47]"
-      - "🌐XX-276M-[3a0a5e/aba586]"
+      - "🇫🇮FI-442M-[00f50f/50ab17]"
+      - "🇩🇪DE-434M-[12b04a/504aff]"
+      - "🇳🇱NL-401M-[22a6ce/3c3f6f]"
+      - "🇫🇮FI-424M-[241aae/3eba47]"
+      - "🇩🇪DE-584M-[3a0a5e/aba586]"
       - "🇷🇺RU-276M-[3bacaa/e05b8b]"
+      - "🇺🇸US-67M-[40f41d/fe786e]"
+      - "🇺🇸US-368M-[4ba719/ae802d]"
+      - "🇫🇷FR-124M-[4f44ec/8c56cb]"
+      - "🇵🇹PT-266M-[75604c/4f7e87]"
       - "🇳🇱NL-35M-[7c0ad2/e7887a]"
-      - "🇳🇱NL-141M-[a190f7/ed8b9a]"
-      - "🇺🇸US-32M-[feac54/daddc1]"
+      - "🇺🇸US-136M-[7d73d3/cb4417]"
+      - "🇷🇺RU-65M-[9294d5/0ef912]"
+      - "🇩🇪DE-375M-[9aca05/03296e]"
+      - "🇺🇸US-345M-[a1421c/f827aa]"
+      - "🇳🇱NL-24M-[a190f7/ed8b9a]"
+      - "🇩🇪DE-68M-[a341b1/51dab6]"
+      - "🇩🇪DE-321M-[b26059/9379b9]"
+      - "🇩🇪DE-72M-[bdf364/d9037d]"
+      - "🇫🇮FI-292M-[f4846d/dd614c]"
+      - "🇺🇸US-69M-[feac54/daddc1]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
