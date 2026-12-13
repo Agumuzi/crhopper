@@ -51,7 +51,7 @@ proxies:
       headers:
         Host: "worker3.cexewob845.workers.dev"
 
-  - name: "🇳🇱NL-401M-[22a6ce/3c3f6f]"
+  - name: "🇳🇱NL-276M-[22a6ce/3c3f6f]"
     type: "vless"
     server: "84.75.64.157"
     port: 443
@@ -67,7 +67,7 @@ proxies:
       short-id: "9efb5271d6c5a1c1"
     network: "tcp"
 
-  - name: "🇫🇮FI-424M-[241aae/3eba47]"
+  - name: "🇫🇮FI-276M-[241aae/3eba47]"
     type: "vless"
     server: "r9.pythonmakemigreat.wiki"
     port: 8443
@@ -88,6 +88,44 @@ proxies:
       reuse-settings:
         max-connections: "3"
       x-padding-bytes: "100-500"
+
+  - name: "🇷🇺RU-24M-[2f5084/5818c4]"
+    type: "vless"
+    server: "kdym64e4.edgecdn.pro"
+    port: 443
+    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
+    udp: true
+    encryption: "none"
+    servername: "warmgull.com"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/api/v1/upload"
+      host: "warmgull.com"
+      mode: "auto"
+      reuse-settings:
+        c-max-reuse-times: "64-128"
+        max-concurrency: "16-32"
+        max-connections: 0
+      sc-max-each-post-bytes: 1000000
+      sc-min-posts-interval-ms: 30
+      x-padding-bytes: "100-1000"
+
+  - name: "🇺🇸US-58M-[37f4f9/bb2302]"
+    type: "vless"
+    server: "84.75.64.196"
+    port: 443
+    uuid: "cd600c44-1030-4a83-aab0-39ce3504c22d"
+    udp: true
+    encryption: "none"
+    servername: "794b2ft.us9.hopnode.icu"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "TdAhn-R7afHIL9xeIgjd6yJ62UNTA3NAaJuN9DM5oBE"
+      short-id: "8885adebb7620569"
+    network: "tcp"
 
   - name: "🇩🇪DE-584M-[3a0a5e/aba586]"
     type: "vless"
@@ -278,6 +316,22 @@ proxies:
     sni: "www.godotengine.org"
     skip-cert-verify: true
 
+  - name: "🇫🇮FI-173M-[a66d48/d4bc21]"
+    type: "vless"
+    server: "f0d6a8t.fi10.hopnode.icu"
+    port: 443
+    uuid: "51413ff2-53af-4354-9423-e6e375168439"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "f0d6a8t.fi10.hopnode.icu"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs"
+      short-id: "e4df9a46ae4246b7"
+    network: "tcp"
+
   - name: "🇩🇪DE-321M-[b26059/9379b9]"
     type: "vless"
     server: "www.buydomains.com"
@@ -295,6 +349,23 @@ proxies:
       headers:
         Host: "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
 
+  - name: "🇫🇮FI-276M-[b5b83a/d40a8f]"
+    type: "vless"
+    server: "130.49.10.4"
+    port: 8443
+    uuid: "00754787-07b0-f4b2-912e-a73ac0adcfb0"
+    udp: true
+    encryption: "none"
+    servername: "download.nvidia.com"
+    client-fingerprint: "chrome"
+    tls: true
+    reality-opts:
+      public-key: "FOQzn10eHqu4F5xOxiXW2bTDG8lH4TdOXP6A5rDqKFk"
+      short-id: ""
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "TunService"
+
   - name: "🇩🇪DE-72M-[bdf364/d9037d]"
     type: "hysteria2"
     server: "188.225.38.181"
@@ -303,6 +374,22 @@ proxies:
     udp: true
     sni: "www.godotengine.org"
     skip-cert-verify: true
+
+  - name: "🇳🇱NL-276M-[c25783/81d689]"
+    type: "vless"
+    server: "3f5607t.nl20.safetunn.shop"
+    port: 443
+    uuid: "639beca6-8b7c-4f26-b0ea-b06148eec3ce"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "3f5607t.nl20.safetunn.shop"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk"
+      short-id: "9efb5271d6c5a1c1"
+    network: "tcp"
 
   - name: "🇫🇮FI-292M-[f4846d/dd614c]"
     type: "vless"
@@ -320,7 +407,7 @@ proxies:
       headers:
         Host: "Mp4HRxZWokFDt8e5z9.7GDi7bdlmm.WoRKerS.DEv"
 
-  - name: "🇺🇸US-69M-[feac54/daddc1]"
+  - name: "🇺🇸US-101M-[feac54/daddc1]"
     type: "vless"
     server: "usa-tcp.h1.vpnprime.ru"
     port: 443
@@ -346,8 +433,10 @@ proxy-groups:
     proxies:
       - "🇫🇮FI-442M-[00f50f/50ab17]"
       - "🇩🇪DE-434M-[12b04a/504aff]"
-      - "🇳🇱NL-401M-[22a6ce/3c3f6f]"
-      - "🇫🇮FI-424M-[241aae/3eba47]"
+      - "🇳🇱NL-276M-[22a6ce/3c3f6f]"
+      - "🇫🇮FI-276M-[241aae/3eba47]"
+      - "🇷🇺RU-24M-[2f5084/5818c4]"
+      - "🇺🇸US-58M-[37f4f9/bb2302]"
       - "🇩🇪DE-584M-[3a0a5e/aba586]"
       - "🇷🇺RU-276M-[3bacaa/e05b8b]"
       - "🇺🇸US-67M-[40f41d/fe786e]"
@@ -361,10 +450,13 @@ proxy-groups:
       - "🇺🇸US-345M-[a1421c/f827aa]"
       - "🇳🇱NL-24M-[a190f7/ed8b9a]"
       - "🇩🇪DE-68M-[a341b1/51dab6]"
+      - "🇫🇮FI-173M-[a66d48/d4bc21]"
       - "🇩🇪DE-321M-[b26059/9379b9]"
+      - "🇫🇮FI-276M-[b5b83a/d40a8f]"
       - "🇩🇪DE-72M-[bdf364/d9037d]"
+      - "🇳🇱NL-276M-[c25783/81d689]"
       - "🇫🇮FI-292M-[f4846d/dd614c]"
-      - "🇺🇸US-69M-[feac54/daddc1]"
+      - "🇺🇸US-101M-[feac54/daddc1]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
