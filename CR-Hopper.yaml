@@ -60,6 +60,22 @@ proxies:
         max-connections: "3"
       x-padding-bytes: "100-500"
 
+  - name: "🇵🇱PL-148M-[2b4ff4/e223e9]"
+    type: "vless"
+    server: "200.165.226.254"
+    port: 25565
+    uuid: "05fc7e85-546c-4439-9be7-8f3870949373"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "kookas.fi"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA"
+      short-id: "43dcff53849b81e6"
+    network: "tcp"
+
   - name: "🇵🇱PL-34M-[353d8d/ec8989]"
     type: "vless"
     server: "pl-auto.nuvio.ink"
@@ -421,7 +437,7 @@ proxies:
       headers:
         Host: "Mp4HRxZWokFDt8e5z9.7GDi7bdlmm.WoRKerS.DEv"
 
-  - name: "🌐XX-27M-[fdd4e0/67fa4b]"
+  - name: "🇺🇸US-36M-[fdd4e0/67fa4b]"
     type: "ss"
     server: "47.251.252.188"
     port: 443
@@ -473,6 +489,7 @@ proxy-groups:
       - "🇩🇪DE-373M-[12b04a/a8dbd4]"
       - "🇩🇪DE-275M-[1caa29/fe61ae]"
       - "🇫🇮FI-341M-[241aae/3eba47]"
+      - "🇵🇱PL-148M-[2b4ff4/e223e9]"
       - "🇵🇱PL-34M-[353d8d/ec8989]"
       - "🇳🇱NL-78M-[3c8efd/e8ed97]"
       - "🇺🇸US-83M-[40f41d/fe786e]"
@@ -495,7 +512,7 @@ proxy-groups:
       - "🇫🇮FI-405M-[eea041/181bf9]"
       - "🇳🇱NL-407M-[f0f95f/c1b5b6]"
       - "🇫🇮FI-249M-[f4846d/dd614c]"
-      - "🌐XX-27M-[fdd4e0/67fa4b]"
+      - "🇺🇸US-36M-[fdd4e0/67fa4b]"
       - "🇺🇸US-125M-[feac54/daddc1]"
       - "🇺🇸US-92M-[fec26b/c3d0d6]"
 
