@@ -22,6 +22,22 @@ proxies:
       headers:
         Host: "worker3.kawad96201.workers.dev"
 
+  - name: "🇩🇪DE-275M-[1caa29/fe61ae]"
+    type: "vless"
+    server: "79.137.192.136"
+    port: 25566
+    uuid: "9163d1ce-3c3d-49b3-a19d-b3620f44a3a8"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "kookas.fi"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA"
+      short-id: "43dcff53849b81e6"
+    network: "tcp"
+
   - name: "🇫🇮FI-341M-[241aae/3eba47]"
     type: "vless"
     server: "r9.pythonmakemigreat.wiki"
@@ -117,6 +133,25 @@ proxies:
       headers:
         Host: "iok.yunn.me"
 
+  - name: "🇳🇱NL-445M-[814cc2/9633c8]"
+    type: "vless"
+    server: "nl-122-3ejl.onemoretry.ru"
+    port: 8444
+    uuid: "1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0"
+    udp: true
+    encryption: "none"
+    servername: "nl-122-3ejl.onemoretry.ru"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/xh"
+      host: "nl-122-3ejl.onemoretry.ru"
+      mode: "auto"
+
   - name: "🇷🇺RU-320M-[9294d5/0ef912]"
     type: "vless"
     server: "chatgpt.com"
@@ -135,6 +170,25 @@ proxies:
       path: "/drift"
       headers:
         Host: "parsa-panel-dy55x.railway1385-2a46.workers.dev"
+
+  - name: "🇩🇪DE-427M-[946679/ae68af]"
+    type: "vless"
+    server: "de-124-9bmd.onemoretry.ru"
+    port: 8444
+    uuid: "1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0"
+    udp: true
+    encryption: "none"
+    servername: "de-124-9bmd.onemoretry.ru"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/xh"
+      host: "de-124-9bmd.onemoretry.ru"
+      mode: "auto"
 
   - name: "🇳🇱NL-175M-[94a075/a8e553]"
     type: "vless"
@@ -212,6 +266,36 @@ proxies:
       headers:
         Host: "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
 
+  - name: "🇩🇪DE-148M-[b9777d/4c1f72]"
+    type: "vless"
+    server: "iran.online24net.ir"
+    port: 8080
+    uuid: "bf5263dc-6870-424c-800b-8ff303074b09"
+    udp: true
+    encryption: "none"
+    servername: "tgju.org"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "dgBGq4NyDGdasADRyHlm12PX7l4rxXw0ujFCkygIiSM"
+      short-id: "ffffffffffffffff"
+    network: "tcp"
+
+  - name: "🇹🇷TR-203M-[c1c3a5/c4c313]"
+    type: "vless"
+    server: "01--ir.napsternetx.ir"
+    port: 1014
+    uuid: "0a7b0365-cf6e-4f19-8938-ec7cf8d1330c"
+    udp: true
+    encryption: "mlkem768x25519plus.native.0rtt.R9j5g75DV8zcpqID3zCuG7yb1frQjYlt0UC5a_fwTRA"
+    tls: false
+    network: "xhttp"
+    xhttp-opts:
+      path: "/assets"
+      host: "skyroom.online"
+      mode: "stream-up"
+      session-key: "100-1000"
+
   - name: "🇬🇧GB-381M-[cfb0ae/f3f236]"
     type: "vless"
     server: "217.60.132.11"
@@ -244,7 +328,7 @@ proxies:
       headers:
         Host: "quiz.int.vidio.com.ex33r.eu.cc"
 
-  - name: "🇫🇮FI-276M-[eea041/181bf9]"
+  - name: "🇫🇮FI-405M-[eea041/181bf9]"
     type: "vless"
     server: "200.165.226.254"
     port: 25570
@@ -299,6 +383,21 @@ proxies:
     password: "amazonskr05"
     udp: true
 
+  - name: "🇺🇸US-125M-[feac54/daddc1]"
+    type: "vless"
+    server: "usa-tcp.h1.vpnprime.ru"
+    port: 443
+    uuid: "cd600c44-1030-4a83-aab0-39ce3504c22d"
+    udp: true
+    encryption: "none"
+    servername: "794b2ft.us9.hopnode.icu"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "TdAhn-R7afHIL9xeIgjd6yJ62UNTA3NAaJuN9DM5oBE"
+      short-id: "8885adebb7620569"
+    network: "tcp"
+
   - name: "🇺🇸US-92M-[fec26b/c3d0d6]"
     type: "vless"
     server: "109.66.98.237"
@@ -326,24 +425,30 @@ proxy-groups:
     type: select
     proxies:
       - "🇩🇪DE-373M-[12b04a/a8dbd4]"
+      - "🇩🇪DE-275M-[1caa29/fe61ae]"
       - "🇫🇮FI-341M-[241aae/3eba47]"
       - "🇳🇱NL-78M-[3c8efd/e8ed97]"
       - "🇺🇸US-83M-[40f41d/fe786e]"
       - "🇫🇷FR-138M-[4f44ec/8c56cb]"
       - "🇵🇹PT-182M-[75604c/4f7e87]"
       - "🇺🇸US-323M-[7d73d3/cb4417]"
+      - "🇳🇱NL-445M-[814cc2/9633c8]"
       - "🇷🇺RU-320M-[9294d5/0ef912]"
+      - "🇩🇪DE-427M-[946679/ae68af]"
       - "🇳🇱NL-175M-[94a075/a8e553]"
       - "🇩🇪DE-218M-[9aca05/03296e]"
       - "🇳🇴NO-183M-[a139fd/fe0d47]"
       - "🇵🇱PL-327M-[a3f62f/3e1a26]"
       - "🇩🇪DE-351M-[b26059/9379b9]"
+      - "🇩🇪DE-148M-[b9777d/4c1f72]"
+      - "🇹🇷TR-203M-[c1c3a5/c4c313]"
       - "🇬🇧GB-381M-[cfb0ae/f3f236]"
       - "🌐XX-277M-[e61a0f/d779bd]"
-      - "🇫🇮FI-276M-[eea041/181bf9]"
+      - "🇫🇮FI-405M-[eea041/181bf9]"
       - "🇳🇱NL-407M-[f0f95f/c1b5b6]"
       - "🇫🇮FI-249M-[f4846d/dd614c]"
       - "🌐XX-113M-[fdd4e0/67fa4b]"
+      - "🇺🇸US-125M-[feac54/daddc1]"
       - "🇺🇸US-92M-[fec26b/c3d0d6]"
 
 rules:
