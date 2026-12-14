@@ -44,6 +44,22 @@ proxies:
         max-connections: "3"
       x-padding-bytes: "100-500"
 
+  - name: "🇳🇱NL-78M-[3c8efd/e8ed97]"
+    type: "vless"
+    server: "50.7.176.65"
+    port: 443
+    uuid: "b341c4f6-d1e1-498c-a814-92d739c80bd2"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "smart2.khinikadze.com"
+    client-fingerprint: "qq"
+    tls: true
+    reality-opts:
+      public-key: "lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8"
+      short-id: ""
+    network: "tcp"
+
   - name: "🇺🇸US-83M-[40f41d/fe786e]"
     type: "vless"
     server: "45.80.228.94"
@@ -60,7 +76,18 @@ proxies:
       headers:
         Host: "iok.yunn.me"
 
-  - name: "🇪🇸ES-175M-[75604c/4f7e87]"
+  - name: "🇫🇷FR-138M-[4f44ec/8c56cb]"
+    type: "trojan"
+    server: "185.239.48.154"
+    port: 8443
+    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    udp: true
+    sni: "likejennie.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+
+  - name: "🇵🇹PT-182M-[75604c/4f7e87]"
     type: "trojan"
     server: "194.9.62.42"
     port: 8443
@@ -108,6 +135,22 @@ proxies:
       path: "/drift"
       headers:
         Host: "parsa-panel-dy55x.railway1385-2a46.workers.dev"
+
+  - name: "🇳🇱NL-175M-[94a075/a8e553]"
+    type: "vless"
+    server: "smart2.khinikadze.com"
+    port: 443
+    uuid: "3a308c69-233d-4f01-95cb-e9a3e394ee5f"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "smart2.khinikadze.com"
+    client-fingerprint: "qq"
+    tls: true
+    reality-opts:
+      public-key: "lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8"
+      short-id: ""
+    network: "tcp"
 
   - name: "🇩🇪DE-218M-[9aca05/03296e]"
     type: "vless"
@@ -201,6 +244,22 @@ proxies:
       headers:
         Host: "quiz.int.vidio.com.ex33r.eu.cc"
 
+  - name: "🇫🇮FI-276M-[eea041/181bf9]"
+    type: "vless"
+    server: "200.165.226.254"
+    port: 25570
+    uuid: "9163d1ce-3c3d-49b3-a19d-b3620f44a3a8"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "kookas.fi"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA"
+      short-id: "43dcff53849b81e6"
+    network: "tcp"
+
   - name: "🇳🇱NL-407M-[f0f95f/c1b5b6]"
     type: "vless"
     server: "eurocast.work"
@@ -232,13 +291,30 @@ proxies:
       headers:
         Host: "Mp4HRxZWokFDt8e5z9.7GDi7bdlmm.WoRKerS.DEv"
 
-  - name: "🇺🇸US-221M-[fdd4e0/67fa4b]"
+  - name: "🌐XX-113M-[fdd4e0/67fa4b]"
     type: "ss"
     server: "47.251.252.188"
     port: 443
     cipher: "aes-256-cfb"
     password: "amazonskr05"
     udp: true
+
+  - name: "🇺🇸US-92M-[fec26b/c3d0d6]"
+    type: "vless"
+    server: "109.66.98.237"
+    port: 25336
+    uuid: "eb49d7c0-b97f-470a-86eb-323587467980"
+    udp: true
+    encryption: "none"
+    servername: "cdn-us.floweb.club"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0"
+      short-id: "d5f229ca5b84385c"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "assets"
 
 proxy-groups:
   - name: "GLOBAL"
@@ -251,19 +327,24 @@ proxy-groups:
     proxies:
       - "🇩🇪DE-373M-[12b04a/a8dbd4]"
       - "🇫🇮FI-341M-[241aae/3eba47]"
+      - "🇳🇱NL-78M-[3c8efd/e8ed97]"
       - "🇺🇸US-83M-[40f41d/fe786e]"
-      - "🇪🇸ES-175M-[75604c/4f7e87]"
+      - "🇫🇷FR-138M-[4f44ec/8c56cb]"
+      - "🇵🇹PT-182M-[75604c/4f7e87]"
       - "🇺🇸US-323M-[7d73d3/cb4417]"
       - "🇷🇺RU-320M-[9294d5/0ef912]"
+      - "🇳🇱NL-175M-[94a075/a8e553]"
       - "🇩🇪DE-218M-[9aca05/03296e]"
       - "🇳🇴NO-183M-[a139fd/fe0d47]"
       - "🇵🇱PL-327M-[a3f62f/3e1a26]"
       - "🇩🇪DE-351M-[b26059/9379b9]"
       - "🇬🇧GB-381M-[cfb0ae/f3f236]"
       - "🌐XX-277M-[e61a0f/d779bd]"
+      - "🇫🇮FI-276M-[eea041/181bf9]"
       - "🇳🇱NL-407M-[f0f95f/c1b5b6]"
       - "🇫🇮FI-249M-[f4846d/dd614c]"
-      - "🇺🇸US-221M-[fdd4e0/67fa4b]"
+      - "🌐XX-113M-[fdd4e0/67fa4b]"
+      - "🇺🇸US-92M-[fec26b/c3d0d6]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
