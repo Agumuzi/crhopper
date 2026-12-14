@@ -92,6 +92,22 @@ proxies:
       short-id: "a1ab5a56bccba12e"
     network: "tcp"
 
+  - name: "🇳🇱NL-64M-[35945f/715a6f]"
+    type: "vless"
+    server: "176.117.107.205"
+    port: 8080
+    uuid: "a5165282-0b90-4aa1-923b-a4adfc506770"
+    udp: true
+    encryption: "mlkem768x25519plus.native.0rtt.gE-raXfQDJgLJOpZ0Fmp6M6NIgCU0EEId55HIkh4kig"
+    tls: false
+    network: "http"
+    http-opts:
+      path:
+        - "/"
+      headers:
+        Host:
+          - "tgju.org"
+
   - name: "🇳🇱NL-78M-[3c8efd/e8ed97]"
     type: "vless"
     server: "50.7.176.65"
@@ -183,6 +199,22 @@ proxies:
       path: "/xh"
       host: "nl-122-3ejl.onemoretry.ru"
       mode: "auto"
+
+  - name: "🇩🇪DE-519M-[84c775/c03e59]"
+    type: "vless"
+    server: "dev.rivenbrook.com"
+    port: 22
+    uuid: "4d309e74-dd6a-00ff-965c-9101d101efc1"
+    udp: true
+    encryption: "mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g"
+    tls: false
+    network: "http"
+    http-opts:
+      path:
+        - "/"
+      headers:
+        Host:
+          - "chatgpt.com"
 
   - name: "🇷🇺RU-320M-[9294d5/0ef912]"
     type: "vless"
@@ -491,12 +523,14 @@ proxy-groups:
       - "🇫🇮FI-341M-[241aae/3eba47]"
       - "🇵🇱PL-148M-[2b4ff4/e223e9]"
       - "🇵🇱PL-34M-[353d8d/ec8989]"
+      - "🇳🇱NL-64M-[35945f/715a6f]"
       - "🇳🇱NL-78M-[3c8efd/e8ed97]"
       - "🇺🇸US-83M-[40f41d/fe786e]"
       - "🇫🇷FR-138M-[4f44ec/8c56cb]"
       - "🇵🇹PT-182M-[75604c/4f7e87]"
       - "🇺🇸US-323M-[7d73d3/cb4417]"
       - "🇳🇱NL-445M-[814cc2/9633c8]"
+      - "🇩🇪DE-519M-[84c775/c03e59]"
       - "🇷🇺RU-320M-[9294d5/0ef912]"
       - "🇩🇪DE-427M-[946679/ae68af]"
       - "🇳🇱NL-175M-[94a075/a8e553]"
