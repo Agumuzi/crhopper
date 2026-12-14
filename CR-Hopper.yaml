@@ -60,6 +60,22 @@ proxies:
         max-connections: "3"
       x-padding-bytes: "100-500"
 
+  - name: "🇵🇱PL-34M-[353d8d/ec8989]"
+    type: "vless"
+    server: "pl-auto.nuvio.ink"
+    port: 8443
+    uuid: "b8318808-1193-4879-b2c2-6fc638e4101d"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "hub.zadonat.net"
+    client-fingerprint: "safari"
+    tls: true
+    reality-opts:
+      public-key: "SL9omNDVpeF6vWnbTPI5mN6ATl1L1eiMIKYx9XF7IVI"
+      short-id: "a1ab5a56bccba12e"
+    network: "tcp"
+
   - name: "🇳🇱NL-78M-[3c8efd/e8ed97]"
     type: "vless"
     server: "50.7.176.65"
@@ -296,6 +312,36 @@ proxies:
       mode: "stream-up"
       session-key: "100-1000"
 
+  - name: "🇳🇱NL-276M-[c56c72/5359e9]"
+    type: "vless"
+    server: "de-128-lte.snowdnvpno4.com"
+    port: 443
+    uuid: "f92cd383-2966-477c-884e-00337d89be7a"
+    udp: true
+    encryption: "none"
+    servername: "de-128-lte.snowdnvpno4.com"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/storage/bucket/v2/upload/"
+      host: "de-128-lte.snowdnvpno4.com"
+      mode: "packet-up"
+      sc-max-each-post-bytes: 4096
+      uplink-chunk-size: "1024-2048"
+      uplink-data-key: "X-Data"
+      uplink-data-placement: "header"
+      uplink-http-method: "GET"
+      x-padding-bytes: "100-1000"
+      x-padding-header: "X-Cache"
+      x-padding-key: "_dc"
+      x-padding-method: "tokenish"
+      x-padding-obfs-mode: true
+      x-padding-placement: "queryInHeader"
+
   - name: "🇬🇧GB-381M-[cfb0ae/f3f236]"
     type: "vless"
     server: "217.60.132.11"
@@ -375,7 +421,7 @@ proxies:
       headers:
         Host: "Mp4HRxZWokFDt8e5z9.7GDi7bdlmm.WoRKerS.DEv"
 
-  - name: "🌐XX-113M-[fdd4e0/67fa4b]"
+  - name: "🌐XX-27M-[fdd4e0/67fa4b]"
     type: "ss"
     server: "47.251.252.188"
     port: 443
@@ -427,6 +473,7 @@ proxy-groups:
       - "🇩🇪DE-373M-[12b04a/a8dbd4]"
       - "🇩🇪DE-275M-[1caa29/fe61ae]"
       - "🇫🇮FI-341M-[241aae/3eba47]"
+      - "🇵🇱PL-34M-[353d8d/ec8989]"
       - "🇳🇱NL-78M-[3c8efd/e8ed97]"
       - "🇺🇸US-83M-[40f41d/fe786e]"
       - "🇫🇷FR-138M-[4f44ec/8c56cb]"
@@ -442,12 +489,13 @@ proxy-groups:
       - "🇩🇪DE-351M-[b26059/9379b9]"
       - "🇩🇪DE-148M-[b9777d/4c1f72]"
       - "🇹🇷TR-203M-[c1c3a5/c4c313]"
+      - "🇳🇱NL-276M-[c56c72/5359e9]"
       - "🇬🇧GB-381M-[cfb0ae/f3f236]"
       - "🌐XX-277M-[e61a0f/d779bd]"
       - "🇫🇮FI-405M-[eea041/181bf9]"
       - "🇳🇱NL-407M-[f0f95f/c1b5b6]"
       - "🇫🇮FI-249M-[f4846d/dd614c]"
-      - "🌐XX-113M-[fdd4e0/67fa4b]"
+      - "🌐XX-27M-[fdd4e0/67fa4b]"
       - "🇺🇸US-125M-[feac54/daddc1]"
       - "🇺🇸US-92M-[fec26b/c3d0d6]"
 
