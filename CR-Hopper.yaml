@@ -95,7 +95,7 @@ proxies:
     udp: true
     sni: "ukprocom.lahey.one"
 
-  - name: "🇵🇱PL-34M-[3194e5/16de86]"
+  - name: "🇵🇱PL-277M-[3194e5/16de86]"
     type: "vless"
     server: "179.253.95.204"
     port: 17443
@@ -383,6 +383,22 @@ proxies:
     grpc-opts:
       grpc-service-name: "assets"
 
+  - name: "🇫🇷FR-276M-[c2948f/3248e7]"
+    type: "vless"
+    server: "217.60.132.14"
+    port: 443
+    uuid: "95967c4e-f3ed-441c-b593-1b1e70f6154a"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "fra.milas.top"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg"
+      short-id: "c787e06189a11366"
+    network: "tcp"
+
   - name: "🇳🇱NL-276M-[c56c72/5359e9]"
     type: "vless"
     server: "de-128-lte.snowdnvpno4.com"
@@ -580,7 +596,7 @@ proxy-groups:
       - "🇩🇪DE-353M-[27e137/86bd31]"
       - "🇵🇱PL-433M-[2c2d91/f6381a]"
       - "🇬🇧GB-20M-[2db3bb/e29d50]"
-      - "🇵🇱PL-34M-[3194e5/16de86]"
+      - "🇵🇱PL-277M-[3194e5/16de86]"
       - "🇫🇮FI-25M-[367aeb/394655]"
       - "🇳🇱NL-250M-[3c8efd/e8ed97]"
       - "🇺🇸US-84M-[40f41d/fe786e]"
@@ -599,6 +615,7 @@ proxy-groups:
       - "🇵🇱PL-372M-[9fdfc2/dd2ae8]"
       - "🇳🇴NO-53M-[a139fd/fe0d47]"
       - "🇺🇸US-32M-[b2642d/147cec]"
+      - "🇫🇷FR-276M-[c2948f/3248e7]"
       - "🇳🇱NL-276M-[c56c72/5359e9]"
       - "🇩🇪DE-470M-[c9cf7a/f0a8ca]"
       - "🇳🇱NL-188M-[e3f292/1c3e64]"
