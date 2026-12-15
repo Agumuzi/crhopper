@@ -24,6 +24,17 @@ proxies:
       path: "/70c3e626cb58"
       mode: "auto"
 
+  - name: "🇵🇭PH-25M-[1d5b3e/50189c]"
+    type: "trojan"
+    server: "op.bcv1.com"
+    port: 11000
+    password: "38208e6f-9957-403d-a363-ab64e9664262"
+    udp: true
+    sni: "www.biliimg.com"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+    network: "tcp"
+
   - name: "🇵🇭PH-56M-[1d5b3e/e1c430]"
     type: "trojan"
     server: "op.bcv1.com"
@@ -591,6 +602,7 @@ proxy-groups:
     type: select
     proxies:
       - "🇳🇱NL-271M-[1bb3c7/d98cd6]"
+      - "🇵🇭PH-25M-[1d5b3e/50189c]"
       - "🇵🇭PH-56M-[1d5b3e/e1c430]"
       - "🇫🇮FI-25M-[241aae/3eba47]"
       - "🇩🇪DE-353M-[27e137/86bd31]"
