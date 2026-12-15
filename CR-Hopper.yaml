@@ -6,6 +6,22 @@ log-level: warning
 ipv6: false
 
 proxies:
+  - name: "🇩🇪DE-276M-[0ba834/e7e297]"
+    type: "vless"
+    server: "186.241.190.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    network: "tcp"
+
   - name: "🇳🇱NL-271M-[1bb3c7/d98cd6]"
     type: "vless"
     server: "2d2903x.pk3.hopnode.icu"
@@ -245,6 +261,22 @@ proxies:
       path: "/info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560"
       headers:
         Host: "iok.yunn.me"
+
+  - name: "🇩🇪DE-277M-[7fdae3/aacc2d]"
+    type: "vless"
+    server: "158.173.198.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    network: "tcp"
 
   - name: "🇫🇷FR-192M-[82281b/5df0fd]"
     type: "hysteria2"
@@ -601,6 +633,7 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
+      - "🇩🇪DE-276M-[0ba834/e7e297]"
       - "🇳🇱NL-271M-[1bb3c7/d98cd6]"
       - "🇵🇭PH-25M-[1d5b3e/50189c]"
       - "🇵🇭PH-56M-[1d5b3e/e1c430]"
@@ -617,6 +650,7 @@ proxy-groups:
       - "🇩🇪DE-32M-[6c6bda/4e4e41]"
       - "🇵🇹PT-233M-[75604c/4f7e87]"
       - "🇺🇸US-379M-[7d73d3/cb4417]"
+      - "🇩🇪DE-277M-[7fdae3/aacc2d]"
       - "🇫🇷FR-192M-[82281b/5df0fd]"
       - "🇳🇱NL-213M-[836938/87fadd]"
       - "🇩🇪DE-34M-[87fcdc/5605e9]"
