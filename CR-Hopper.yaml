@@ -56,7 +56,7 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
     network: "tcp"
 
-  - name: "🇩🇪DE-377M-[07ac05/a17b5f]"
+  - name: "🇩🇪DE-276M-[07ac05/a17b5f]"
     type: "vmess"
     server: "186.241.190.8"
     port: 1270
@@ -100,6 +100,30 @@ proxies:
     reality-opts:
       public-key: "HuZZ87NzDQOGG3y3uvvEI-CVssXarfLE1x52DR2gNDU"
       short-id: "47627d90f0ae48eb"
+    network: "tcp"
+
+  - name: "🇸🇬SG-44M-[0fc921/4b7fd1]"
+    type: "ss"
+    server: "43.160.157.206"
+    port: 18888
+    cipher: "chacha20-ietf-poly1305"
+    password: "4b6bc6ca5a8dc860"
+    udp: true
+
+  - name: "🇵🇱PL-141M-[12c438/5618d0]"
+    type: "vless"
+    server: "177.3.252.249"
+    port: 8443
+    uuid: "8b70fa9b-1009-47d6-88ad-2d08577355f9"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "hub.zadonat.net"
+    client-fingerprint: "safari"
+    tls: true
+    reality-opts:
+      public-key: "SL9omNDVpeF6vWnbTPI5mN6ATl1L1eiMIKYx9XF7IVI"
+      short-id: "a1ab5a56bccba12e"
     network: "tcp"
 
   - name: "🇸🇬SG-139M-[158146/50ad58]"
@@ -166,7 +190,7 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
     network: "tcp"
 
-  - name: "🇵🇱PL-26M-[353d8d/d04c31]"
+  - name: "🇵🇱PL-68M-[353d8d/d04c31]"
     type: "vless"
     server: "pl-auto.nuvio.ink"
     port: 8443
@@ -192,6 +216,21 @@ proxies:
     udp: true
     tls: true
     skip-cert-verify: true
+    network: "tcp"
+
+  - name: "🇳🇱NL-276M-[3b00ea/ed4593]"
+    type: "vless"
+    server: "13.143.217.5"
+    port: 443
+    uuid: "d426873c-fe90-455b-ac01-b60ab08d6648"
+    udp: true
+    encryption: "none"
+    servername: "nl.wavostudio.com"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "G2i-nsQgWiVf52tdCUV-G_VeuCJ3hggwDnTaEAgvg0Y"
+      short-id: ""
     network: "tcp"
 
   - name: "🇳🇱NL-43M-[3c8efd/b15a56]"
@@ -408,7 +447,7 @@ proxies:
       path: "/"
       mode: "auto"
 
-  - name: "🇳🇱NL-270M-[8f4d03/c2b3c0]"
+  - name: "🇳🇱NL-276M-[8f4d03/c2b3c0]"
     type: "vless"
     server: "isiai-1-1-----1------1----1-1--2-3-2------2------2.kafsh-topakin.ir"
     port: 443
@@ -590,7 +629,7 @@ proxies:
       headers:
         Host: "notes128.gazette.help"
 
-  - name: "🇪🇸ES-172M-[d41a00/15413b]"
+  - name: "🌐XX-263M-[d41a00/15413b]"
     type: "vless"
     server: "es1.efv.me"
     port: 443
@@ -621,6 +660,21 @@ proxies:
       short-id: "c28fef206ef396db"
     network: "tcp"
 
+  - name: "🇳🇱NL-276M-[e53b32/6d2077]"
+    type: "vless"
+    server: "nl.wavostudio.com"
+    port: 443
+    uuid: "d426873c-fe90-455b-ac01-b60ab08d6648"
+    udp: true
+    encryption: "none"
+    servername: "nl.wavostudio.com"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "G2i-nsQgWiVf52tdCUV-G_VeuCJ3hggwDnTaEAgvg0Y"
+      short-id: ""
+    network: "tcp"
+
   - name: "🇵🇱PL-56M-[e72935/554c42]"
     type: "vless"
     server: "188.132.174.143"
@@ -637,7 +691,7 @@ proxies:
       short-id: "4fe1be6dc5eb3a59"
     network: "tcp"
 
-  - name: "🇩🇪DE-149M-[edb5d6/83058e]"
+  - name: "🌐XX-105M-[edb5d6/83058e]"
     type: "vless"
     server: "213.156.159.89"
     port: 443
@@ -710,16 +764,19 @@ proxy-groups:
       - "🇵🇱PL-36M-[00289b/eb9ab2]"
       - "🇳🇱NL-446M-[00516e/f73dac]"
       - "🇸🇬SG-169M-[047be5/00a62b]"
-      - "🇩🇪DE-377M-[07ac05/a17b5f]"
+      - "🇩🇪DE-276M-[07ac05/a17b5f]"
       - "🇳🇱NL-380M-[0b8444/9ce085]"
       - "🇱🇺LU-275M-[0b8fe1/154665]"
+      - "🇸🇬SG-44M-[0fc921/4b7fd1]"
+      - "🇵🇱PL-141M-[12c438/5618d0]"
       - "🇸🇬SG-139M-[158146/50ad58]"
       - "🇵🇱PL-26M-[1756ad/35e918]"
       - "🇮🇩ID-70M-[1d5b3e/73952e]"
       - "🇵🇭PH-83M-[1d5b3e/e1c430]"
       - "🇺🇸US-236M-[2b2810/d18f87]"
-      - "🇵🇱PL-26M-[353d8d/d04c31]"
+      - "🇵🇱PL-68M-[353d8d/d04c31]"
       - "🇸🇬SG-163M-[381a35/0b2d8d]"
+      - "🇳🇱NL-276M-[3b00ea/ed4593]"
       - "🇳🇱NL-43M-[3c8efd/b15a56]"
       - "🇳🇱NL-433M-[3c8efd/e8ed97]"
       - "🇫🇷FR-277M-[3d908b/61db41]"
@@ -734,7 +791,7 @@ proxy-groups:
       - "🇱🇺LU-147M-[7c225e/64091d]"
       - "🇺🇸US-312M-[7d73d3/cb4417]"
       - "🇳🇱NL-107M-[8c728d/ccaa54]"
-      - "🇳🇱NL-270M-[8f4d03/c2b3c0]"
+      - "🇳🇱NL-276M-[8f4d03/c2b3c0]"
       - "🇳🇱NL-338M-[94a075/a8e553]"
       - "🇳🇱NL-449M-[94a075/adefdc]"
       - "🇸🇪SE-352M-[9aca05/03296e]"
@@ -745,10 +802,11 @@ proxy-groups:
       - "🇫🇮FI-197M-[c1b083/0fab22]"
       - "🇳🇱NL-308M-[c56c72/5359e9]"
       - "🇫🇮FI-48M-[cbf51e/169a1c]"
-      - "🇪🇸ES-172M-[d41a00/15413b]"
+      - "🌐XX-263M-[d41a00/15413b]"
       - "🇫🇮FI-64M-[de3876/e7369b]"
+      - "🇳🇱NL-276M-[e53b32/6d2077]"
       - "🇵🇱PL-56M-[e72935/554c42]"
-      - "🇩🇪DE-149M-[edb5d6/83058e]"
+      - "🌐XX-105M-[edb5d6/83058e]"
       - "🇩🇪DE-340M-[f4846d/dd614c]"
       - "🇸🇬SG-95M-[f4c428/158863]"
       - "🇳🇱NL-172M-[fb1120/445c23]"
