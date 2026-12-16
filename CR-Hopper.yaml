@@ -39,6 +39,18 @@ proxies:
       short-id: "7607f9298c49f75f"
     network: "tcp"
 
+  - name: "🇩🇪DE-530M-[03b7fd/f43d11]"
+    type: "vmess"
+    server: "158.173.198.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    network: "tcp"
+
   - name: "🇸🇬SG-169M-[047be5/00a62b]"
     type: "vless"
     server: "155.117.141.7"
@@ -56,7 +68,7 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
     network: "tcp"
 
-  - name: "🌐XX-276M-[07ac05/a17b5f]"
+  - name: "🇩🇪DE-311M-[07ac05/a17b5f]"
     type: "vmess"
     server: "186.241.190.8"
     port: 1270
@@ -126,7 +138,7 @@ proxies:
       short-id: "a1ab5a56bccba12e"
     network: "tcp"
 
-  - name: "🇸🇬SG-139M-[158146/50ad58]"
+  - name: "🇸🇬SG-172M-[158146/50ad58]"
     type: "vmess"
     server: "217.119.143.10"
     port: 1270
@@ -171,6 +183,18 @@ proxies:
     password: "38208e6f-9957-403d-a363-ab64e9664262"
     udp: true
     sni: "www.biliimg.com"
+    skip-cert-verify: true
+    network: "tcp"
+
+  - name: "🇩🇪DE-377M-[2398fa/665987]"
+    type: "vmess"
+    server: "186.241.190.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
     skip-cert-verify: true
     network: "tcp"
 
@@ -281,7 +305,7 @@ proxies:
       short-id: "a8"
     network: "tcp"
 
-  - name: "🌐XX-276M-[3dfa98/83fb42]"
+  - name: "🇩🇪DE-476M-[3dfa98/83fb42]"
     type: "vmess"
     server: "87.82.206.15"
     port: 11371
@@ -383,6 +407,22 @@ proxies:
       short-id: "2b47d91613c14ba2"
     network: "tcp"
 
+  - name: "🇩🇪DE-32M-[6a762e/34884a]"
+    type: "vless"
+    server: "ec51edt.de12.velloran.shop"
+    port: 443
+    uuid: "e4cadc49-d18e-4fb7-847f-700d79faf27e"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "ec51edt.de12.velloran.shop"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "_T0JshWKPS3ZunlofKC64Vi_QkdN5tvq00q_rFhxAXM"
+      short-id: "ffc29a8801083c28"
+    network: "tcp"
+
   - name: "🇵🇹PT-152M-[75604c/4f7e87]"
     type: "trojan"
     server: "194.9.62.42"
@@ -428,6 +468,22 @@ proxies:
       path: "/info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560"
       headers:
         Host: "iok.yunn.me"
+
+  - name: "🇨🇭CH-333M-[87d8fe/017930]"
+    type: "vless"
+    server: "178.83.209.106"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    network: "tcp"
 
   - name: "🇳🇱NL-107M-[8c728d/ccaa54]"
     type: "vless"
@@ -752,6 +808,18 @@ proxies:
     grpc-opts:
       grpc-service-name: "lqf494l6wg00q71y"
 
+  - name: "🇺🇸US-317M-[ff3304/0fd5fa]"
+    type: "vmess"
+    server: "157.254.251.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    network: "tcp"
+
 proxy-groups:
   - name: "GLOBAL"
     type: select
@@ -763,16 +831,18 @@ proxy-groups:
     proxies:
       - "🇵🇱PL-36M-[00289b/eb9ab2]"
       - "🇳🇱NL-446M-[00516e/f73dac]"
+      - "🇩🇪DE-530M-[03b7fd/f43d11]"
       - "🇸🇬SG-169M-[047be5/00a62b]"
-      - "🌐XX-276M-[07ac05/a17b5f]"
+      - "🇩🇪DE-311M-[07ac05/a17b5f]"
       - "🇳🇱NL-380M-[0b8444/9ce085]"
       - "🇱🇺LU-275M-[0b8fe1/154665]"
       - "🇸🇬SG-44M-[0fc921/4b7fd1]"
       - "🇵🇱PL-141M-[12c438/5618d0]"
-      - "🇸🇬SG-139M-[158146/50ad58]"
+      - "🇸🇬SG-172M-[158146/50ad58]"
       - "🇵🇱PL-26M-[1756ad/35e918]"
       - "🇮🇩ID-70M-[1d5b3e/73952e]"
       - "🇵🇭PH-83M-[1d5b3e/e1c430]"
+      - "🇩🇪DE-377M-[2398fa/665987]"
       - "🇺🇸US-236M-[2b2810/d18f87]"
       - "🇵🇱PL-68M-[353d8d/d04c31]"
       - "🇸🇬SG-163M-[381a35/0b2d8d]"
@@ -780,16 +850,18 @@ proxy-groups:
       - "🇳🇱NL-43M-[3c8efd/b15a56]"
       - "🇳🇱NL-433M-[3c8efd/e8ed97]"
       - "🇫🇷FR-277M-[3d908b/61db41]"
-      - "🌐XX-276M-[3dfa98/83fb42]"
+      - "🇩🇪DE-476M-[3dfa98/83fb42]"
       - "🇺🇸US-82M-[40f41d/fe786e]"
       - "🇫🇷FR-241M-[41904e/147b5d]"
       - "🇫🇮FI-277M-[485846/42cc48]"
       - "🌐XX-125M-[4f44ec/8c56cb]"
       - "🇵🇱PL-20M-[4fb376/5811e2]"
       - "🇩🇪DE-385M-[68a589/5baa84]"
+      - "🇩🇪DE-32M-[6a762e/34884a]"
       - "🇵🇹PT-152M-[75604c/4f7e87]"
       - "🇱🇺LU-147M-[7c225e/64091d]"
       - "🇺🇸US-312M-[7d73d3/cb4417]"
+      - "🇨🇭CH-333M-[87d8fe/017930]"
       - "🇳🇱NL-107M-[8c728d/ccaa54]"
       - "🇳🇱NL-276M-[8f4d03/c2b3c0]"
       - "🇳🇱NL-338M-[94a075/a8e553]"
@@ -810,6 +882,7 @@ proxy-groups:
       - "🇩🇪DE-340M-[f4846d/dd614c]"
       - "🇸🇬SG-95M-[f4c428/158863]"
       - "🇳🇱NL-172M-[fb1120/445c23]"
+      - "🇺🇸US-317M-[ff3304/0fd5fa]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
