@@ -6,7 +6,7 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇩🇪DE-358M-[07ac05/a17b5f]"
+  - name: "🇩🇪DE-290M-[07ac05/a17b5f]"
     type: "vmess"
     server: "186.241.190.8"
     port: 1270
@@ -18,7 +18,7 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇱🇺LU-339M-[0b8fe1/154665]"
+  - name: "🇱🇺LU-182M-[0b8fe1/154665]"
     type: "vless"
     server: "5.252.26.141"
     port: 443
@@ -34,7 +34,7 @@ proxies:
       short-id: "47627d90f0ae48eb"
     network: "tcp"
 
-  - name: "🇸🇬SG-176M-[158146/50ad58]"
+  - name: "🇸🇬SG-146M-[158146/50ad58]"
     type: "vmess"
     server: "217.119.143.10"
     port: 1270
@@ -46,7 +46,7 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇵🇭PH-117M-[1d5b3e/e1c430]"
+  - name: "🇵🇭PH-83M-[1d5b3e/e1c430]"
     type: "trojan"
     server: "op.bcv1.com"
     port: 11000
@@ -56,7 +56,7 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇸🇬SG-171M-[381a35/0b2d8d]"
+  - name: "🇸🇬SG-158M-[381a35/0b2d8d]"
     type: "vmess"
     server: "147.136.86.6"
     port: 11371
@@ -68,7 +68,7 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇳🇱NL-497M-[3c8efd/e8ed97]"
+  - name: "🇳🇱NL-433M-[3c8efd/e8ed97]"
     type: "vless"
     server: "50.7.176.65"
     port: 443
@@ -84,7 +84,7 @@ proxies:
       short-id: ""
     network: "tcp"
 
-  - name: "🇩🇪DE-481M-[3dfa98/83fb42]"
+  - name: "🇩🇪DE-317M-[3dfa98/83fb42]"
     type: "vmess"
     server: "87.82.206.15"
     port: 11371
@@ -94,6 +94,95 @@ proxies:
     udp: true
     tls: true
     skip-cert-verify: true
+    network: "tcp"
+
+  - name: "🇺🇸US-82M-[40f41d/fe786e]"
+    type: "vless"
+    server: "45.80.228.94"
+    port: 443
+    uuid: "1cb47241-7a0b-4c21-85b6-b4833772487c"
+    udp: true
+    encryption: "none"
+    servername: "iok.yunn.me"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560"
+      headers:
+        Host: "iok.yunn.me"
+
+  - name: "🌐XX-125M-[4f44ec/8c56cb]"
+    type: "trojan"
+    server: "185.239.48.154"
+    port: 8443
+    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    udp: true
+    sni: "likejennie.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+
+  - name: "🇵🇱PL-47M-[4fb376/5811e2]"
+    type: "vless"
+    server: "177.3.252.155"
+    port: 443
+    uuid: "019c3410-5bef-4be8-997b-41a80ce2391e"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "media-155.cdcult.ru"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "tcp"
+
+  - name: "🇵🇹PT-187M-[75604c/4f7e87]"
+    type: "trojan"
+    server: "194.9.62.42"
+    port: 8443
+    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    udp: true
+    sni: "likejennie.pages.dev"
+    client-fingerprint: "firefox"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "likejennie.pages.dev"
+
+  - name: "🇺🇸US-312M-[7d73d3/cb4417]"
+    type: "vless"
+    server: "185.34.52.197"
+    port: 443
+    uuid: "1cb47241-7a0b-4c21-85b6-b4833772487c"
+    udp: true
+    encryption: "none"
+    servername: "iok.yunn.me"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560"
+      headers:
+        Host: "iok.yunn.me"
+
+  - name: "🇳🇱NL-338M-[94a075/a8e553]"
+    type: "vless"
+    server: "smart2.khinikadze.com"
+    port: 443
+    uuid: "3a308c69-233d-4f01-95cb-e9a3e394ee5f"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "smart2.khinikadze.com"
+    client-fingerprint: "qq"
+    tls: true
+    reality-opts:
+      public-key: "lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8"
+      short-id: ""
     network: "tcp"
 
   - name: "🇳🇱NL-327M-[94a075/adefdc]"
@@ -112,6 +201,87 @@ proxies:
       short-id: ""
     network: "tcp"
 
+  - name: "🇸🇪SE-352M-[9aca05/03296e]"
+    type: "vless"
+    server: "94.247.142.1"
+    port: 443
+    uuid: "528dbfe8-d8bc-4fc6-b043-7f8997cffbfe"
+    udp: true
+    encryption: "none"
+    servername: "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
+
+  - name: "🇩🇪DE-235M-[9d0b4b/a060e4]"
+    type: "hysteria2"
+    server: "143.246.139.172"
+    port: 3478
+    password: "NS7FURzCx_K7nfa50vG69q3qEUjgj5jy"
+    udp: true
+    sni: "germanone.lahey.one"
+
+  - name: "🇳🇴NO-73M-[a139fd/fe0d47]"
+    type: "trojan"
+    server: "194.5.98.83"
+    port: 8443
+    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    udp: true
+    sni: "likejennie.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+
+  - name: "🇳🇱NL-308M-[c56c72/5359e9]"
+    type: "vless"
+    server: "de-128-lte.snowdnvpno4.com"
+    port: 443
+    uuid: "f92cd383-2966-477c-884e-00337d89be7a"
+    udp: true
+    encryption: "none"
+    servername: "de-128-lte.snowdnvpno4.com"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/storage/bucket/v2/upload/"
+      host: "de-128-lte.snowdnvpno4.com"
+      mode: "packet-up"
+      sc-max-each-post-bytes: 4096
+      uplink-chunk-size: "1024-2048"
+      uplink-data-key: "X-Data"
+      uplink-data-placement: "header"
+      uplink-http-method: "GET"
+      x-padding-bytes: "100-1000"
+      x-padding-header: "X-Cache"
+      x-padding-key: "_dc"
+      x-padding-method: "tokenish"
+      x-padding-obfs-mode: true
+      x-padding-placement: "queryInHeader"
+
+  - name: "🇩🇪DE-290M-[f4846d/dd614c]"
+    type: "vless"
+    server: "66.81.247.6"
+    port: 2096
+    uuid: "619266a9-9278-4727-8608-e6927b3d4afc"
+    udp: true
+    encryption: "none"
+    servername: "Mp4HRxZWokFDt8e5z9.7GDi7bdlmm.WoRKerS.DEv"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "Mp4HRxZWokFDt8e5z9.7GDi7bdlmm.WoRKerS.DEv"
+
 proxy-groups:
   - name: "GLOBAL"
     type: select
@@ -121,14 +291,25 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
-      - "🇩🇪DE-358M-[07ac05/a17b5f]"
-      - "🇱🇺LU-339M-[0b8fe1/154665]"
-      - "🇸🇬SG-176M-[158146/50ad58]"
-      - "🇵🇭PH-117M-[1d5b3e/e1c430]"
-      - "🇸🇬SG-171M-[381a35/0b2d8d]"
-      - "🇳🇱NL-497M-[3c8efd/e8ed97]"
-      - "🇩🇪DE-481M-[3dfa98/83fb42]"
+      - "🇩🇪DE-290M-[07ac05/a17b5f]"
+      - "🇱🇺LU-182M-[0b8fe1/154665]"
+      - "🇸🇬SG-146M-[158146/50ad58]"
+      - "🇵🇭PH-83M-[1d5b3e/e1c430]"
+      - "🇸🇬SG-158M-[381a35/0b2d8d]"
+      - "🇳🇱NL-433M-[3c8efd/e8ed97]"
+      - "🇩🇪DE-317M-[3dfa98/83fb42]"
+      - "🇺🇸US-82M-[40f41d/fe786e]"
+      - "🌐XX-125M-[4f44ec/8c56cb]"
+      - "🇵🇱PL-47M-[4fb376/5811e2]"
+      - "🇵🇹PT-187M-[75604c/4f7e87]"
+      - "🇺🇸US-312M-[7d73d3/cb4417]"
+      - "🇳🇱NL-338M-[94a075/a8e553]"
       - "🇳🇱NL-327M-[94a075/adefdc]"
+      - "🇸🇪SE-352M-[9aca05/03296e]"
+      - "🇩🇪DE-235M-[9d0b4b/a060e4]"
+      - "🇳🇴NO-73M-[a139fd/fe0d47]"
+      - "🇳🇱NL-308M-[c56c72/5359e9]"
+      - "🇩🇪DE-290M-[f4846d/dd614c]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
