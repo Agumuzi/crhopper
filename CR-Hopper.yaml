@@ -23,7 +23,7 @@ proxies:
     grpc-opts:
       grpc-service-name: "929bd1552ca3"
 
-  - name: "🇩🇪DE-276M-[03b7fd/f43d11]"
+  - name: "🇩🇪DE-277M-[03b7fd/f43d11]"
     type: "vmess"
     server: "158.173.198.6"
     port: 11371
@@ -35,7 +35,7 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇩🇪DE-238M-[07ac05/a17b5f]"
+  - name: "🇩🇪DE-277M-[07ac05/a17b5f]"
     type: "vmess"
     server: "186.241.190.8"
     port: 1270
@@ -45,6 +45,22 @@ proxies:
     udp: true
     tls: true
     skip-cert-verify: true
+    network: "tcp"
+
+  - name: "🇺🇸US-29M-[0a9aed/e47eaf]"
+    type: "vless"
+    server: "207.210.125.43"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
     network: "tcp"
 
   - name: "🇱🇺LU-258M-[0b8fe1/120b05]"
@@ -95,7 +111,24 @@ proxies:
       headers:
         Host: "Toys.mrfilter.cv"
 
-  - name: "🇩🇪DE-225M-[2398fa/665987]"
+  - name: "🇫🇮FI-318M-[21a9cb/b202bb]"
+    type: "vless"
+    server: "109.66.98.89"
+    port: 443
+    uuid: "e21179eb-07f0-4ca9-85ad-85abb02f5275"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    packet-encoding: "xudp"
+    servername: "f0d6a8t.fi11.hopnode.icu"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs"
+      short-id: "e4df9a46ae4246b7"
+    network: "tcp"
+
+  - name: "🇩🇪DE-276M-[2398fa/665987]"
     type: "vmess"
     server: "186.241.190.6"
     port: 11371
@@ -188,6 +221,22 @@ proxies:
       headers:
         Host: "iok.yunn.me"
 
+  - name: "🇮🇹IT-426M-[41488a/2f1211]"
+    type: "vless"
+    server: "202.50.253.106"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    network: "tcp"
+
   - name: "🌐XX-128M-[4f44ec/8c56cb]"
     type: "trojan"
     server: "185.239.48.154"
@@ -199,7 +248,15 @@ proxies:
     ws-opts:
       path: "/"
 
-  - name: "🇺🇸US-36M-[55e10c/e62fcf]"
+  - name: "🇺🇸US-417M-[4fa124/c8eff2]"
+    type: "ss"
+    server: "68.67.199.234"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+
+  - name: "🇺🇸US-22M-[55e10c/e62fcf]"
     type: "vless"
     server: "05e8cdt.us17.tidalnest.shop"
     port: 443
@@ -278,6 +335,14 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
+  - name: "🇺🇸US-277M-[7f21cc/25713e]"
+    type: "ss"
+    server: "207.210.125.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+
   - name: "🇺🇸US-382M-[93371e/17e4bd]"
     type: "vless"
     server: "207.210.125.25"
@@ -328,7 +393,7 @@ proxies:
       headers:
         Host: "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
 
-  - name: "🇺🇸US-228M-[9ea5e6/95b84b]"
+  - name: "🇺🇸US-352M-[9ea5e6/95b84b]"
     type: "ss"
     server: "68.67.199.45"
     port: 19999
@@ -412,7 +477,7 @@ proxies:
       short-id: "c28fef206ef396db"
     network: "tcp"
 
-  - name: "🇺🇸US-22M-[d5608e/a36992]"
+  - name: "🇺🇸US-277M-[d5608e/a36992]"
     type: "ss"
     server: "76.9.109.63"
     port: 19999
@@ -420,7 +485,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-226M-[d7ecd4/822688]"
+  - name: "🇺🇸US-276M-[d7ecd4/822688]"
     type: "vmess"
     server: "172.252.128.42"
     port: 11371
@@ -460,7 +525,7 @@ proxies:
       short-id: "c28fef206ef396db"
     network: "tcp"
 
-  - name: "🇮🇹IT-267M-[e3a2af/a69661]"
+  - name: "🇮🇹IT-276M-[e3a2af/a69661]"
     type: "vmess"
     server: "202.50.253.33"
     port: 11371
@@ -565,7 +630,7 @@ proxies:
       short-id: "b41a7f2ce963d81a"
     network: "tcp"
 
-  - name: "🇺🇸US-219M-[ff3304/0fd5fa]"
+  - name: "🇺🇸US-254M-[ff3304/0fd5fa]"
     type: "vmess"
     server: "157.254.251.17"
     port: 1270
@@ -587,46 +652,51 @@ proxy-groups:
     type: select
     proxies:
       - "🇳🇱NL-33M-[01b2f5/eb833b]"
-      - "🇩🇪DE-276M-[03b7fd/f43d11]"
-      - "🇩🇪DE-238M-[07ac05/a17b5f]"
+      - "🇩🇪DE-277M-[03b7fd/f43d11]"
+      - "🇩🇪DE-277M-[07ac05/a17b5f]"
+      - "🇺🇸US-29M-[0a9aed/e47eaf]"
       - "🇱🇺LU-258M-[0b8fe1/120b05]"
       - "🇸🇬SG-133M-[158146/50ad58]"
       - "🇫🇮FI-28M-[1a414a/72386e]"
-      - "🇩🇪DE-225M-[2398fa/665987]"
+      - "🇫🇮FI-318M-[21a9cb/b202bb]"
+      - "🇩🇪DE-276M-[2398fa/665987]"
       - "🇯🇵JP-41M-[26154b/c30e90]"
       - "🇩🇪DE-130M-[264462/d7eeb8]"
       - "🇳🇱NL-276M-[36ed36/d45eb5]"
       - "🇸🇬SG-168M-[381a35/0b2d8d]"
       - "🇩🇪DE-276M-[3dfa98/83fb42]"
       - "🇺🇸US-80M-[40f41d/fe786e]"
+      - "🇮🇹IT-426M-[41488a/2f1211]"
       - "🌐XX-128M-[4f44ec/8c56cb]"
-      - "🇺🇸US-36M-[55e10c/e62fcf]"
+      - "🇺🇸US-417M-[4fa124/c8eff2]"
+      - "🇺🇸US-22M-[55e10c/e62fcf]"
       - "🇩🇪DE-276M-[6b4b3e/4a24b9]"
       - "🇪🇸ES-188M-[75604c/4f7e87]"
       - "🇺🇸US-238M-[7a637f/da380a]"
       - "🇱🇺LU-197M-[7c225e/64091d]"
       - "🇺🇸US-243M-[7cb011/b0181b]"
+      - "🇺🇸US-277M-[7f21cc/25713e]"
       - "🇺🇸US-382M-[93371e/17e4bd]"
       - "🇱🇻LV-223M-[97794f/feea47]"
       - "🇩🇪DE-239M-[9aca05/a8ff88]"
-      - "🇺🇸US-228M-[9ea5e6/95b84b]"
+      - "🇺🇸US-352M-[9ea5e6/95b84b]"
       - "🇳🇴NO-207M-[a139fd/fe0d47]"
       - "🇺🇸US-104M-[b2642d/90d786]"
       - "🇹🇷TR-23M-[b6e3f1/4f2bf0]"
       - "🇫🇮FI-31M-[b8ba69/066e51]"
       - "🇫🇮FI-155M-[c1b083/0fab22]"
-      - "🇺🇸US-22M-[d5608e/a36992]"
-      - "🇺🇸US-226M-[d7ecd4/822688]"
+      - "🇺🇸US-277M-[d5608e/a36992]"
+      - "🇺🇸US-276M-[d7ecd4/822688]"
       - "🇩🇪DE-276M-[d853d9/a1061a]"
       - "🇫🇮FI-194M-[de3876/e7369b]"
-      - "🇮🇹IT-267M-[e3a2af/a69661]"
+      - "🇮🇹IT-276M-[e3a2af/a69661]"
       - "🇩🇪DE-203M-[edb5d6/83058e]"
       - "🇵🇱PL-39M-[f1c26b/413fa3]"
       - "🇩🇪DE-285M-[f4846d/dd614c]"
       - "🇳🇱NL-276M-[f85fde/e53ed0]"
       - "🇳🇱NL-152M-[fb1120/445c23]"
       - "🇵🇱PL-27M-[fdfe71/61bcae]"
-      - "🇺🇸US-219M-[ff3304/0fd5fa]"
+      - "🇺🇸US-254M-[ff3304/0fd5fa]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
