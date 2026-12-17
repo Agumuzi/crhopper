@@ -6,7 +6,24 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇩🇪DE-498M-[03b7fd/f43d11]"
+  - name: "🇳🇱NL-33M-[01b2f5/eb833b]"
+    type: "vless"
+    server: "a5f590g.nl15.fenwould.pics"
+    port: 443
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    udp: true
+    encryption: "none"
+    servername: "a5f590g.nl15.fenwould.pics"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ"
+      short-id: "fc8e5fe34703dbb7"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "929bd1552ca3"
+
+  - name: "🇩🇪DE-225M-[03b7fd/f43d11]"
     type: "vmess"
     server: "158.173.198.6"
     port: 11371
@@ -18,7 +35,7 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇩🇪DE-368M-[07ac05/a17b5f]"
+  - name: "🇩🇪DE-257M-[07ac05/a17b5f]"
     type: "vmess"
     server: "186.241.190.8"
     port: 1270
@@ -30,7 +47,23 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇸🇬SG-176M-[158146/50ad58]"
+  - name: "🇱🇺LU-258M-[0b8fe1/120b05]"
+    type: "vless"
+    server: "5.252.26.141"
+    port: 443
+    uuid: "12755d63-ea77-4c60-ad26-0d83ae7a2fed"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "wargaming.net"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "HuZZ87NzDQOGG3y3uvvEI-CVssXarfLE1x52DR2gNDU"
+      short-id: "47627d90f0ae48eb"
+    network: "tcp"
+
+  - name: "🇸🇬SG-133M-[158146/50ad58]"
     type: "vmess"
     server: "217.119.143.10"
     port: 1270
@@ -42,7 +75,7 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇩🇪DE-313M-[2398fa/665987]"
+  - name: "🇩🇪DE-225M-[2398fa/665987]"
     type: "vmess"
     server: "186.241.190.6"
     port: 11371
@@ -54,7 +87,23 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇸🇬SG-173M-[381a35/0b2d8d]"
+  - name: "🇩🇪DE-130M-[264462/d7eeb8]"
+    type: "vless"
+    server: "fra2-pool-rw.hpdata.click"
+    port: 443
+    uuid: "12755d63-ea77-4c60-ad26-0d83ae7a2fed"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "wargaming.net"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "vHJX7H9hE6KLCsy66F66z-PD7D-pRp5VgllwKMXifVc"
+      short-id: "d5edb85fa182f3c1"
+    network: "tcp"
+
+  - name: "🇸🇬SG-168M-[381a35/0b2d8d]"
     type: "vmess"
     server: "147.136.86.6"
     port: 11371
@@ -66,7 +115,7 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇩🇪DE-509M-[3dfa98/83fb42]"
+  - name: "🇩🇪DE-265M-[3dfa98/83fb42]"
     type: "vmess"
     server: "87.82.206.15"
     port: 11371
@@ -76,6 +125,63 @@ proxies:
     udp: true
     tls: true
     skip-cert-verify: true
+    network: "tcp"
+
+  - name: "🇺🇸US-80M-[40f41d/fe786e]"
+    type: "vless"
+    server: "45.80.228.94"
+    port: 443
+    uuid: "1cb47241-7a0b-4c21-85b6-b4833772487c"
+    udp: true
+    encryption: "none"
+    servername: "iok.yunn.me"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560"
+      headers:
+        Host: "iok.yunn.me"
+
+  - name: "🌐XX-128M-[4f44ec/8c56cb]"
+    type: "trojan"
+    server: "185.239.48.154"
+    port: 8443
+    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    udp: true
+    sni: "likejennie.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+
+  - name: "🇪🇸ES-188M-[75604c/4f7e87]"
+    type: "trojan"
+    server: "194.9.62.42"
+    port: 8443
+    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    udp: true
+    sni: "likejennie.pages.dev"
+    client-fingerprint: "firefox"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "likejennie.pages.dev"
+
+  - name: "🇱🇺LU-197M-[7c225e/64091d]"
+    type: "vless"
+    server: "lu3-pool-rw.hpdata.click"
+    port: 443
+    uuid: "12755d63-ea77-4c60-ad26-0d83ae7a2fed"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "wargaming.net"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "HuZZ87NzDQOGG3y3uvvEI-CVssXarfLE1x52DR2gNDU"
+      short-id: "47627d90f0ae48eb"
     network: "tcp"
 
   - name: "🇺🇸US-382M-[93371e/17e4bd]"
@@ -94,7 +200,185 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
     network: "tcp"
 
-  - name: "🇺🇸US-355M-[ff3304/0fd5fa]"
+  - name: "🇱🇻LV-223M-[97794f/feea47]"
+    type: "vless"
+    server: "31.76.104.179"
+    port: 17443
+    uuid: "641cef13-b3da-41c3-addf-7785073a8cc3"
+    udp: true
+    encryption: "none"
+    servername: "ligastavok.ru"
+    client-fingerprint: "chrome"
+    tls: true
+    reality-opts:
+      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
+      short-id: "f28145401b4f633a"
+    network: "xhttp"
+    xhttp-opts:
+      path: "/"
+      mode: "auto"
+
+  - name: "🇩🇪DE-239M-[9aca05/a8ff88]"
+    type: "vless"
+    server: "94.247.142.1"
+    port: 443
+    uuid: "528dbfe8-d8bc-4fc6-b043-7f8997cffbfe"
+    udp: true
+    encryption: "none"
+    servername: "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
+
+  - name: "🇳🇴NO-207M-[a139fd/fe0d47]"
+    type: "trojan"
+    server: "194.5.98.83"
+    port: 8443
+    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    udp: true
+    sni: "likejennie.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+
+  - name: "🇺🇸US-73M-[b2642d/90d786]"
+    type: "vless"
+    server: "109.66.98.115"
+    port: 25336
+    uuid: "eb49d7c0-b97f-470a-86eb-323587467980"
+    udp: true
+    encryption: "none"
+    servername: "cdn-us.floweb.club"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0"
+      short-id: "d5f229ca5b84385c"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "assets"
+
+  - name: "🇫🇮FI-155M-[c1b083/0fab22]"
+    type: "vless"
+    server: "fi-pool-rw.hpdata.click"
+    port: 443
+    uuid: "12755d63-ea77-4c60-ad26-0d83ae7a2fed"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "wargaming.net"
+    client-fingerprint: "chrome"
+    tls: true
+    reality-opts:
+      public-key: "Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc"
+      short-id: "c28fef206ef396db"
+    network: "tcp"
+
+  - name: "🇺🇸US-196M-[d7ecd4/822688]"
+    type: "vmess"
+    server: "172.252.128.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    network: "tcp"
+
+  - name: "🇩🇪DE-385M-[d853d9/a1061a]"
+    type: "vmess"
+    server: "212.60.154.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    network: "tcp"
+
+  - name: "🇫🇮FI-194M-[de3876/e7369b]"
+    type: "vless"
+    server: "85.234.84.227"
+    port: 443
+    uuid: "12755d63-ea77-4c60-ad26-0d83ae7a2fed"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "wargaming.net"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc"
+      short-id: "c28fef206ef396db"
+    network: "tcp"
+
+  - name: "🇮🇹IT-245M-[e3a2af/a69661]"
+    type: "vmess"
+    server: "202.50.253.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    network: "tcp"
+
+  - name: "🇩🇪DE-203M-[edb5d6/83058e]"
+    type: "vless"
+    server: "213.156.159.89"
+    port: 443
+    uuid: "12755d63-ea77-4c60-ad26-0d83ae7a2fed"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "wargaming.net"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "vHJX7H9hE6KLCsy66F66z-PD7D-pRp5VgllwKMXifVc"
+      short-id: "d5edb85fa182f3c1"
+    network: "tcp"
+
+  - name: "🇩🇪DE-285M-[f4846d/dd614c]"
+    type: "vless"
+    server: "66.81.247.6"
+    port: 2096
+    uuid: "619266a9-9278-4727-8608-e6927b3d4afc"
+    udp: true
+    encryption: "none"
+    servername: "Mp4HRxZWokFDt8e5z9.7GDi7bdlmm.WoRKerS.DEv"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "Mp4HRxZWokFDt8e5z9.7GDi7bdlmm.WoRKerS.DEv"
+
+  - name: "🇵🇱PL-27M-[fdfe71/61bcae]"
+    type: "vless"
+    server: "pl2r-a.hpdata.click"
+    port: 443
+    uuid: "12755d63-ea77-4c60-ad26-0d83ae7a2fed"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "wargaming.net"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "b6XNvGkwP3WJW5ghzP144NFhilg4YGHEZBc9kXCg1kg"
+      short-id: "b41a7f2ce963d81a"
+    network: "tcp"
+
+  - name: "🇺🇸US-220M-[ff3304/0fd5fa]"
     type: "vmess"
     server: "157.254.251.17"
     port: 1270
@@ -115,14 +399,33 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
-      - "🇩🇪DE-498M-[03b7fd/f43d11]"
-      - "🇩🇪DE-368M-[07ac05/a17b5f]"
-      - "🇸🇬SG-176M-[158146/50ad58]"
-      - "🇩🇪DE-313M-[2398fa/665987]"
-      - "🇸🇬SG-173M-[381a35/0b2d8d]"
-      - "🇩🇪DE-509M-[3dfa98/83fb42]"
+      - "🇳🇱NL-33M-[01b2f5/eb833b]"
+      - "🇩🇪DE-225M-[03b7fd/f43d11]"
+      - "🇩🇪DE-257M-[07ac05/a17b5f]"
+      - "🇱🇺LU-258M-[0b8fe1/120b05]"
+      - "🇸🇬SG-133M-[158146/50ad58]"
+      - "🇩🇪DE-225M-[2398fa/665987]"
+      - "🇩🇪DE-130M-[264462/d7eeb8]"
+      - "🇸🇬SG-168M-[381a35/0b2d8d]"
+      - "🇩🇪DE-265M-[3dfa98/83fb42]"
+      - "🇺🇸US-80M-[40f41d/fe786e]"
+      - "🌐XX-128M-[4f44ec/8c56cb]"
+      - "🇪🇸ES-188M-[75604c/4f7e87]"
+      - "🇱🇺LU-197M-[7c225e/64091d]"
       - "🇺🇸US-382M-[93371e/17e4bd]"
-      - "🇺🇸US-355M-[ff3304/0fd5fa]"
+      - "🇱🇻LV-223M-[97794f/feea47]"
+      - "🇩🇪DE-239M-[9aca05/a8ff88]"
+      - "🇳🇴NO-207M-[a139fd/fe0d47]"
+      - "🇺🇸US-73M-[b2642d/90d786]"
+      - "🇫🇮FI-155M-[c1b083/0fab22]"
+      - "🇺🇸US-196M-[d7ecd4/822688]"
+      - "🇩🇪DE-385M-[d853d9/a1061a]"
+      - "🇫🇮FI-194M-[de3876/e7369b]"
+      - "🇮🇹IT-245M-[e3a2af/a69661]"
+      - "🇩🇪DE-203M-[edb5d6/83058e]"
+      - "🇩🇪DE-285M-[f4846d/dd614c]"
+      - "🇵🇱PL-27M-[fdfe71/61bcae]"
+      - "🇺🇸US-220M-[ff3304/0fd5fa]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
