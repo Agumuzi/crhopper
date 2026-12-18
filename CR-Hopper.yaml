@@ -56,7 +56,7 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇺🇸US-206M-[1972c7/bcafb0]"
+  - name: "🇺🇸US-241M-[1972c7/bcafb0]"
     type: "vmess"
     server: "45.43.206.150"
     port: 11371
@@ -68,7 +68,7 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇺🇸US-268M-[1b755d/47e084]"
+  - name: "🇺🇸US-276M-[1b755d/47e084]"
     type: "vmess"
     server: "173.232.182.33"
     port: 11371
@@ -80,7 +80,19 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇩🇪DE-152M-[254a54/31edff]"
+  - name: "🇺🇸US-209M-[24f400/5e154f]"
+    type: "vmess"
+    server: "45.43.206.123"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    network: "tcp"
+
+  - name: "🇩🇪DE-191M-[254a54/31edff]"
     type: "vmess"
     server: "151.242.31.6"
     port: 11371
@@ -108,7 +120,7 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
     network: "tcp"
 
-  - name: "🇨🇦CA-132M-[312d38/acb657]"
+  - name: "🇨🇦CA-74M-[312d38/acb657]"
     type: "vmess"
     server: "178.93.212.134"
     port: 1270
@@ -120,7 +132,7 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇺🇸US-182M-[31d1ba/64d63c]"
+  - name: "🇺🇸US-276M-[31d1ba/64d63c]"
     type: "vmess"
     server: "157.254.251.6"
     port: 11371
@@ -132,7 +144,7 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇺🇸US-276M-[38d1e8/f77094]"
+  - name: "🇺🇸US-21M-[38d1e8/f77094]"
     type: "ss"
     server: "76.9.109.81"
     port: 19999
@@ -140,7 +152,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-160M-[3eeb0f/f6e1ab]"
+  - name: "🇺🇸US-212M-[3eeb0f/f6e1ab]"
     type: "vless"
     server: "45.43.206.16"
     port: 52014
@@ -172,6 +184,34 @@ proxies:
       headers:
         Host: "iok.yunn.me"
 
+  - name: "🇺🇸US-276M-[45c29e/18eaa5]"
+    type: "vless"
+    server: "173.232.182.61"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    network: "tcp"
+
+  - name: "🇩🇪DE-276M-[4a0341/677ae1]"
+    type: "vmess"
+    server: "158.173.198.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    network: "tcp"
+
   - name: "🇨🇭CH-276M-[4d65fa/0a70b4]"
     type: "vmess"
     server: "178.83.209.42"
@@ -184,7 +224,15 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇺🇸US-276M-[647e2c/d8e1b6]"
+  - name: "🇨🇦CA-116M-[4fb2c8/54f527]"
+    type: "ss"
+    server: "178.93.212.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+
+  - name: "🇺🇸US-277M-[647e2c/d8e1b6]"
     type: "ss"
     server: "173.232.182.54"
     port: 19999
@@ -206,7 +254,7 @@ proxies:
       headers:
         Host: "likejennie.pages.dev"
 
-  - name: "🇮🇹IT-373M-[7cefea/d9e029]"
+  - name: "🇮🇹IT-276M-[7cefea/d9e029]"
     type: "vmess"
     server: "202.50.253.123"
     port: 11371
@@ -216,6 +264,66 @@ proxies:
     udp: true
     tls: true
     skip-cert-verify: true
+    network: "tcp"
+
+  - name: "🇺🇸US-235M-[823132/be650a]"
+    type: "vless"
+    server: "45.43.206.97"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    network: "tcp"
+
+  - name: "🇺🇸US-209M-[873b42/ddf7a4]"
+    type: "vless"
+    server: "45.43.206.169"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    network: "tcp"
+
+  - name: "🇺🇸US-276M-[8bf9c5/590405]"
+    type: "vmess"
+    server: "68.67.199.204"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    network: "tcp"
+
+  - name: "🇩🇪DE-160M-[9527f9/bf2d41]"
+    type: "vless"
+    server: "151.242.31.52"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
     network: "tcp"
 
   - name: "🇩🇪DE-322M-[9aca05/a8ff88]"
@@ -262,7 +370,7 @@ proxies:
         Host: "xn--alspeedtest.net.onlinewebsite24.ir"
       v2ray-http-upgrade: true
 
-  - name: "🇺🇸US-132M-[aee0c8/042752]"
+  - name: "🇺🇸US-218M-[aee0c8/042752]"
     type: "vmess"
     server: "45.43.206.60"
     port: 11371
@@ -274,7 +382,19 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇺🇸US-86M-[bc1af4/fc17b2]"
+  - name: "🇩🇪DE-258M-[bc0140/8a9b64]"
+    type: "vmess"
+    server: "151.242.31.60"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    network: "tcp"
+
+  - name: "🇺🇸US-207M-[bc1af4/fc17b2]"
     type: "ss"
     server: "47.77.224.77"
     port: 443
@@ -282,7 +402,19 @@ proxies:
     password: "amazonskr05"
     udp: true
 
-  - name: "🇬🇧GB-317M-[cfe1c5/7a4c49]"
+  - name: "🇺🇸US-26M-[c5ede7/2a5b6a]"
+    type: "vmess"
+    server: "173.232.182.87"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    network: "tcp"
+
+  - name: "🇬🇧GB-277M-[cfe1c5/7a4c49]"
     type: "vmess"
     server: "87.82.61.69"
     port: 11371
@@ -294,7 +426,7 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇺🇸US-182M-[d6c4bf/39b0c6]"
+  - name: "🇺🇸US-234M-[d6c4bf/39b0c6]"
     type: "vmess"
     server: "45.43.206.17"
     port: 1270
@@ -318,9 +450,21 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇮🇹IT-276M-[e3a2af/a69661]"
+  - name: "🇮🇹IT-277M-[e3a2af/a69661]"
     type: "vmess"
     server: "202.50.253.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    network: "tcp"
+
+  - name: "🇪🇸ES-276M-[e61641/c757b6]"
+    type: "vmess"
+    server: "93.177.115.78"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -345,6 +489,22 @@ proxies:
       path: "/id-pusat"
       headers:
         Host: "quiz.int.vidio.com.ex33r.eu.cc"
+
+  - name: "🇺🇸US-285M-[f1e7f3/7b5553]"
+    type: "vless"
+    server: "45.43.206.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    tls: true
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    network: "tcp"
 
   - name: "🇩🇪DE-327M-[f4846d/dd614c]"
     type: "vless"
@@ -439,29 +599,41 @@ proxy-groups:
       - "🇺🇸US-276M-[0a7ba7/a3ff06]"
       - "🇩🇪DE-276M-[0c112f/d22c98]"
       - "🇩🇪DE-276M-[1464b2/4e4c69]"
-      - "🇺🇸US-206M-[1972c7/bcafb0]"
-      - "🇺🇸US-268M-[1b755d/47e084]"
-      - "🇩🇪DE-152M-[254a54/31edff]"
+      - "🇺🇸US-241M-[1972c7/bcafb0]"
+      - "🇺🇸US-276M-[1b755d/47e084]"
+      - "🇺🇸US-209M-[24f400/5e154f]"
+      - "🇩🇪DE-191M-[254a54/31edff]"
       - "🇺🇸US-258M-[2c701c/26f04a]"
-      - "🇨🇦CA-132M-[312d38/acb657]"
-      - "🇺🇸US-182M-[31d1ba/64d63c]"
-      - "🇺🇸US-276M-[38d1e8/f77094]"
-      - "🇺🇸US-160M-[3eeb0f/f6e1ab]"
+      - "🇨🇦CA-74M-[312d38/acb657]"
+      - "🇺🇸US-276M-[31d1ba/64d63c]"
+      - "🇺🇸US-21M-[38d1e8/f77094]"
+      - "🇺🇸US-212M-[3eeb0f/f6e1ab]"
       - "🌐XX-76M-[40f41d/fe786e]"
+      - "🇺🇸US-276M-[45c29e/18eaa5]"
+      - "🇩🇪DE-276M-[4a0341/677ae1]"
       - "🇨🇭CH-276M-[4d65fa/0a70b4]"
-      - "🇺🇸US-276M-[647e2c/d8e1b6]"
+      - "🇨🇦CA-116M-[4fb2c8/54f527]"
+      - "🇺🇸US-277M-[647e2c/d8e1b6]"
       - "🇵🇹PT-210M-[75604c/4f7e87]"
-      - "🇮🇹IT-373M-[7cefea/d9e029]"
+      - "🇮🇹IT-276M-[7cefea/d9e029]"
+      - "🇺🇸US-235M-[823132/be650a]"
+      - "🇺🇸US-209M-[873b42/ddf7a4]"
+      - "🇺🇸US-276M-[8bf9c5/590405]"
+      - "🇩🇪DE-160M-[9527f9/bf2d41]"
       - "🇩🇪DE-322M-[9aca05/a8ff88]"
       - "🇳🇴NO-43M-[a139fd/ed4709]"
       - "🇳🇱NL-23M-[a190f7/ed8b9a]"
-      - "🇺🇸US-132M-[aee0c8/042752]"
-      - "🇺🇸US-86M-[bc1af4/fc17b2]"
-      - "🇬🇧GB-317M-[cfe1c5/7a4c49]"
-      - "🇺🇸US-182M-[d6c4bf/39b0c6]"
+      - "🇺🇸US-218M-[aee0c8/042752]"
+      - "🇩🇪DE-258M-[bc0140/8a9b64]"
+      - "🇺🇸US-207M-[bc1af4/fc17b2]"
+      - "🇺🇸US-26M-[c5ede7/2a5b6a]"
+      - "🇬🇧GB-277M-[cfe1c5/7a4c49]"
+      - "🇺🇸US-234M-[d6c4bf/39b0c6]"
       - "🇺🇸US-276M-[d7a376/322801]"
-      - "🇮🇹IT-276M-[e3a2af/a69661]"
+      - "🇮🇹IT-277M-[e3a2af/a69661]"
+      - "🇪🇸ES-276M-[e61641/c757b6]"
       - "🌐XX-274M-[e61a0f/d779bd]"
+      - "🇺🇸US-285M-[f1e7f3/7b5553]"
       - "🇩🇪DE-327M-[f4846d/dd614c]"
       - "🇲🇾MY-91M-[f61458/821a53]"
       - "🇺🇸US-267M-[f81ff1/f601b0]"
