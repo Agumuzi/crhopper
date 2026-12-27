@@ -6,7 +6,7 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇺🇸US-363M-[08167d/98c16d]"
+  - name: "🇺🇸US-410M-[08167d/98c16d]"
     type: "vless"
     server: "157.254.25.25"
     port: 52014
@@ -22,7 +22,7 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
     network: "tcp"
 
-  - name: "🇺🇸US-315M-[09fcca/93e9f0]"
+  - name: "🇺🇸US-243M-[09fcca/93e9f0]"
     type: "ss"
     server: "172.252.128.18"
     port: 19999
@@ -30,7 +30,23 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-278M-[1e625f/2242ef]"
+  - name: "🇩🇪DE-519M-[1c8419/f99f4e]"
+    type: "vless"
+    server: "66.81.247.6"
+    port: 2087
+    uuid: "51162c7a-c289-4a6a-abdb-6629f9b515cf"
+    udp: true
+    encryption: "none"
+    servername: "m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV"
+
+  - name: "🇺🇸US-270M-[1e625f/2242ef]"
     type: "ss"
     server: "45.43.206.90"
     port: 19999
@@ -38,7 +54,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-395M-[1fa7d9/785340]"
+  - name: "🇺🇸US-393M-[1fa7d9/785340]"
     type: "ss"
     server: "173.232.201.9"
     port: 19999
@@ -46,7 +62,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇨🇭CH-473M-[223f4e/1b7b8a]"
+  - name: "🇨🇭CH-503M-[223f4e/1b7b8a]"
     type: "ss"
     server: "178.83.209.81"
     port: 19999
@@ -54,7 +70,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-351M-[233bcc/d6184a]"
+  - name: "🇺🇸US-334M-[233bcc/d6184a]"
     type: "ss"
     server: "172.252.128.45"
     port: 19999
@@ -71,7 +87,7 @@ proxies:
     sni: "qq.edgeo.site"
     skip-cert-verify: true
 
-  - name: "🇺🇸US-420M-[3394e6/1152f4]"
+  - name: "🇺🇸US-448M-[3394e6/1152f4]"
     type: "ss"
     server: "68.67.199.72"
     port: 19999
@@ -79,7 +95,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇩🇪DE-436M-[358a65/a93582]"
+  - name: "🇩🇪DE-508M-[358a65/a93582]"
     type: "ss"
     server: "136.176.124.9"
     port: 19999
@@ -87,13 +103,43 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-260M-[35a204/5be58c]"
+  - name: "🇺🇸US-275M-[35a204/5be58c]"
     type: "ss"
     server: "45.43.206.144"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+
+  - name: "🇩🇪DE-447M-[39cb24/794eac]"
+    type: "vless"
+    server: "de.puflino.com"
+    port: 443
+    uuid: "a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9"
+    udp: true
+    encryption: "none"
+    servername: "de.ruclanoutpost.net"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+    tls: true
+    network: "tcp"
+
+  - name: "🇫🇮FI-414M-[39d800/dd7203]"
+    type: "vless"
+    server: "2.58.104.10"
+    port: 8443
+    uuid: "c6de86e1-b6b7-4a37-ba8c-59de0e63fbf7"
+    udp: true
+    encryption: "none"
+    servername: "guy.guyubai.dpdns.org"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/pyip=162.158.218.160"
+      headers:
+        Host: "guy.guyubai.dpdns.org"
 
   - name: "🇬🇧GB-528M-[445ce1/f75bda]"
     type: "vless"
@@ -110,7 +156,7 @@ proxies:
       short-id: "db04ce8bdb8900f1"
     network: "tcp"
 
-  - name: "🇺🇸US-383M-[4b9d89/728a15]"
+  - name: "🇺🇸US-362M-[4b9d89/728a15]"
     type: "ss"
     server: "173.232.182.72"
     port: 19999
@@ -118,7 +164,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-247M-[5060b6/4ef68b]"
+  - name: "🇺🇸US-255M-[5060b6/4ef68b]"
     type: "ss"
     server: "45.43.206.99"
     port: 19999
@@ -126,7 +172,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇩🇪DE-34M-[51f875/7d934e]"
+  - name: "🇩🇪DE-408M-[51f875/7d934e]"
     type: "vless"
     server: "89.169.52.15"
     port: 8444
@@ -143,7 +189,7 @@ proxies:
     grpc-opts:
       grpc-service-name: "grpcsvc"
 
-  - name: "🇨🇭CH-490M-[54198e/1afc4d]"
+  - name: "🇨🇭CH-459M-[54198e/1afc4d]"
     type: "ss"
     server: "178.83.209.27"
     port: 19999
@@ -151,7 +197,15 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇩🇪DE-491M-[69485d/d196e9]"
+  - name: "🌐XX-273M-[5c91a9/844f57]"
+    type: "ss"
+    server: "47.91.91.123"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    udp: true
+
+  - name: "🇩🇪DE-498M-[69485d/d196e9]"
     type: "ss"
     server: "64.204.147.216"
     port: 19999
@@ -159,7 +213,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-298M-[6aab1a/9ace59]"
+  - name: "🇺🇸US-302M-[6aab1a/9ace59]"
     type: "ss"
     server: "45.43.206.117"
     port: 19999
@@ -167,7 +221,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-334M-[749b61/44301e]"
+  - name: "🇺🇸US-360M-[749b61/44301e]"
     type: "ss"
     server: "173.232.182.180"
     port: 19999
@@ -175,7 +229,18 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇩🇪DE-47M-[7e3177/889918]"
+  - name: "🇵🇹PT-243M-[75604c/043437]"
+    type: "trojan"
+    server: "194.9.62.42"
+    port: 8443
+    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    udp: true
+    sni: "likejennie.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+
+  - name: "🇩🇪DE-254M-[7e3177/889918]"
     type: "ss"
     server: "185.184.128.1"
     port: 22
@@ -183,7 +248,7 @@ proxies:
     password: "YxcLKKJQXxQYojaF"
     udp: true
 
-  - name: "🇺🇸US-317M-[7fe9c6/8a54d0]"
+  - name: "🇺🇸US-252M-[7fe9c6/8a54d0]"
     type: "vless"
     server: "2.27.197.1"
     port: 443
@@ -198,7 +263,7 @@ proxies:
       short-id: "db04ce8bdb8900f1"
     network: "tcp"
 
-  - name: "🇺🇸US-305M-[82759c/095dd5]"
+  - name: "🇺🇸US-364M-[82759c/095dd5]"
     type: "ss"
     server: "172.252.128.36"
     port: 19999
@@ -206,7 +271,23 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-275M-[9b00c4/43bbbd]"
+  - name: "🇫🇮FI-493M-[990864/ddf0ab]"
+    type: "vless"
+    server: "63.141.128.3"
+    port: 8443
+    uuid: "c6de86e1-b6b7-4a37-ba8c-59de0e63fbf7"
+    udp: true
+    encryption: "none"
+    servername: "guy.guyubai.dpdns.org"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/pyip=162.158.218.160"
+      headers:
+        Host: "guy.guyubai.dpdns.org"
+
+  - name: "🇺🇸US-317M-[9b00c4/43bbbd]"
     type: "ss"
     server: "45.43.206.9"
     port: 19999
@@ -214,7 +295,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-385M-[9b6197/94bb11]"
+  - name: "🇺🇸US-436M-[9b6197/94bb11]"
     type: "ss"
     server: "173.232.182.99"
     port: 19999
@@ -259,7 +340,26 @@ proxies:
       host: "up.arvanpc.site"
       mode: "packet-up"
 
-  - name: "🇮🇹IT-287M-[a81685/c4c71e]"
+  - name: "🇩🇪DE-439M-[a47add/f322ee]"
+    type: "vless"
+    server: "510c2143.wetaeach.ir"
+    port: 443
+    uuid: "53594aba-9128-4b89-b7c8-43f04dda950b"
+    udp: true
+    encryption: "mlkem768x25519plus.native.0rtt.A_psvzh6n6k3UZf8H4iv3sJF8Q5CY7HWxIqSyQy_akg"
+    servername: "up.arvanpc.site"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/test-xhttp"
+      host: "up.arvanpc.site"
+      mode: "packet-up"
+
+  - name: "🇮🇹IT-296M-[a81685/c4c71e]"
     type: "ss"
     server: "202.50.253.92"
     port: 19999
@@ -267,7 +367,23 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-320M-[d9c66d/19c0e8]"
+  - name: "🇵🇱PL-395M-[b7096e/592212]"
+    type: "vless"
+    server: "191.217.244.210"
+    port: 443
+    uuid: "0ddc8954-b7ea-4f61-8a4e-56d6341fcd41"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "gmb2.bachidze.com"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "fwKJOKt7RgYOlS-JcFoho6bz8QQp0oSiiHkpmSt4bi4"
+      short-id: ""
+    network: "tcp"
+
+  - name: "🇺🇸US-283M-[d9c66d/19c0e8]"
     type: "ss"
     server: "45.43.206.135"
     port: 19999
@@ -275,7 +391,25 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-428M-[fd6208/d84c5f]"
+  - name: "🇫🇮FI-112M-[e8601d/4bbe59]"
+    type: "vless"
+    server: "82.24.154.48"
+    port: 443
+    uuid: "71200edc-e9b3-427c-bb41-e0fee2e09e99"
+    udp: true
+    encryption: "none"
+    servername: "13b8dfx.fi6.kettlemoor.icu"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "jXycMoma8NE6UN4eELvf9AlUO8O5SMN3mVzWw7ufQiI"
+      short-id: "4851a20de6da1534"
+    network: "xhttp"
+    xhttp-opts:
+      path: "/1efcba29cf53"
+      mode: "auto"
+
+  - name: "🇺🇸US-406M-[fd6208/d84c5f]"
     type: "ss"
     server: "68.67.199.198"
     port: 19999
@@ -292,34 +426,43 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
-      - "🇺🇸US-363M-[08167d/98c16d]"
-      - "🇺🇸US-315M-[09fcca/93e9f0]"
-      - "🇺🇸US-278M-[1e625f/2242ef]"
-      - "🇺🇸US-395M-[1fa7d9/785340]"
-      - "🇨🇭CH-473M-[223f4e/1b7b8a]"
-      - "🇺🇸US-351M-[233bcc/d6184a]"
+      - "🇺🇸US-410M-[08167d/98c16d]"
+      - "🇺🇸US-243M-[09fcca/93e9f0]"
+      - "🇩🇪DE-519M-[1c8419/f99f4e]"
+      - "🇺🇸US-270M-[1e625f/2242ef]"
+      - "🇺🇸US-393M-[1fa7d9/785340]"
+      - "🇨🇭CH-503M-[223f4e/1b7b8a]"
+      - "🇺🇸US-334M-[233bcc/d6184a]"
       - "🇩🇪DE-46M-[2bd0ae/200948]"
-      - "🇺🇸US-420M-[3394e6/1152f4]"
-      - "🇩🇪DE-436M-[358a65/a93582]"
-      - "🇺🇸US-260M-[35a204/5be58c]"
+      - "🇺🇸US-448M-[3394e6/1152f4]"
+      - "🇩🇪DE-508M-[358a65/a93582]"
+      - "🇺🇸US-275M-[35a204/5be58c]"
+      - "🇩🇪DE-447M-[39cb24/794eac]"
+      - "🇫🇮FI-414M-[39d800/dd7203]"
       - "🇬🇧GB-528M-[445ce1/f75bda]"
-      - "🇺🇸US-383M-[4b9d89/728a15]"
-      - "🇺🇸US-247M-[5060b6/4ef68b]"
-      - "🇩🇪DE-34M-[51f875/7d934e]"
-      - "🇨🇭CH-490M-[54198e/1afc4d]"
-      - "🇩🇪DE-491M-[69485d/d196e9]"
-      - "🇺🇸US-298M-[6aab1a/9ace59]"
-      - "🇺🇸US-334M-[749b61/44301e]"
-      - "🇩🇪DE-47M-[7e3177/889918]"
-      - "🇺🇸US-317M-[7fe9c6/8a54d0]"
-      - "🇺🇸US-305M-[82759c/095dd5]"
-      - "🇺🇸US-275M-[9b00c4/43bbbd]"
-      - "🇺🇸US-385M-[9b6197/94bb11]"
+      - "🇺🇸US-362M-[4b9d89/728a15]"
+      - "🇺🇸US-255M-[5060b6/4ef68b]"
+      - "🇩🇪DE-408M-[51f875/7d934e]"
+      - "🇨🇭CH-459M-[54198e/1afc4d]"
+      - "🌐XX-273M-[5c91a9/844f57]"
+      - "🇩🇪DE-498M-[69485d/d196e9]"
+      - "🇺🇸US-302M-[6aab1a/9ace59]"
+      - "🇺🇸US-360M-[749b61/44301e]"
+      - "🇵🇹PT-243M-[75604c/043437]"
+      - "🇩🇪DE-254M-[7e3177/889918]"
+      - "🇺🇸US-252M-[7fe9c6/8a54d0]"
+      - "🇺🇸US-364M-[82759c/095dd5]"
+      - "🇫🇮FI-493M-[990864/ddf0ab]"
+      - "🇺🇸US-317M-[9b00c4/43bbbd]"
+      - "🇺🇸US-436M-[9b6197/94bb11]"
       - "🇳🇱NL-95M-[a3a44c/ae7208]"
       - "🇩🇪DE-420M-[a47add/8ca285]"
-      - "🇮🇹IT-287M-[a81685/c4c71e]"
-      - "🇺🇸US-320M-[d9c66d/19c0e8]"
-      - "🇺🇸US-428M-[fd6208/d84c5f]"
+      - "🇩🇪DE-439M-[a47add/f322ee]"
+      - "🇮🇹IT-296M-[a81685/c4c71e]"
+      - "🇵🇱PL-395M-[b7096e/592212]"
+      - "🇺🇸US-283M-[d9c66d/19c0e8]"
+      - "🇫🇮FI-112M-[e8601d/4bbe59]"
+      - "🇺🇸US-406M-[fd6208/d84c5f]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
