@@ -36,6 +36,24 @@ proxies:
       host: "streamlive.portal-guard.com"
       mode: "auto"
 
+  - name: "🇵🇱PL-527M-[02a6fe/787c0d]"
+    type: "vless"
+    server: "179.253.95.188"
+    port: 2053
+    uuid: "932fc3dd-5fb7-439b-8a2f-22280fdcea86"
+    udp: true
+    encryption: "none"
+    servername: "streamlive.portal-guard.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/assets/stream-7e92c4/"
+      host: "streamlive.portal-guard.com"
+      mode: "auto"
+
   - name: "🇵🇱PL-512M-[02a6fe/ed3a20]"
     type: "vless"
     server: "179.253.95.188"
@@ -84,7 +102,7 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
     network: "tcp"
 
-  - name: "🇺🇸US-214M-[09fcca/93e9f0]"
+  - name: "🇺🇸US-59M-[09fcca/93e9f0]"
     type: "ss"
     server: "172.252.128.18"
     port: 19999
@@ -108,7 +126,7 @@ proxies:
       short-id: "994b9e7bc97a9c1f"
     network: "tcp"
 
-  - name: "🇺🇸US-174M-[0c34f8/a2927b]"
+  - name: "🇺🇸US-138M-[0c34f8/a2927b]"
     type: "vmess"
     server: "163.192.11.87"
     port: 2086
@@ -214,7 +232,7 @@ proxies:
       short-id: "b39a5a4ac413d9c0"
     network: "tcp"
 
-  - name: "🇺🇸US-270M-[1e625f/2242ef]"
+  - name: "🇺🇸US-96M-[1e625f/2242ef]"
     type: "ss"
     server: "45.43.206.90"
     port: 19999
@@ -222,7 +240,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-325M-[1fa7d9/785340]"
+  - name: "🇺🇸US-273M-[1fa7d9/785340]"
     type: "ss"
     server: "173.232.201.9"
     port: 19999
@@ -254,7 +272,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇵🇱PL-495M-[21b3c3/93b746]"
+  - name: "🇵🇱PL-22M-[21b3c3/93b746]"
     type: "vless"
     server: "179.253.95.172"
     port: 2053
@@ -290,7 +308,26 @@ proxies:
       host: "streamlive.portal-guard.com"
       mode: "auto"
 
-  - name: "🇨🇭CH-382M-[223f4e/1b7b8a]"
+  - name: "🇵🇱PL-507M-[21da16/df1c8a]"
+    type: "vless"
+    server: "179.253.95.154"
+    port: 2053
+    uuid: "786a8581-f9a3-4511-826f-8de315de4e52"
+    udp: true
+    encryption: "none"
+    packet-encoding: "xudp"
+    servername: "streamlive.portal-guard.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/assets/stream-7e92c4/"
+      host: "streamlive.portal-guard.com"
+      mode: "auto"
+
+  - name: "🇨🇭CH-487M-[223f4e/1b7b8a]"
     type: "ss"
     server: "178.83.209.81"
     port: 19999
@@ -382,7 +419,7 @@ proxies:
       path: "/xh"
       mode: "auto"
 
-  - name: "🇩🇪DE-438M-[2cfa19/fb5757]"
+  - name: "🇩🇪DE-462M-[2cfa19/fb5757]"
     type: "vmess"
     server: "136.176.125.8"
     port: 1270
@@ -394,7 +431,7 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇺🇸US-395M-[3394e6/1152f4]"
+  - name: "🇺🇸US-438M-[3394e6/1152f4]"
     type: "ss"
     server: "68.67.199.72"
     port: 19999
@@ -402,7 +439,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇩🇪DE-403M-[358a65/a93582]"
+  - name: "🇩🇪DE-475M-[358a65/a93582]"
     type: "ss"
     server: "136.176.124.9"
     port: 19999
@@ -410,7 +447,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-236M-[35a204/5be58c]"
+  - name: "🇺🇸US-146M-[35a204/5be58c]"
     type: "ss"
     server: "45.43.206.144"
     port: 19999
@@ -481,6 +518,22 @@ proxies:
     server: "144.31.179.119"
     port: 443
     uuid: "250452e6-803f-46f8-b6ab-8859106bcd8b"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "api.orechkin.store"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk"
+      short-id: "a010989006a71b7d"
+    network: "tcp"
+
+  - name: "🇸🇪SE-202M-[3c0b1f/662bfc]"
+    type: "vless"
+    server: "144.31.179.119"
+    port: 443
+    uuid: "f1922178-9f16-4084-ba86-a4c36831e439"
     udp: true
     encryption: "none"
     flow: "xtls-rprx-vision"
@@ -572,7 +625,7 @@ proxies:
       short-id: "8a554f2a5bffb13f"
     network: "tcp"
 
-  - name: "🇺🇸US-411M-[4b9d89/728a15]"
+  - name: "🇺🇸US-394M-[4b9d89/728a15]"
     type: "ss"
     server: "173.232.182.72"
     port: 19999
@@ -598,7 +651,7 @@ proxies:
       host: "streamlive.portal-guard.com"
       mode: "auto"
 
-  - name: "🇺🇸US-247M-[5060b6/4ef68b]"
+  - name: "🇺🇸US-236M-[5060b6/4ef68b]"
     type: "ss"
     server: "45.43.206.99"
     port: 19999
@@ -648,7 +701,7 @@ proxies:
       host: "boxev.lunabox.online"
       mode: "auto"
 
-  - name: "🇨🇭CH-474M-[54198e/1afc4d]"
+  - name: "🇨🇭CH-461M-[54198e/1afc4d]"
     type: "ss"
     server: "178.83.209.27"
     port: 19999
@@ -691,7 +744,7 @@ proxies:
       host: "streamlive.portal-guard.com"
       mode: "auto"
 
-  - name: "🇵🇱PL-472M-[5a9dc1/995d16]"
+  - name: "🇵🇱PL-20M-[5a9dc1/995d16]"
     type: "vless"
     server: "179.253.95.160"
     port: 2053
@@ -833,7 +886,7 @@ proxies:
       headers:
         Host: "k56661xblufoayumm.0mjtrgoaxo.workers.dev"
 
-  - name: "🇩🇪DE-435M-[69485d/d196e9]"
+  - name: "🇩🇪DE-479M-[69485d/d196e9]"
     type: "ss"
     server: "64.204.147.216"
     port: 19999
@@ -841,7 +894,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-297M-[6aab1a/9ace59]"
+  - name: "🇺🇸US-270M-[6aab1a/9ace59]"
     type: "ss"
     server: "45.43.206.117"
     port: 19999
@@ -849,7 +902,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-239M-[749b61/44301e]"
+  - name: "🇺🇸US-278M-[749b61/44301e]"
     type: "ss"
     server: "173.232.182.180"
     port: 19999
@@ -935,7 +988,7 @@ proxies:
       short-id: "57e9cdb380db42e9"
     network: "tcp"
 
-  - name: "🇩🇪DE-241M-[7e3177/889918]"
+  - name: "🇩🇪DE-260M-[7e3177/889918]"
     type: "ss"
     server: "185.184.128.1"
     port: 22
@@ -993,7 +1046,7 @@ proxies:
       short-id: "8a554f2a5bffb13f"
     network: "tcp"
 
-  - name: "🇺🇸US-352M-[82759c/095dd5]"
+  - name: "🇺🇸US-167M-[82759c/095dd5]"
     type: "ss"
     server: "172.252.128.36"
     port: 19999
@@ -1028,6 +1081,22 @@ proxies:
     client-fingerprint: "chrome"
     alpn:
       - "h2"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/assets/stream-7e92c4/"
+      host: "streamlive.portal-guard.com"
+      mode: "auto"
+
+  - name: "🇵🇱PL-41M-[870646/f56990]"
+    type: "vless"
+    server: "179.253.95.179"
+    port: 2053
+    uuid: "d78cfeb8-5286-4d0e-8fa8-96c0bd173a24"
+    udp: true
+    encryption: "none"
+    servername: "streamlive.portal-guard.com"
+    client-fingerprint: "chrome"
     tls: true
     network: "xhttp"
     xhttp-opts:
@@ -1105,7 +1174,7 @@ proxies:
       host: "nlroutes.space"
       mode: "auto"
 
-  - name: "🇮🇹IT-482M-[8b725c/14cc6f]"
+  - name: "🇮🇹IT-465M-[8b725c/14cc6f]"
     type: "ss"
     server: "202.50.253.110"
     port: 19999
@@ -1113,7 +1182,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-122M-[908a30/f24eca]"
+  - name: "🇺🇸US-64M-[908a30/f24eca]"
     type: "hysteria2"
     server: "84.38.185.57"
     port: 36117
@@ -1122,6 +1191,14 @@ proxies:
     sni: "us3.lumacache.com"
     obfs: "salamander"
     obfs-password: "fbc3a41c559ee748addc954c9528734684c2235f486fed5d"
+
+  - name: "🇺🇸US-420M-[919149/541261]"
+    type: "ss"
+    server: "68.67.199.117"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
 
   - name: "🇵🇱PL-53M-[954161/b68230]"
     type: "vless"
@@ -1236,7 +1313,7 @@ proxies:
       headers:
         Host: "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
 
-  - name: "🇺🇸US-143M-[9b00c4/43bbbd]"
+  - name: "🇺🇸US-153M-[9b00c4/43bbbd]"
     type: "ss"
     server: "45.43.206.9"
     port: 19999
@@ -1244,7 +1321,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-360M-[9b6197/94bb11]"
+  - name: "🇺🇸US-404M-[9b6197/94bb11]"
     type: "ss"
     server: "173.232.182.99"
     port: 19999
@@ -1296,7 +1373,22 @@ proxies:
       path:
         - "/"
 
-  - name: "🇮🇹IT-180M-[a81685/c4c71e]"
+  - name: "🇩🇪DE-138M-[a63dcf/1053a3]"
+    type: "vless"
+    server: "inexall.cloudvipgamefall.ir"
+    port: 8080
+    uuid: "e9a36535-5426-4d6d-8010-55136b0e4945"
+    udp: true
+    encryption: "none"
+    servername: "newnexip1.nexvpnfun.com"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "http"
+    http-opts:
+      path:
+        - "/"
+
+  - name: "🇮🇹IT-245M-[a81685/c4c71e]"
     type: "ss"
     server: "202.50.253.92"
     port: 19999
@@ -1418,7 +1510,7 @@ proxies:
       path: "/ddc52d57ac92"
       mode: "auto"
 
-  - name: "🇵🇱PL-438M-[bf6ee9/45caf5]"
+  - name: "🇵🇱PL-105M-[bf6ee9/45caf5]"
     type: "vless"
     server: "179.253.95.137"
     port: 2053
@@ -1452,7 +1544,7 @@ proxies:
       host: "streamlive.portal-guard.com"
       mode: "auto"
 
-  - name: "🇵🇱PL-527M-[c1463c/e91d0d]"
+  - name: "🇵🇱PL-24M-[c1463c/e91d0d]"
     type: "vless"
     server: "179.253.95.183"
     port: 2053
@@ -1551,7 +1643,7 @@ proxies:
       short-id: "19bfe0e9bd4b8a01"
     network: "tcp"
 
-  - name: "🇩🇪DE-265M-[c6ccee/9dc496]"
+  - name: "🇩🇪DE-225M-[c6ccee/9dc496]"
     type: "vmess"
     server: "151.242.31.177"
     port: 11371
@@ -1692,7 +1784,7 @@ proxies:
       path: "/ddc52d57ac92"
       mode: "auto"
 
-  - name: "🇺🇸US-259M-[d9c66d/19c0e8]"
+  - name: "🇺🇸US-225M-[d9c66d/19c0e8]"
     type: "ss"
     server: "45.43.206.135"
     port: 19999
@@ -1700,7 +1792,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇳🇱NL-342M-[db564e/74c52d]"
+  - name: "🇳🇱NL-382M-[db564e/74c52d]"
     type: "vless"
     server: "93.123.101.172"
     port: 443
@@ -1737,7 +1829,7 @@ proxies:
       short-id: "692d9ed6155c3a47"
     network: "tcp"
 
-  - name: "🇬🇧GB-514M-[e646fc/e937d5]"
+  - name: "🇬🇧GB-520M-[e646fc/e937d5]"
     type: "vless"
     server: "198.16.105.121"
     port: 443
@@ -1769,7 +1861,7 @@ proxies:
       short-id: "c51cb1633e08f229"
     network: "tcp"
 
-  - name: "🇩🇪DE-463M-[f003ec/554384]"
+  - name: "🇩🇪DE-434M-[f003ec/554384]"
     type: "ss"
     server: "136.176.125.9"
     port: 19999
@@ -1910,7 +2002,7 @@ proxies:
     grpc-opts:
       grpc-service-name: "TunService"
 
-  - name: "🇺🇸US-422M-[fd6208/d84c5f]"
+  - name: "🇺🇸US-412M-[fd6208/d84c5f]"
     type: "ss"
     server: "68.67.199.198"
     port: 19999
@@ -1918,7 +2010,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇬🇧GB-444M-[ff5821/339b36]"
+  - name: "🇬🇧GB-276M-[ff5821/339b36]"
     type: "vless"
     server: "77.221.158.23"
     port: 443
@@ -1945,54 +2037,57 @@ proxy-groups:
     proxies:
       - "🇬🇧GB-24M-[007176/e364c6]"
       - "🇵🇱PL-506M-[02a6fe/5c0080]"
+      - "🇵🇱PL-527M-[02a6fe/787c0d]"
       - "🇵🇱PL-512M-[02a6fe/ed3a20]"
       - "🇫🇮FI-48M-[04a155/45f057]"
       - "🇺🇸US-411M-[08167d/98c16d]"
-      - "🇺🇸US-214M-[09fcca/93e9f0]"
+      - "🇺🇸US-59M-[09fcca/93e9f0]"
       - "🇳🇱NL-503M-[0a0043/4307ef]"
-      - "🇺🇸US-174M-[0c34f8/a2927b]"
+      - "🇺🇸US-138M-[0c34f8/a2927b]"
       - "🇸🇪SE-438M-[0f342d/a9fcbd]"
       - "🇺🇸US-419M-[12c5ef/200b4d]"
       - "🇨🇿CZ-359M-[1b491f/7c2062]"
       - "🇩🇪DE-428M-[1c8419/8ae9eb]"
       - "🇩🇪DE-461M-[1c8419/f99f4e]"
       - "🇵🇱PL-272M-[1ca26a/d86f7d]"
-      - "🇺🇸US-270M-[1e625f/2242ef]"
-      - "🇺🇸US-325M-[1fa7d9/785340]"
+      - "🇺🇸US-96M-[1e625f/2242ef]"
+      - "🇺🇸US-273M-[1fa7d9/785340]"
       - "🇺🇸US-408M-[1ffaa3/93b7cb]"
       - "🇺🇸US-440M-[20da7e/9f9cd8]"
-      - "🇵🇱PL-495M-[21b3c3/93b746]"
+      - "🇵🇱PL-22M-[21b3c3/93b746]"
       - "🇵🇱PL-492M-[21da16/630391]"
-      - "🇨🇭CH-382M-[223f4e/1b7b8a]"
+      - "🇵🇱PL-507M-[21da16/df1c8a]"
+      - "🇨🇭CH-487M-[223f4e/1b7b8a]"
       - "🇵🇱PL-42M-[24a2e7/c4f70c]"
       - "🇫🇮FI-519M-[24e2f1/a5db0d]"
       - "🇩🇪DE-135M-[2503cb/c8b0d8]"
       - "🇩🇪DE-178M-[273e01/710194]"
       - "🇬🇧GB-105M-[29022e/0fb27e]"
-      - "🇩🇪DE-438M-[2cfa19/fb5757]"
-      - "🇺🇸US-395M-[3394e6/1152f4]"
-      - "🇩🇪DE-403M-[358a65/a93582]"
-      - "🇺🇸US-236M-[35a204/5be58c]"
+      - "🇩🇪DE-462M-[2cfa19/fb5757]"
+      - "🇺🇸US-438M-[3394e6/1152f4]"
+      - "🇩🇪DE-475M-[358a65/a93582]"
+      - "🇺🇸US-146M-[35a204/5be58c]"
       - "🇺🇸US-413M-[35b2c2/288181]"
       - "🇫🇮FI-463M-[39d800/dd7203]"
       - "🇩🇪DE-259M-[3abab9/e5afa6]"
       - "🇩🇪DE-239M-[3abab9/f24677]"
       - "🇸🇪SE-131M-[3c0b1f/15f68a]"
+      - "🇸🇪SE-202M-[3c0b1f/662bfc]"
       - "🇪🇪EE-476M-[40cc72/19d44a]"
       - "🇵🇱PL-403M-[42cbcc/dc6fb5]"
       - "🇩🇪DE-425M-[444763/256fbd]"
       - "🇫🇮FI-397M-[44a1ee/b7459e]"
       - "🇳🇱NL-139M-[4a6022/aa9366]"
-      - "🇺🇸US-411M-[4b9d89/728a15]"
+      - "🇺🇸US-394M-[4b9d89/728a15]"
       - "🇵🇱PL-29M-[4d05c2/a45053]"
-      - "🇺🇸US-247M-[5060b6/4ef68b]"
+      - "🇺🇸US-236M-[5060b6/4ef68b]"
       - "🇨🇿CZ-118M-[50c658/871d10]"
       - "🇸🇪SE-334M-[51426a/5d74c7]"
       - "🇳🇱NL-475M-[535653/bfaf55]"
-      - "🇨🇭CH-474M-[54198e/1afc4d]"
+      - "🇨🇭CH-461M-[54198e/1afc4d]"
       - "🇺🇸US-199M-[58f480/45234d]"
       - "🇵🇱PL-420M-[5a9dc1/6fdb02]"
-      - "🇵🇱PL-472M-[5a9dc1/995d16]"
+      - "🇵🇱PL-20M-[5a9dc1/995d16]"
       - "🇸🇪SE-442M-[5e8e30/9d2f51]"
       - "🇸🇪SE-387M-[5e8e30/da50ad]"
       - "🇺🇸US-196M-[62df95/cacd2a]"
@@ -2000,27 +2095,29 @@ proxy-groups:
       - "🇩🇪DE-464M-[63ed14/d89745]"
       - "🇩🇪DE-292M-[647cf7/a06fe7]"
       - "🇩🇪DE-480M-[67714a/22f1e0]"
-      - "🇩🇪DE-435M-[69485d/d196e9]"
-      - "🇺🇸US-297M-[6aab1a/9ace59]"
-      - "🇺🇸US-239M-[749b61/44301e]"
+      - "🇩🇪DE-479M-[69485d/d196e9]"
+      - "🇺🇸US-270M-[6aab1a/9ace59]"
+      - "🇺🇸US-278M-[749b61/44301e]"
       - "🇵🇹PT-242M-[75604c/043437]"
       - "🇵🇱PL-46M-[78bc74/6a080f]"
       - "🇩🇪DE-51M-[7947ea/a3fd14]"
       - "🇿🇦ZA-72M-[7a51c2/b32550]"
       - "🇫🇮FI-298M-[7bcf78/d56694]"
-      - "🇩🇪DE-241M-[7e3177/889918]"
+      - "🇩🇪DE-260M-[7e3177/889918]"
       - "🇺🇸US-30M-[7f244a/eab51d]"
       - "🇳🇱NL-260M-[8067d1/c3793b]"
       - "🇳🇱NL-235M-[812e84/bc9b19]"
-      - "🇺🇸US-352M-[82759c/095dd5]"
+      - "🇺🇸US-167M-[82759c/095dd5]"
       - "🇵🇱PL-494M-[83a2f6/cdf524]"
       - "🇵🇱PL-414M-[870646/639f78]"
+      - "🇵🇱PL-41M-[870646/f56990]"
       - "🇺🇸US-346M-[87bf76/63dde2]"
       - "🇫🇮FI-477M-[88ce08/0011c1]"
       - "🇩🇪DE-42M-[89769f/527b0c]"
       - "🇳🇱NL-83M-[8aa118/c867ec]"
-      - "🇮🇹IT-482M-[8b725c/14cc6f]"
-      - "🇺🇸US-122M-[908a30/f24eca]"
+      - "🇮🇹IT-465M-[8b725c/14cc6f]"
+      - "🇺🇸US-64M-[908a30/f24eca]"
+      - "🇺🇸US-420M-[919149/541261]"
       - "🇵🇱PL-53M-[954161/b68230]"
       - "🇵🇱PL-41M-[957e8f/867d6c]"
       - "🇩🇪DE-416M-[969834/564213]"
@@ -2028,12 +2125,13 @@ proxy-groups:
       - "🇫🇮FI-471M-[99e8f5/675c8e]"
       - "🇷🇴RO-432M-[9a6c0b/dad8dd]"
       - "🇩🇪DE-408M-[9aca05/4ac3d0]"
-      - "🇺🇸US-143M-[9b00c4/43bbbd]"
-      - "🇺🇸US-360M-[9b6197/94bb11]"
+      - "🇺🇸US-153M-[9b00c4/43bbbd]"
+      - "🇺🇸US-404M-[9b6197/94bb11]"
       - "🇩🇪DE-427M-[9ff67a/b38d37]"
       - "🇬🇧GB-36M-[a1f2d9/f71e67]"
       - "🇩🇪DE-71M-[a63dcf/099898]"
-      - "🇮🇹IT-180M-[a81685/c4c71e]"
+      - "🇩🇪DE-138M-[a63dcf/1053a3]"
+      - "🇮🇹IT-245M-[a81685/c4c71e]"
       - "🇬🇧GB-255M-[a83d6f/554db1]"
       - "🇳🇱NL-396M-[a94498/00e32f]"
       - "🇺🇸US-341M-[abc7dc/378d85]"
@@ -2041,15 +2139,15 @@ proxy-groups:
       - "🇬🇧GB-155M-[ae39c8/8ba6c2]"
       - "🇺🇸US-149M-[b9af82/e06398]"
       - "🇵🇱PL-50M-[be1aed/248cbd]"
-      - "🇵🇱PL-438M-[bf6ee9/45caf5]"
+      - "🇵🇱PL-105M-[bf6ee9/45caf5]"
       - "🇵🇱PL-536M-[bf6ee9/beba5f]"
-      - "🇵🇱PL-527M-[c1463c/e91d0d]"
+      - "🇵🇱PL-24M-[c1463c/e91d0d]"
       - "🇵🇱PL-34M-[c54c7d/53a5f0]"
       - "🇩🇪DE-273M-[c664f6/0b7d4e]"
       - "🇩🇪DE-99M-[c664f6/3d242b]"
       - "🇺🇸US-234M-[c6ab94/ea50b3]"
       - "🇳🇱NL-179M-[c6cb36/ff1baf]"
-      - "🇩🇪DE-265M-[c6ccee/9dc496]"
+      - "🇩🇪DE-225M-[c6ccee/9dc496]"
       - "🇹🇷TR-320M-[caaae8/949c0f]"
       - "🇧🇬BG-469M-[cb2b68/bd5e7d]"
       - "🇳🇱NL-100M-[cccde0/6dd7c8]"
@@ -2058,12 +2156,12 @@ proxy-groups:
       - "🇵🇱PL-475M-[d1b422/c17b17]"
       - "🇪🇸ES-161M-[d61f13/21bf12]"
       - "🇵🇱PL-33M-[d63cf5/d87cbe]"
-      - "🇺🇸US-259M-[d9c66d/19c0e8]"
-      - "🇳🇱NL-342M-[db564e/74c52d]"
+      - "🇺🇸US-225M-[d9c66d/19c0e8]"
+      - "🇳🇱NL-382M-[db564e/74c52d]"
       - "🇺🇸US-42M-[df119e/733983]"
-      - "🇬🇧GB-514M-[e646fc/e937d5]"
+      - "🇬🇧GB-520M-[e646fc/e937d5]"
       - "🇩🇪DE-138M-[e8d2e5/bc753d]"
-      - "🇩🇪DE-463M-[f003ec/554384]"
+      - "🇩🇪DE-434M-[f003ec/554384]"
       - "🇵🇱PL-365M-[f0907a/bba3ac]"
       - "🇫🇷FR-471M-[f13bb9/aefb40]"
       - "🇩🇪DE-428M-[f15c6d/91136e]"
@@ -2072,8 +2170,8 @@ proxy-groups:
       - "🇵🇱PL-466M-[f7ed70/94e98a]"
       - "🇬🇧GB-151M-[f889da/dbc684]"
       - "🇨🇿CZ-173M-[faff80/94d47a]"
-      - "🇺🇸US-422M-[fd6208/d84c5f]"
-      - "🇬🇧GB-444M-[ff5821/339b36]"
+      - "🇺🇸US-412M-[fd6208/d84c5f]"
+      - "🇬🇧GB-276M-[ff5821/339b36]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
