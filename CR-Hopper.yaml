@@ -6,7 +6,7 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "🇮🇹IT-372M-[094f64/d2cc80]"
+  - name: "🇮🇹IT-349M-[094f64/d2cc80]"
     type: "ss"
     server: "202.50.253.74"
     port: 19999
@@ -38,7 +38,7 @@ proxies:
     password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
     udp: true
 
-  - name: "🇬🇧GB-362M-[1c49a6/fa01a8]"
+  - name: "🇬🇧GB-384M-[1c49a6/fa01a8]"
     type: "ss"
     server: "188.221.79.63"
     port: 19999
@@ -46,7 +46,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇩🇪DE-191M-[1c8419/f99f4e]"
+  - name: "🇩🇪DE-338M-[1c8419/f99f4e]"
     type: "vless"
     server: "66.81.247.6"
     port: 2087
@@ -62,7 +62,7 @@ proxies:
       headers:
         Host: "m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV"
 
-  - name: "🇺🇸US-248M-[1fa7d9/785340]"
+  - name: "🇺🇸US-271M-[1fa7d9/785340]"
     type: "ss"
     server: "173.232.201.9"
     port: 19999
@@ -70,7 +70,37 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇩🇪DE-231M-[2cfa19/fb5757]"
+  - name: "🇮🇹IT-188M-[22ed79/b85c75]"
+    type: "vmess"
+    server: "202.50.253.87"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    network: "tcp"
+
+  - name: "🇩🇪DE-212M-[23f144/4b2b00]"
+    type: "vless"
+    server: "84.21.189.167"
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    udp: true
+    encryption: "none"
+    servername: "de3.relaysurf.icu"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/connect"
+      mode: "packet-up"
+
+  - name: "🇩🇪DE-385M-[2cfa19/fb5757]"
     type: "vmess"
     server: "136.176.125.8"
     port: 1270
@@ -81,6 +111,37 @@ proxies:
     tls: true
     skip-cert-verify: true
     network: "tcp"
+
+  - name: "🇩🇪DE-237M-[3abab9/e5afa6]"
+    type: "vless"
+    server: "2.26.229.89"
+    port: 2443
+    uuid: "fa13e7c9-d0ff-4bf0-9ef9-23b578a8ac45"
+    udp: true
+    encryption: "none"
+    servername: "playgo32.onetestvasilek.cc"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/syncxer"
+      mode: "auto"
+
+  - name: "🇳🇱NL-257M-[3ff55f/a4c97f]"
+    type: "vless"
+    server: "node3.gleb.space"
+    port: 443
+    uuid: "1c080f73-0f4b-4539-bf6b-e0ce97347cbf"
+    udp: true
+    encryption: "none"
+    servername: "node3.gleb.space"
+    client-fingerprint: "firefox"
+    alpn:
+      - "[\"h2\"]"
+    tls: true
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "sync.v1.Events"
 
   - name: "🇫🇮FI-322M-[44a1ee/b7459e]"
     type: "vless"
@@ -98,6 +159,24 @@ proxies:
       headers:
         Host: "amzihve0uvgs.l9z3peezungs.workers.dev"
 
+  - name: "🇩🇪DE-328M-[460081/dadd84]"
+    type: "vless"
+    server: "66.81.247.6"
+    port: 8443
+    uuid: "79e9e299-2111-41ee-bb0f-89ca828d702b"
+    udp: true
+    encryption: "none"
+    servername: "75TfgW6TkQ.wvSmRjYWB5.wOrKERS.DEV"
+    client-fingerprint: "android"
+    alpn:
+      - "http/1.1"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "75TfgW6TkQ.wvSmRjYWB5.wOrKERS.DEV"
+
   - name: "🌐XX-272M-[4929cd/bce476]"
     type: "ss"
     server: "43.114.181.222"
@@ -106,7 +185,21 @@ proxies:
     password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
     udp: true
 
-  - name: "🇺🇸US-253M-[4b9d89/728a15]"
+  - name: "🇩🇪DE-355M-[4b5cc5/6aaa7e]"
+    type: "vless"
+    server: "balancer.davaibezbana.cc"
+    port: 443
+    uuid: "d70566fa-e9cc-c350-8344-de15b860d8b3"
+    udp: true
+    encryption: "none"
+    servername: "balancer.davaibezbana.cc"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/upload/session"
+
+  - name: "🇺🇸US-312M-[4b9d89/728a15]"
     type: "ss"
     server: "173.232.182.72"
     port: 19999
@@ -114,7 +207,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇩🇪DE-272M-[4e894a/bf3abe]"
+  - name: "🇩🇪DE-248M-[4e894a/bf3abe]"
     type: "vless"
     server: "84.38.184.32"
     port: 443
@@ -129,7 +222,7 @@ proxies:
       headers:
         Host: "84-38-184-32.sslip.io"
 
-  - name: "🇺🇸US-218M-[5060b6/4ef68b]"
+  - name: "🇺🇸US-248M-[5060b6/4ef68b]"
     type: "ss"
     server: "45.43.206.99"
     port: 19999
@@ -137,7 +230,41 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇩🇪DE-319M-[67714a/22f1e0]"
+  - name: "🇩🇪DE-186M-[533428/32bec2]"
+    type: "vless"
+    server: "17c571x.de3.brisbyne.shop"
+    port: 443
+    uuid: "7c60796c-3790-41ef-b415-b54857b96df2"
+    udp: true
+    encryption: "none"
+    servername: "17c571x.de3.brisbyne.shop"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "cGP0mSka1oWVJr7b-QBEWPmmNNKemI1OZHm-zVEbx1E"
+      short-id: "a4239ff900bd0eaa"
+    network: "xhttp"
+    xhttp-opts:
+      path: "/2c8c2904a6c9"
+      mode: "auto"
+
+  - name: "🇪🇸ES-49M-[585056/388cff]"
+    type: "vless"
+    server: "582c4bt.es2.marrowby.pics"
+    port: 443
+    uuid: "f7fb58cc-dd38-437f-8186-c87f9d91c243"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "582c4bt.es2.marrowby.pics"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "iVt5jIJz-Ae2KPn-Z8lufU7VsOUGq-9ThF26wlK-G1I"
+      short-id: "30ef4ea761471940"
+    network: "tcp"
+
+  - name: "🇩🇪DE-297M-[67714a/22f1e0]"
     type: "vless"
     server: "141.193.213.21"
     port: 2083
@@ -153,7 +280,25 @@ proxies:
       headers:
         Host: "k56661xblufoayumm.0mjtrgoaxo.workers.dev"
 
-  - name: "🇺🇸US-216M-[6aab1a/9ace59]"
+  - name: "🇫🇮FI-254M-[682a86/a771cc]"
+    type: "vless"
+    server: "31.77.248.237"
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    udp: true
+    encryption: "none"
+    servername: "fi1.relaysurf.icu"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/connect"
+      mode: "packet-up"
+
+  - name: "🇺🇸US-218M-[6aab1a/9ace59]"
     type: "ss"
     server: "45.43.206.117"
     port: 19999
@@ -161,7 +306,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇪🇸ES-204M-[75604c/043437]"
+  - name: "🇵🇹PT-178M-[75604c/043437]"
     type: "trojan"
     server: "194.9.62.42"
     port: 8443
@@ -172,6 +317,16 @@ proxies:
     ws-opts:
       path: "/"
 
+  - name: "🇫🇷FR-29M-[7b6a43/f15f56]"
+    type: "hysteria2"
+    server: "82.117.87.133"
+    port: 20011
+    password: "7bd7c4aa-52c4-482c-bdcc-e7380fa6b5fe"
+    udp: true
+    sni: "metrics.prismix.cc"
+    obfs: "salamander"
+    obfs-password: "-bgbhGhG9yC-MCAQ6pJCHuycKqC7y9V5gXw_mKv8qpE"
+
   - name: "🌐XX-273M-[7d2762/3117da]"
     type: "ss"
     server: "43.114.183.144"
@@ -180,13 +335,31 @@ proxies:
     password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
     udp: true
 
-  - name: "🇩🇪DE-196M-[7e3177/889918]"
+  - name: "🇩🇪DE-92M-[7e3177/889918]"
     type: "ss"
     server: "185.184.128.1"
     port: 22
     cipher: "chacha20-ietf-poly1305"
     password: "YxcLKKJQXxQYojaF"
     udp: true
+
+  - name: "🇩🇪DE-294M-[7fd074/e7c6ca]"
+    type: "vless"
+    server: "media.lumenassets.top"
+    port: 443
+    uuid: "ce93f248-c943-497e-800d-670bdaf40366"
+    udp: true
+    encryption: "none"
+    servername: "media.lumenassets.top"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/assets/2d7fabfa0608cc00"
+      mode: "auto"
 
   - name: "🇺🇸US-279M-[82759c/095dd5]"
     type: "ss"
@@ -204,6 +377,54 @@ proxies:
     password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
     udp: true
 
+  - name: "🇸🇪SE-226M-[83c524/7154be]"
+    type: "vless"
+    server: "144.31.179.104"
+    port: 443
+    uuid: "238aaab9-46cd-4b07-bc91-c006275dcb1c"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "api.orechkin.store"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk"
+      short-id: "a010989006a71b7d"
+    network: "tcp"
+
+  - name: "🇵🇱PL-309M-[844dee/e1e565]"
+    type: "vless"
+    server: "pl.bubahero.com"
+    port: 443
+    uuid: "cd77623e-2363-4589-be00-6eab19ef3c6f"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "pl.aether-runet.top"
+    client-fingerprint: "chrome"
+    tls: true
+    reality-opts:
+      public-key: "GmZv3anSeAeHr_cMFKr-6MPLli-nyKNatnY6P3AFK00"
+      short-id: "9c2378562188c3cb"
+    network: "tcp"
+
+  - name: "🇵🇱PL-76M-[84e73b/8fed22]"
+    type: "vless"
+    server: "4d6052t.pl9.pellwick.top"
+    port: 443
+    uuid: "f7fb58cc-dd38-437f-8186-c87f9d91c243"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "4d6052t.pl9.pellwick.top"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "vdHhtZCkLFkZyedpcVTdNHEyyw6K5-a7r6z4QZvlZEU"
+      short-id: "99c0b6d518c42f89"
+    network: "tcp"
+
   - name: "🇫🇮FI-299M-[88ce08/0011c1]"
     type: "vless"
     server: "89.116.161.34"
@@ -220,7 +441,37 @@ proxies:
       headers:
         Host: "amzihve0uvgs.l9z3peezungs.workers.dev"
 
-  - name: "🇮🇹IT-370M-[8b725c/14cc6f]"
+  - name: "🇮🇹IT-330M-[89b2c9/f34ddb]"
+    type: "vmess"
+    server: "202.50.253.78"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    network: "tcp"
+
+  - name: "🇨🇭CH-68M-[8ae35b/7219eb]"
+    type: "vless"
+    server: "7251e9x.ch5.tidalnest.shop"
+    port: 443
+    uuid: "f7fb58cc-dd38-437f-8186-c87f9d91c243"
+    udp: true
+    encryption: "none"
+    servername: "7251e9x.ch5.tidalnest.shop"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "qozFP6zYjbUk7W6xSbAEjZzRtiE9OH7PjuWIMUPB_i4"
+      short-id: "f19ef150a177d3de"
+    network: "xhttp"
+    xhttp-opts:
+      path: "/e7c63d5821b7"
+      mode: "auto"
+
+  - name: "🇮🇹IT-350M-[8b725c/14cc6f]"
     type: "ss"
     server: "202.50.253.110"
     port: 19999
@@ -228,12 +479,36 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-298M-[919149/541261]"
+  - name: "🇩🇪DE-85M-[9086e2/d25ea6]"
+    type: "vless"
+    server: "723670t.de25.rushfield.top"
+    port: 443
+    uuid: "f7fb58cc-dd38-437f-8186-c87f9d91c243"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "723670t.de25.rushfield.top"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "E9XXA3EYDVdvzOuTLrJQivJvF5Dt9PH_uIXwTZhbI1E"
+      short-id: "a99415785d56e056"
+    network: "tcp"
+
+  - name: "🇺🇸US-330M-[919149/541261]"
     type: "ss"
     server: "68.67.199.117"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+
+  - name: "🇩🇪DE-273M-[9449a7/7d6d07]"
+    type: "ss"
+    server: "47.87.179.3"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
     udp: true
 
   - name: "🇫🇮FI-357M-[99e8f5/675c8e]"
@@ -266,7 +541,7 @@ proxies:
       headers:
         Host: "fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV"
 
-  - name: "🇺🇸US-211M-[9b00c4/43bbbd]"
+  - name: "🇺🇸US-108M-[9b00c4/43bbbd]"
     type: "ss"
     server: "45.43.206.9"
     port: 19999
@@ -274,7 +549,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-329M-[9b6197/94bb11]"
+  - name: "🇺🇸US-239M-[9b6197/94bb11]"
     type: "ss"
     server: "173.232.182.99"
     port: 19999
@@ -282,7 +557,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇳🇴NO-188M-[a139fd/03630f]"
+  - name: "🇳🇴NO-108M-[a139fd/03630f]"
     type: "trojan"
     server: "194.5.98.83"
     port: 8443
@@ -293,6 +568,22 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/"
+
+  - name: "🇩🇪DE-52M-[aae041/f72733]"
+    type: "vless"
+    server: "195.252.179.56"
+    port: 443
+    uuid: "2af1d1f7-aabf-0004-9827-2a5d263bd59e"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "key-master-saver.com"
+    client-fingerprint: "chrome"
+    tls: true
+    reality-opts:
+      public-key: "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY"
+      short-id: "1c3e8241a8743df9"
+    network: "tcp"
 
   - name: "🇫🇮FI-369M-[abdbe6/891f8d]"
     type: "vless"
@@ -310,6 +601,123 @@ proxies:
       headers:
         Host: "amzihve0uvgs.l9z3peezungs.workers.dev"
 
+  - name: "🇪🇸ES-308M-[adb9ea/ef3b22]"
+    type: "vless"
+    server: "escdn-a1.msemse.ru"
+    port: 443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "cache2-mad1.steamcontent.com"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "6Rsny92BIrTdJ5B-ulcFeBkVpMkRvhygYUKgqjyowGc"
+      short-id: "3934f1af744c49b9"
+    network: "tcp"
+
+  - name: "🇬🇧GB-82M-[adff65/d6ab9c]"
+    type: "vless"
+    server: "60ff28x.uk1.hopnode.icu"
+    port: 443
+    uuid: "7a9f0a33-72d4-4aa9-9bf2-d1f7698600bd"
+    udp: true
+    encryption: "none"
+    servername: "60ff28x.uk1.hopnode.icu"
+    client-fingerprint: "chrome"
+    tls: true
+    reality-opts:
+      public-key: "EM3TFxHQDvtfqGvIu6kb2wbeS80v3Q3lPbWumxcy4Tw"
+      short-id: "dca16da5e86cdf99"
+    network: "xhttp"
+    xhttp-opts:
+      path: "/"
+      mode: "auto"
+
+  - name: "🇪🇪EE-78M-[b0d667/162a87]"
+    type: "vless"
+    server: "31.77.30.239"
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    udp: true
+    encryption: "none"
+    servername: "ee1.relayhub.icu"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/connect"
+      mode: "packet-up"
+
+  - name: "🇱🇻LV-66M-[b3bb8d/4f20d8]"
+    type: "vless"
+    server: "c77a4fx.lv2.velvetoak.icu"
+    port: 443
+    uuid: "98bf19ec-4054-47ad-96e0-f129ad5c994e"
+    udp: true
+    encryption: "none"
+    servername: "c77a4fx.lv2.velvetoak.icu"
+    client-fingerprint: "chrome"
+    tls: true
+    reality-opts:
+      public-key: "44EqSKDl3LRlL3ltMm6tZA7X2HVGKzHP0zSsMztwdkk"
+      short-id: "4da863c443954194"
+    network: "xhttp"
+    xhttp-opts:
+      path: "/"
+      mode: "auto"
+
+  - name: "🇵🇱PL-106M-[b75489/2841fe]"
+    type: "vless"
+    server: "31.77.56.177"
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    udp: true
+    encryption: "none"
+    servername: "pl2.relaysurf.icu"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/connect"
+      mode: "packet-up"
+
+  - name: "🇫🇷FR-275M-[b873d7/b0dd66]"
+    type: "vless"
+    server: "catalog.ekbmoeskline.ru"
+    port: 443
+    uuid: "1d63fd50-052b-4ac3-81a9-c2e391e068e2"
+    udp: true
+    encryption: "none"
+    servername: "catalog.ekbmoeskline.ru"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/api/uploadFile/"
+      host: "catalog.ekbmoeskline.ru"
+      mode: "packet-up"
+      reuse-settings:
+        c-max-reuse-times: 100
+        h-keep-alive-period: 30
+        h-max-reusable-secs: 300
+        max-concurrency: "16-32"
+        max-connections: 0
+      sc-max-each-post-bytes: 4096
+      uplink-data-key: "X-Payload"
+      uplink-data-placement: "header"
+      uplink-http-method: "GET"
+
   - name: "🇬🇧GB-352M-[c14bba/9e005d]"
     type: "vless"
     server: "gb.puflino.com"
@@ -322,7 +730,25 @@ proxies:
     tls: true
     network: "tcp"
 
-  - name: "🇩🇪DE-177M-[c6ccee/9dc496]"
+  - name: "🇪🇪EE-40M-[c2c23e/4ffa4e]"
+    type: "vless"
+    server: "31.77.30.236"
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    udp: true
+    encryption: "none"
+    servername: "ee3.relayhub.icu"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/connect"
+      mode: "packet-up"
+
+  - name: "🇩🇪DE-179M-[c6ccee/9dc496]"
     type: "vmess"
     server: "151.242.31.177"
     port: 11371
@@ -334,13 +760,72 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇺🇸US-249M-[d9c66d/19c0e8]"
+  - name: "🇺🇸US-204M-[d9c66d/19c0e8]"
     type: "ss"
     server: "45.43.206.135"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+
+  - name: "🇵🇱PL-324M-[e17d18/b6b2c5]"
+    type: "vless"
+    server: "cdnde5.skrrustecho.ru"
+    port: 443
+    uuid: "1d63fd50-052b-4ac3-81a9-c2e391e068e2"
+    udp: true
+    encryption: "none"
+    servername: "cdnde5.skrrustecho.ru"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/api/uploadFile/"
+      host: "cdnde5.skrrustecho.ru"
+      mode: "packet-up"
+      reuse-settings:
+        c-max-reuse-times: 100
+        h-keep-alive-period: 30
+        h-max-reusable-secs: 300
+        max-concurrency: "16-32"
+        max-connections: 0
+      sc-max-each-post-bytes: 4096
+      uplink-data-key: "X-Payload"
+      uplink-data-placement: "header"
+      uplink-http-method: "GET"
+
+  - name: "🇩🇪DE-184M-[ea5530/79f146]"
+    type: "vless"
+    server: "199.232.211.52"
+    port: 443
+    uuid: "800a232e-97a0-4025-a3ab-afe7636ccacb"
+    udp: true
+    encryption: "none"
+    servername: "cdn.steamstatic.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h3"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/"
+      host: "rust-ger.global.ssl.fastly.net"
+      mode: "packet-up"
+
+  - name: "🇮🇹IT-241M-[effce8/a39a91]"
+    type: "vmess"
+    server: "202.50.253.60"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    network: "tcp"
 
   - name: "🇸🇪SE-188M-[fc2204/4e770a]"
     type: "vless"
@@ -355,6 +840,20 @@ proxies:
     tls: true
     network: "tcp"
 
+  - name: "🇫🇮FI-394M-[fde4ef/462010]"
+    type: "vless"
+    server: "encoderviolet.bezl-self.co.uk"
+    port: 443
+    uuid: "90797d58-86ea-48f7-9ecf-8972a73b6fee"
+    udp: true
+    encryption: "none"
+    servername: "encoderviolet.bezl-self.co.uk"
+    client-fingerprint: "firefox"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/media/ws/"
+
 proxy-groups:
   - name: "GLOBAL"
     type: select
@@ -364,38 +863,68 @@ proxy-groups:
   - name: "AUTO"
     type: select
     proxies:
-      - "🇮🇹IT-372M-[094f64/d2cc80]"
+      - "🇮🇹IT-349M-[094f64/d2cc80]"
       - "🇩🇪DE-364M-[102ded/061400]"
       - "🇩🇪DE-273M-[183eaa/9053fd]"
-      - "🇬🇧GB-362M-[1c49a6/fa01a8]"
-      - "🇩🇪DE-191M-[1c8419/f99f4e]"
-      - "🇺🇸US-248M-[1fa7d9/785340]"
-      - "🇩🇪DE-231M-[2cfa19/fb5757]"
+      - "🇬🇧GB-384M-[1c49a6/fa01a8]"
+      - "🇩🇪DE-338M-[1c8419/f99f4e]"
+      - "🇺🇸US-271M-[1fa7d9/785340]"
+      - "🇮🇹IT-188M-[22ed79/b85c75]"
+      - "🇩🇪DE-212M-[23f144/4b2b00]"
+      - "🇩🇪DE-385M-[2cfa19/fb5757]"
+      - "🇩🇪DE-237M-[3abab9/e5afa6]"
+      - "🇳🇱NL-257M-[3ff55f/a4c97f]"
       - "🇫🇮FI-322M-[44a1ee/b7459e]"
+      - "🇩🇪DE-328M-[460081/dadd84]"
       - "🌐XX-272M-[4929cd/bce476]"
-      - "🇺🇸US-253M-[4b9d89/728a15]"
-      - "🇩🇪DE-272M-[4e894a/bf3abe]"
-      - "🇺🇸US-218M-[5060b6/4ef68b]"
-      - "🇩🇪DE-319M-[67714a/22f1e0]"
-      - "🇺🇸US-216M-[6aab1a/9ace59]"
-      - "🇪🇸ES-204M-[75604c/043437]"
+      - "🇩🇪DE-355M-[4b5cc5/6aaa7e]"
+      - "🇺🇸US-312M-[4b9d89/728a15]"
+      - "🇩🇪DE-248M-[4e894a/bf3abe]"
+      - "🇺🇸US-248M-[5060b6/4ef68b]"
+      - "🇩🇪DE-186M-[533428/32bec2]"
+      - "🇪🇸ES-49M-[585056/388cff]"
+      - "🇩🇪DE-297M-[67714a/22f1e0]"
+      - "🇫🇮FI-254M-[682a86/a771cc]"
+      - "🇺🇸US-218M-[6aab1a/9ace59]"
+      - "🇵🇹PT-178M-[75604c/043437]"
+      - "🇫🇷FR-29M-[7b6a43/f15f56]"
       - "🌐XX-273M-[7d2762/3117da]"
-      - "🇩🇪DE-196M-[7e3177/889918]"
+      - "🇩🇪DE-92M-[7e3177/889918]"
+      - "🇩🇪DE-294M-[7fd074/e7c6ca]"
       - "🇺🇸US-279M-[82759c/095dd5]"
       - "🇩🇪DE-273M-[837696/6b1ce1]"
+      - "🇸🇪SE-226M-[83c524/7154be]"
+      - "🇵🇱PL-309M-[844dee/e1e565]"
+      - "🇵🇱PL-76M-[84e73b/8fed22]"
       - "🇫🇮FI-299M-[88ce08/0011c1]"
-      - "🇮🇹IT-370M-[8b725c/14cc6f]"
-      - "🇺🇸US-298M-[919149/541261]"
+      - "🇮🇹IT-330M-[89b2c9/f34ddb]"
+      - "🇨🇭CH-68M-[8ae35b/7219eb]"
+      - "🇮🇹IT-350M-[8b725c/14cc6f]"
+      - "🇩🇪DE-85M-[9086e2/d25ea6]"
+      - "🇺🇸US-330M-[919149/541261]"
+      - "🇩🇪DE-273M-[9449a7/7d6d07]"
       - "🇫🇮FI-357M-[99e8f5/675c8e]"
       - "🇩🇪DE-332M-[9aca05/4ac3d0]"
-      - "🇺🇸US-211M-[9b00c4/43bbbd]"
-      - "🇺🇸US-329M-[9b6197/94bb11]"
-      - "🇳🇴NO-188M-[a139fd/03630f]"
+      - "🇺🇸US-108M-[9b00c4/43bbbd]"
+      - "🇺🇸US-239M-[9b6197/94bb11]"
+      - "🇳🇴NO-108M-[a139fd/03630f]"
+      - "🇩🇪DE-52M-[aae041/f72733]"
       - "🇫🇮FI-369M-[abdbe6/891f8d]"
+      - "🇪🇸ES-308M-[adb9ea/ef3b22]"
+      - "🇬🇧GB-82M-[adff65/d6ab9c]"
+      - "🇪🇪EE-78M-[b0d667/162a87]"
+      - "🇱🇻LV-66M-[b3bb8d/4f20d8]"
+      - "🇵🇱PL-106M-[b75489/2841fe]"
+      - "🇫🇷FR-275M-[b873d7/b0dd66]"
       - "🇬🇧GB-352M-[c14bba/9e005d]"
-      - "🇩🇪DE-177M-[c6ccee/9dc496]"
-      - "🇺🇸US-249M-[d9c66d/19c0e8]"
+      - "🇪🇪EE-40M-[c2c23e/4ffa4e]"
+      - "🇩🇪DE-179M-[c6ccee/9dc496]"
+      - "🇺🇸US-204M-[d9c66d/19c0e8]"
+      - "🇵🇱PL-324M-[e17d18/b6b2c5]"
+      - "🇩🇪DE-184M-[ea5530/79f146]"
+      - "🇮🇹IT-241M-[effce8/a39a91]"
       - "🇸🇪SE-188M-[fc2204/4e770a]"
+      - "🇫🇮FI-394M-[fde4ef/462010]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
