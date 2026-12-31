@@ -41,7 +41,7 @@ proxies:
       short-id: "bb97ca24454c4148"
     network: "tcp"
 
-  - name: "🇬🇧GB-473M-[1c49a6/fa01a8]"
+  - name: "🇬🇧GB-400M-[1c49a6/fa01a8]"
     type: "ss"
     server: "188.221.79.63"
     port: 19999
@@ -49,7 +49,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-347M-[1fa7d9/785340]"
+  - name: "🇺🇸US-327M-[1fa7d9/785340]"
     type: "ss"
     server: "173.232.201.9"
     port: 19999
@@ -117,7 +117,7 @@ proxies:
     ws-opts:
       path: "/upload/session"
 
-  - name: "🇺🇸US-291M-[5060b6/4ef68b]"
+  - name: "🇺🇸US-258M-[5060b6/4ef68b]"
     type: "ss"
     server: "45.43.206.99"
     port: 19999
@@ -154,7 +154,7 @@ proxies:
       headers:
         Host: "k56661xblufoayumm.0mjtrgoaxo.workers.dev"
 
-  - name: "🇺🇸US-292M-[6aab1a/9ace59]"
+  - name: "🇺🇸US-217M-[6aab1a/9ace59]"
     type: "ss"
     server: "45.43.206.117"
     port: 19999
@@ -180,6 +180,25 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "YxcLKKJQXxQYojaF"
     udp: true
+
+  - name: "🇩🇪DE-268M-[7e9943/5f3755]"
+    type: "vless"
+    server: "ipv4.zedmodeonfu.cyou"
+    port: 443
+    uuid: "4abc0bd1-3eac-4715-b248-c77418a0c8a1"
+    udp: true
+    encryption: "none"
+    servername: "grok.com"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+    alpn:
+      - "h2"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/TELEGRAM--ZEDMODEONVPN--ZEDMODEON--ZEDMODEONVPN--JOIN--ZEDMODEONVPN--ZEDMODEON-CHANNEL--ZEDMODEONVPNed=2048"
+      host: "agatha.global.ssl.fastly.net"
+      mode: "packet-up"
 
   - name: "🇫🇷FR-324M-[7e9943/f7e447]"
     type: "vless"
@@ -216,7 +235,7 @@ proxies:
       headers:
         Host: "amzihve0uvgs.l9z3peezungs.workers.dev"
 
-  - name: "🇮🇹IT-434M-[89b2c9/f34ddb]"
+  - name: "🇮🇹IT-420M-[89b2c9/f34ddb]"
     type: "vmess"
     server: "202.50.253.78"
     port: 11371
@@ -286,7 +305,7 @@ proxies:
       short-id: "692d9ed6155c3a47"
     network: "tcp"
 
-  - name: "🇮🇹IT-274M-[b68471/47fafb]"
+  - name: "🇮🇹IT-176M-[b68471/47fafb]"
     type: "ss"
     server: "202.50.253.83"
     port: 19999
@@ -342,7 +361,7 @@ proxies:
       path: "/"
       mode: "stream-one"
 
-  - name: "🇺🇸US-272M-[d9c66d/19c0e8]"
+  - name: "🇺🇸US-199M-[d9c66d/19c0e8]"
     type: "ss"
     server: "45.43.206.135"
     port: 19999
@@ -376,30 +395,31 @@ proxy-groups:
     proxies:
       - "🇫🇷FR-249M-[0a2987/f74456]"
       - "🇩🇪DE-413M-[102ded/061400]"
-      - "🇬🇧GB-473M-[1c49a6/fa01a8]"
-      - "🇺🇸US-347M-[1fa7d9/785340]"
+      - "🇬🇧GB-400M-[1c49a6/fa01a8]"
+      - "🇺🇸US-327M-[1fa7d9/785340]"
       - "🇮🇹IT-162M-[22ed79/b85c75]"
       - "🇫🇮FI-450M-[44a1ee/b7459e]"
       - "🇩🇪DE-399M-[460081/dadd84]"
       - "🇩🇪DE-363M-[4b5cc5/6aaa7e]"
-      - "🇺🇸US-291M-[5060b6/4ef68b]"
+      - "🇺🇸US-258M-[5060b6/4ef68b]"
       - "🇩🇪DE-262M-[5d303c/c39156]"
       - "🇩🇪DE-282M-[67714a/22f1e0]"
-      - "🇺🇸US-292M-[6aab1a/9ace59]"
+      - "🇺🇸US-217M-[6aab1a/9ace59]"
       - "🇵🇹PT-249M-[75604c/043437]"
       - "🇩🇪DE-214M-[7e3177/889918]"
+      - "🇩🇪DE-268M-[7e9943/5f3755]"
       - "🇫🇷FR-324M-[7e9943/f7e447]"
       - "🇫🇮FI-480M-[88ce08/0011c1]"
-      - "🇮🇹IT-434M-[89b2c9/f34ddb]"
+      - "🇮🇹IT-420M-[89b2c9/f34ddb]"
       - "🇫🇮FI-447M-[99e8f5/675c8e]"
       - "🇳🇴NO-142M-[a139fd/03630f]"
       - "🇫🇮FI-465M-[abdbe6/891f8d]"
       - "🇺🇸US-54M-[b056a5/31ba8a]"
-      - "🇮🇹IT-274M-[b68471/47fafb]"
+      - "🇮🇹IT-176M-[b68471/47fafb]"
       - "🇹🇷TR-219M-[bddd78/a0893c]"
       - "🇷🇴RO-25M-[c39d2c/3b2973]"
       - "🇳🇱NL-102M-[c55faa/1bc982]"
-      - "🇺🇸US-272M-[d9c66d/19c0e8]"
+      - "🇺🇸US-199M-[d9c66d/19c0e8]"
       - "🇺🇸US-305M-[e75e83/6beda1]"
 
 rules:
