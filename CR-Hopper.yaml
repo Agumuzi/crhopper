@@ -22,7 +22,7 @@ proxies:
       short-id: "bb97ca24454c4148"
     network: "tcp"
 
-  - name: "🇬🇧GB-464M-[1c49a6/fa01a8]"
+  - name: "🇬🇧GB-422M-[1c49a6/fa01a8]"
     type: "ss"
     server: "188.221.79.63"
     port: 19999
@@ -30,7 +30,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-363M-[1fa7d9/785340]"
+  - name: "🇺🇸US-282M-[1fa7d9/785340]"
     type: "ss"
     server: "173.232.201.9"
     port: 19999
@@ -50,7 +50,41 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇺🇸US-259M-[5060b6/4ef68b]"
+  - name: "🇫🇮FI-450M-[44a1ee/b7459e]"
+    type: "vless"
+    server: "104.254.140.192"
+    port: 2083
+    uuid: "50414e45-4c5f-5a45-5553-2be88f1accda"
+    udp: true
+    encryption: "none"
+    servername: "amzihve0uvgs.l9z3peezungs.workers.dev"
+    client-fingerprint: "unsafe"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/stream/PANEL_ZEUS/2be88f1accda?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM"
+      headers:
+        Host: "amzihve0uvgs.l9z3peezungs.workers.dev"
+
+  - name: "🇩🇪DE-399M-[460081/dadd84]"
+    type: "vless"
+    server: "66.81.247.6"
+    port: 8443
+    uuid: "79e9e299-2111-41ee-bb0f-89ca828d702b"
+    udp: true
+    encryption: "none"
+    servername: "75TfgW6TkQ.wvSmRjYWB5.wOrKERS.DEV"
+    client-fingerprint: "android"
+    alpn:
+      - "http/1.1"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "75TfgW6TkQ.wvSmRjYWB5.wOrKERS.DEV"
+
+  - name: "🇺🇸US-269M-[5060b6/4ef68b]"
     type: "ss"
     server: "45.43.206.99"
     port: 19999
@@ -58,13 +92,40 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-191M-[6aab1a/9ace59]"
+  - name: "🇩🇪DE-451M-[67714a/22f1e0]"
+    type: "vless"
+    server: "141.193.213.21"
+    port: 2083
+    uuid: "982c9326-9f29-4304-9c52-3e7f89113ed1"
+    udp: true
+    encryption: "none"
+    servername: "k56661xblufoayumm.0mjtrgoaxo.workers.dev"
+    client-fingerprint: "chrome"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "k56661xblufoayumm.0mjtrgoaxo.workers.dev"
+
+  - name: "🇺🇸US-290M-[6aab1a/9ace59]"
     type: "ss"
     server: "45.43.206.117"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+
+  - name: "🇵🇹PT-249M-[75604c/043437]"
+    type: "trojan"
+    server: "194.9.62.42"
+    port: 8443
+    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    udp: true
+    sni: "likejennie.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
 
   - name: "🌐XX-135M-[7e9943/f7e447]"
     type: "vless"
@@ -85,7 +146,23 @@ proxies:
       host: "jane.global.ssl.fastly.net"
       mode: "packet-up"
 
-  - name: "🇮🇹IT-406M-[89b2c9/f34ddb]"
+  - name: "🇫🇮FI-480M-[88ce08/0011c1]"
+    type: "vless"
+    server: "89.116.161.34"
+    port: 2083
+    uuid: "50414e45-4c5f-5a45-5553-2be88f1accda"
+    udp: true
+    encryption: "none"
+    servername: "amzihve0uvgs.l9z3peezungs.workers.dev"
+    client-fingerprint: "unsafe"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/stream/PANEL_ZEUS/2be88f1accda?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM"
+      headers:
+        Host: "amzihve0uvgs.l9z3peezungs.workers.dev"
+
+  - name: "🇮🇹IT-450M-[89b2c9/f34ddb]"
     type: "vmess"
     server: "202.50.253.78"
     port: 11371
@@ -97,7 +174,49 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
-  - name: "🇮🇹IT-303M-[b68471/47fafb]"
+  - name: "🇫🇮FI-447M-[99e8f5/675c8e]"
+    type: "vless"
+    server: "104.129.165.25"
+    port: 2052
+    uuid: "50414e45-4c5f-5a45-5553-2be88f1accda"
+    udp: true
+    encryption: "none"
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/stream/PANEL_ZEUS/2be88f1accda?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM"
+      headers:
+        Host: "amzihve0uvgs.l9z3peezungs.workers.dev"
+
+  - name: "🇳🇴NO-215M-[a139fd/03630f]"
+    type: "trojan"
+    server: "194.5.98.83"
+    port: 8443
+    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    udp: true
+    sni: "likejennie.pages.dev"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/"
+
+  - name: "🇫🇮FI-465M-[abdbe6/891f8d]"
+    type: "vless"
+    server: "92.53.191.105"
+    port: 2083
+    uuid: "50414e45-4c5f-5a45-5553-2be88f1accda"
+    udp: true
+    encryption: "none"
+    servername: "amzihve0uvgs.l9z3peezungs.workers.dev"
+    client-fingerprint: "unsafe"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/stream/PANEL_ZEUS/2be88f1accda?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM"
+      headers:
+        Host: "amzihve0uvgs.l9z3peezungs.workers.dev"
+
+  - name: "🇮🇹IT-160M-[b68471/47fafb]"
     type: "ss"
     server: "202.50.253.83"
     port: 19999
@@ -105,7 +224,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-310M-[d9c66d/19c0e8]"
+  - name: "🇺🇸US-275M-[d9c66d/19c0e8]"
     type: "ss"
     server: "45.43.206.135"
     port: 19999
@@ -138,15 +257,23 @@ proxy-groups:
     type: select
     proxies:
       - "🇩🇪DE-413M-[102ded/061400]"
-      - "🇬🇧GB-464M-[1c49a6/fa01a8]"
-      - "🇺🇸US-363M-[1fa7d9/785340]"
+      - "🇬🇧GB-422M-[1c49a6/fa01a8]"
+      - "🇺🇸US-282M-[1fa7d9/785340]"
       - "🇮🇹IT-162M-[22ed79/b85c75]"
-      - "🇺🇸US-259M-[5060b6/4ef68b]"
-      - "🇺🇸US-191M-[6aab1a/9ace59]"
+      - "🇫🇮FI-450M-[44a1ee/b7459e]"
+      - "🇩🇪DE-399M-[460081/dadd84]"
+      - "🇺🇸US-269M-[5060b6/4ef68b]"
+      - "🇩🇪DE-451M-[67714a/22f1e0]"
+      - "🇺🇸US-290M-[6aab1a/9ace59]"
+      - "🇵🇹PT-249M-[75604c/043437]"
       - "🌐XX-135M-[7e9943/f7e447]"
-      - "🇮🇹IT-406M-[89b2c9/f34ddb]"
-      - "🇮🇹IT-303M-[b68471/47fafb]"
-      - "🇺🇸US-310M-[d9c66d/19c0e8]"
+      - "🇫🇮FI-480M-[88ce08/0011c1]"
+      - "🇮🇹IT-450M-[89b2c9/f34ddb]"
+      - "🇫🇮FI-447M-[99e8f5/675c8e]"
+      - "🇳🇴NO-215M-[a139fd/03630f]"
+      - "🇫🇮FI-465M-[abdbe6/891f8d]"
+      - "🇮🇹IT-160M-[b68471/47fafb]"
+      - "🇺🇸US-275M-[d9c66d/19c0e8]"
       - "🇺🇸US-305M-[e75e83/6beda1]"
 
 rules:
