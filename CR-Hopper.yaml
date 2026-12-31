@@ -41,7 +41,7 @@ proxies:
       short-id: "bb97ca24454c4148"
     network: "tcp"
 
-  - name: "🇬🇧GB-400M-[1c49a6/fa01a8]"
+  - name: "🇬🇧GB-393M-[1c49a6/fa01a8]"
     type: "ss"
     server: "188.221.79.63"
     port: 19999
@@ -49,7 +49,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-327M-[1fa7d9/785340]"
+  - name: "🇺🇸US-207M-[1fa7d9/785340]"
     type: "ss"
     server: "173.232.201.9"
     port: 19999
@@ -68,6 +68,14 @@ proxies:
     tls: true
     skip-cert-verify: true
     network: "tcp"
+
+  - name: "🇳🇱NL-69M-[38b5e5/152eb7]"
+    type: "ss"
+    server: "main.sorixety.zqpm.ir"
+    port: 49787
+    cipher: "chacha20-ietf-poly1305"
+    password: "a5_uplUB8dLje9yVAtbvupEywJapL_nJ"
+    udp: true
 
   - name: "🇫🇮FI-450M-[44a1ee/b7459e]"
     type: "vless"
@@ -103,6 +111,14 @@ proxies:
       headers:
         Host: "75TfgW6TkQ.wvSmRjYWB5.wOrKERS.DEV"
 
+  - name: "🇳🇱NL-207M-[4a4fda/fa2bf7]"
+    type: "ss"
+    server: "main.sorixety.zqpm.ir"
+    port: 10834
+    cipher: "chacha20-ietf-poly1305"
+    password: "a5_uplUB8dLje9yVAtbvupEywJapL_nJ"
+    udp: true
+
   - name: "🇩🇪DE-363M-[4b5cc5/6aaa7e]"
     type: "vless"
     server: "balancer.davaibezbana.cc"
@@ -117,7 +133,7 @@ proxies:
     ws-opts:
       path: "/upload/session"
 
-  - name: "🇺🇸US-258M-[5060b6/4ef68b]"
+  - name: "🇺🇸US-224M-[5060b6/4ef68b]"
     type: "ss"
     server: "45.43.206.99"
     port: 19999
@@ -154,7 +170,7 @@ proxies:
       headers:
         Host: "k56661xblufoayumm.0mjtrgoaxo.workers.dev"
 
-  - name: "🇺🇸US-217M-[6aab1a/9ace59]"
+  - name: "🇺🇸US-238M-[6aab1a/9ace59]"
     type: "ss"
     server: "45.43.206.117"
     port: 19999
@@ -247,6 +263,14 @@ proxies:
     skip-cert-verify: true
     network: "tcp"
 
+  - name: "🇳🇱NL-61M-[8def26/8cac65]"
+    type: "ss"
+    server: "main.sorixety.zqpm.ir"
+    port: 30399
+    cipher: "chacha20-ietf-poly1305"
+    password: "a5_uplUB8dLje9yVAtbvupEywJapL_nJ"
+    udp: true
+
   - name: "🇫🇮FI-447M-[99e8f5/675c8e]"
     type: "vless"
     server: "104.129.165.25"
@@ -272,6 +296,14 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/"
+
+  - name: "🇳🇱NL-48M-[a1eb1c/a91723]"
+    type: "ss"
+    server: "main.sorixety.zqpm.ir"
+    port: 26508
+    cipher: "chacha20-ietf-poly1305"
+    password: "a5_uplUB8dLje9yVAtbvupEywJapL_nJ"
+    udp: true
 
   - name: "🇫🇮FI-465M-[abdbe6/891f8d]"
     type: "vless"
@@ -361,7 +393,7 @@ proxies:
       path: "/"
       mode: "stream-one"
 
-  - name: "🇺🇸US-199M-[d9c66d/19c0e8]"
+  - name: "🇺🇸US-217M-[d9c66d/19c0e8]"
     type: "ss"
     server: "45.43.206.135"
     port: 19999
@@ -384,6 +416,14 @@ proxies:
       headers:
         Host: "nui9ccp0x9.ts.10083.cc.cd"
 
+  - name: "🇹🇷TR-66M-[f3eb85/edc6ce]"
+    type: "ss"
+    server: "main.sorixety.zqpm.ir"
+    port: 5003
+    cipher: "chacha20-ietf-poly1305"
+    password: "a5_uplUB8dLje9yVAtbvupEywJapL_nJ"
+    udp: true
+
 proxy-groups:
   - name: "GLOBAL"
     type: select
@@ -395,32 +435,37 @@ proxy-groups:
     proxies:
       - "🇫🇷FR-249M-[0a2987/f74456]"
       - "🇩🇪DE-413M-[102ded/061400]"
-      - "🇬🇧GB-400M-[1c49a6/fa01a8]"
-      - "🇺🇸US-327M-[1fa7d9/785340]"
+      - "🇬🇧GB-393M-[1c49a6/fa01a8]"
+      - "🇺🇸US-207M-[1fa7d9/785340]"
       - "🇮🇹IT-162M-[22ed79/b85c75]"
+      - "🇳🇱NL-69M-[38b5e5/152eb7]"
       - "🇫🇮FI-450M-[44a1ee/b7459e]"
       - "🇩🇪DE-399M-[460081/dadd84]"
+      - "🇳🇱NL-207M-[4a4fda/fa2bf7]"
       - "🇩🇪DE-363M-[4b5cc5/6aaa7e]"
-      - "🇺🇸US-258M-[5060b6/4ef68b]"
+      - "🇺🇸US-224M-[5060b6/4ef68b]"
       - "🇩🇪DE-262M-[5d303c/c39156]"
       - "🇩🇪DE-282M-[67714a/22f1e0]"
-      - "🇺🇸US-217M-[6aab1a/9ace59]"
+      - "🇺🇸US-238M-[6aab1a/9ace59]"
       - "🇵🇹PT-249M-[75604c/043437]"
       - "🇩🇪DE-214M-[7e3177/889918]"
       - "🇩🇪DE-268M-[7e9943/5f3755]"
       - "🇫🇷FR-324M-[7e9943/f7e447]"
       - "🇫🇮FI-480M-[88ce08/0011c1]"
       - "🇮🇹IT-420M-[89b2c9/f34ddb]"
+      - "🇳🇱NL-61M-[8def26/8cac65]"
       - "🇫🇮FI-447M-[99e8f5/675c8e]"
       - "🇳🇴NO-142M-[a139fd/03630f]"
+      - "🇳🇱NL-48M-[a1eb1c/a91723]"
       - "🇫🇮FI-465M-[abdbe6/891f8d]"
       - "🇺🇸US-54M-[b056a5/31ba8a]"
       - "🇮🇹IT-176M-[b68471/47fafb]"
       - "🇹🇷TR-219M-[bddd78/a0893c]"
       - "🇷🇴RO-25M-[c39d2c/3b2973]"
       - "🇳🇱NL-102M-[c55faa/1bc982]"
-      - "🇺🇸US-199M-[d9c66d/19c0e8]"
+      - "🇺🇸US-217M-[d9c66d/19c0e8]"
       - "🇺🇸US-305M-[e75e83/6beda1]"
+      - "🇹🇷TR-66M-[f3eb85/edc6ce]"
 
 rules:
   - "DOMAIN,smtp.gmail.com,DIRECT"
