@@ -41,7 +41,7 @@ proxies:
       short-id: "bb97ca24454c4148"
     network: "tcp"
 
-  - name: "🇬🇧GB-475M-[1c49a6/fa01a8]"
+  - name: "🇬🇧GB-466M-[1c49a6/fa01a8]"
     type: "ss"
     server: "188.221.79.63"
     port: 19999
@@ -49,7 +49,16 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-308M-[1fa7d9/785340]"
+  - name: "🇭🇰HK-123M-[1f76a1/53003e]"
+    type: "hysteria2"
+    server: "f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com"
+    port: 443
+    password: "40fb1315-191a-11ed-b0ca-f23c91cfbbc9"
+    udp: true
+    sni: "f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com"
+    skip-cert-verify: true
+
+  - name: "🇺🇸US-330M-[1fa7d9/785340]"
     type: "ss"
     server: "173.232.201.9"
     port: 19999
@@ -133,7 +142,7 @@ proxies:
     ws-opts:
       path: "/upload/session"
 
-  - name: "🇺🇸US-253M-[5060b6/4ef68b]"
+  - name: "🇺🇸US-279M-[5060b6/4ef68b]"
     type: "ss"
     server: "45.43.206.99"
     port: 19999
@@ -153,6 +162,21 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/upload/session"
+
+  - name: "🇳🇱NL-473M-[5f249f/ded958]"
+    type: "vless"
+    server: "nl.hoaryhedgehog.link"
+    port: 443
+    uuid: "4eda4de9-3aba-4e29-9adb-06f0d3898d5b"
+    udp: true
+    encryption: "none"
+    servername: "nl.hoaryhedgehog.link"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    tls: true
+    network: "tcp"
 
   - name: "🇩🇪DE-282M-[67714a/22f1e0]"
     type: "vless"
@@ -321,6 +345,22 @@ proxies:
       headers:
         Host: "amzihve0uvgs.l9z3peezungs.workers.dev"
 
+  - name: "🇪🇸ES-330M-[adb9ea/ef3b22]"
+    type: "vless"
+    server: "escdn-a1.msemse.ru"
+    port: 443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "cache2-mad1.steamcontent.com"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "6Rsny92BIrTdJ5B-ulcFeBkVpMkRvhygYUKgqjyowGc"
+      short-id: "3934f1af744c49b9"
+    network: "tcp"
+
   - name: "🇺🇸US-54M-[b056a5/31ba8a]"
     type: "vless"
     server: "153.80.254.28"
@@ -393,13 +433,29 @@ proxies:
       path: "/"
       mode: "stream-one"
 
-  - name: "🇺🇸US-248M-[d9c66d/19c0e8]"
+  - name: "🇺🇸US-282M-[d9c66d/19c0e8]"
     type: "ss"
     server: "45.43.206.135"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+
+  - name: "🇪🇸ES-380M-[dc0c6e/fbc925]"
+    type: "vless"
+    server: "94.249.176.45"
+    port: 443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "cache2-mad1.steamcontent.com"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "6Rsny92BIrTdJ5B-ulcFeBkVpMkRvhygYUKgqjyowGc"
+      short-id: "3934f1af744c49b9"
+    network: "tcp"
 
   - name: "🇺🇸US-305M-[e75e83/6beda1]"
     type: "vless"
@@ -435,16 +491,18 @@ proxy-groups:
     proxies:
       - "🇫🇷FR-249M-[0a2987/f74456]"
       - "🇩🇪DE-413M-[102ded/061400]"
-      - "🇬🇧GB-475M-[1c49a6/fa01a8]"
-      - "🇺🇸US-308M-[1fa7d9/785340]"
+      - "🇬🇧GB-466M-[1c49a6/fa01a8]"
+      - "🇭🇰HK-123M-[1f76a1/53003e]"
+      - "🇺🇸US-330M-[1fa7d9/785340]"
       - "🇮🇹IT-162M-[22ed79/b85c75]"
       - "🇳🇱NL-69M-[38b5e5/152eb7]"
       - "🇫🇮FI-450M-[44a1ee/b7459e]"
       - "🇩🇪DE-399M-[460081/dadd84]"
       - "🇳🇱NL-207M-[4a4fda/fa2bf7]"
       - "🇩🇪DE-363M-[4b5cc5/6aaa7e]"
-      - "🇺🇸US-253M-[5060b6/4ef68b]"
+      - "🇺🇸US-279M-[5060b6/4ef68b]"
       - "🇩🇪DE-262M-[5d303c/c39156]"
+      - "🇳🇱NL-473M-[5f249f/ded958]"
       - "🇩🇪DE-282M-[67714a/22f1e0]"
       - "🇺🇸US-241M-[6aab1a/9ace59]"
       - "🇵🇹PT-249M-[75604c/043437]"
@@ -458,12 +516,14 @@ proxy-groups:
       - "🇳🇴NO-142M-[a139fd/03630f]"
       - "🇳🇱NL-48M-[a1eb1c/a91723]"
       - "🇫🇮FI-465M-[abdbe6/891f8d]"
+      - "🇪🇸ES-330M-[adb9ea/ef3b22]"
       - "🇺🇸US-54M-[b056a5/31ba8a]"
       - "🇮🇹IT-176M-[b68471/47fafb]"
       - "🇹🇷TR-219M-[bddd78/a0893c]"
       - "🇷🇴RO-25M-[c39d2c/3b2973]"
       - "🇳🇱NL-102M-[c55faa/1bc982]"
-      - "🇺🇸US-248M-[d9c66d/19c0e8]"
+      - "🇺🇸US-282M-[d9c66d/19c0e8]"
+      - "🇪🇸ES-380M-[dc0c6e/fbc925]"
       - "🇺🇸US-305M-[e75e83/6beda1]"
       - "🇹🇷TR-66M-[f3eb85/edc6ce]"
 
