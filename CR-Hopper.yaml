@@ -29,7 +29,7 @@ proxies:
     udp: true
     sni: "5e367597-tmm5c0-typ01r-1p0be.hk3.hyhuawei.com"
 
-  - name: "🇺🇸US-187M-[0ed7e7/0fd231]"
+  - name: "🇺🇸US-48M-[0ed7e7/0fd231]"
     type: "ss"
     server: "45.43.206.153"
     port: 19999
@@ -53,7 +53,7 @@ proxies:
       short-id: "bb97ca24454c4148"
     network: "tcp"
 
-  - name: "🇬🇧GB-384M-[1c49a6/fa01a8]"
+  - name: "🇬🇧GB-276M-[1c49a6/fa01a8]"
     type: "ss"
     server: "188.221.79.63"
     port: 19999
@@ -61,13 +61,32 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-192M-[1fa7d9/785340]"
+  - name: "🇺🇸US-239M-[1fa7d9/785340]"
     type: "ss"
     server: "173.232.201.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+
+  - name: "🇫🇷FR-159M-[1fe705/9e6771]"
+    type: "vless"
+    server: "151.101.38.72"
+    port: 443
+    uuid: "4abc0bd1-3eac-4715-b248-c77418a0c8a1"
+    udp: true
+    encryption: "none"
+    servername: "grok.com"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+    alpn:
+      - "h2"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/TELEGRAM--MiTiVPN--MiTiVPN--MiTiVPN--JOIN--MiTiVPN--MiTiVPN-CHANNEL--MiTiVPN--ZEDMODEON--ZEDMODEON--ZEDMODEONVPN--ZEDMODEON--JOIN--ZEDMODEON--ZEDMODEON-CHANNEL--ZEDMODEON=2048"
+      host: "janet.global.ssl.fastly.net"
+      mode: "packet-up"
 
   - name: "🇭🇰HK-23M-[20bc40/f3dbc3]"
     type: "hysteria2"
@@ -134,6 +153,21 @@ proxies:
     sni: "f7f4da49-tmm5c0-tqgocx-1plv4.hk3.hyhuawei.com"
     skip-cert-verify: true
 
+  - name: "🇩🇪DE-277M-[40e513/706534]"
+    type: "vless"
+    server: "sos.v4.rnpteam.com"
+    port: 443
+    uuid: "55952c88-c044-4775-a20b-b50ef86b13f2"
+    udp: true
+    encryption: "none"
+    servername: "force-xn.lorqina.ir"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "force-xn.lorqina.ir"
+
   - name: "🇫🇮FI-355M-[44a1ee/b7459e]"
     type: "vless"
     server: "104.254.140.192"
@@ -167,6 +201,39 @@ proxies:
       path: "/"
       headers:
         Host: "75TfgW6TkQ.wvSmRjYWB5.wOrKERS.DEV"
+
+  - name: "🇩🇪DE-276M-[481d8c/2c462e]"
+    type: "vless"
+    server: "146.75.57.35"
+    port: 443
+    uuid: "4abc0bd1-3eac-4715-b248-c77418a0c8a1"
+    udp: true
+    encryption: "none"
+    servername: "grok.com"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+    alpn:
+      - "h2"
+    tls: true
+    network: "xhttp"
+    xhttp-opts:
+      path: "/TELEGRAM--MiTiVPN--MiTiVPN--MiTiVPN--JOIN--MiTiVPN--MiTiVPN-CHANNEL--MiTiVPN--ZEDMODEON--ZEDMODEON--ZEDMODEONVPN--ZEDMODEON--JOIN--ZEDMODEON--ZEDMODEON-CHANNEL--ZEDMODEON=2048"
+      host: "agatha.global.ssl.fastly.net"
+      mode: "packet-up"
+
+  - name: "🇩🇪DE-261M-[487a80/3cb17d]"
+    type: "vless"
+    server: "www.fervian.ir"
+    port: 443
+    uuid: "81dfbb87-8a0a-4e72-b071-c0a30f63bc99"
+    udp: true
+    encryption: "mlkem768x25519plus.native.0rtt.K8eL5Z_OJxDvZjuhMYqNwVi23FNw-OaR-IeavR5WRhc"
+    tls: false
+    network: "xhttp"
+    xhttp-opts:
+      path: "/قیمت-دلار"
+      host: "tgju.org"
+      mode: "auto"
 
   - name: "🇺🇸US-24M-[4bf865/c26dae]"
     type: "vless"
@@ -223,6 +290,21 @@ proxies:
     password: "8d0ec7cc-eefa-11ee-9b59-f23c91cfbbc9"
     udp: true
     sni: "b0022937-tmm5c0-tvb36r-1qwom.hk3.hyhuawei.com"
+
+  - name: "🇫🇷FR-31M-[6301a5/87cd9e]"
+    type: "vless"
+    server: "binder.kedrnet-02.ru"
+    port: 443
+    uuid: "ddf5c7b1-5730-4f9c-996b-e63fcf0a6276"
+    udp: true
+    encryption: "none"
+    servername: "binder.kedrnet-02.ru"
+    client-fingerprint: "chrome"
+    tls: true
+    reality-opts:
+      public-key: "mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc"
+      short-id: "d472c32579e666bd"
+    network: "tcp"
 
   - name: "🇭🇰HK-47M-[635d72/235782]"
     type: "hysteria2"
@@ -325,6 +407,14 @@ proxies:
     ws-opts:
       path: "/"
 
+  - name: "🇩🇪DE-39M-[7e3177/889918]"
+    type: "ss"
+    server: "185.184.128.1"
+    port: 22
+    cipher: "chacha20-ietf-poly1305"
+    password: "YxcLKKJQXxQYojaF"
+    udp: true
+
   - name: "🇺🇸US-24M-[7f27b1/7ed428]"
     type: "ss"
     server: "216.36.88.142"
@@ -383,6 +473,34 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/"
+
+  - name: "🇩🇪DE-277M-[a33312/bd8dab]"
+    type: "vless"
+    server: "ww.fervian.ir"
+    port: 443
+    uuid: "81dfbb87-8a0a-4e72-b071-c0a30f63bc99"
+    udp: true
+    encryption: "mlkem768x25519plus.native.0rtt.K8eL5Z_OJxDvZjuhMYqNwVi23FNw-OaR-IeavR5WRhc"
+    tls: false
+    network: "xhttp"
+    xhttp-opts:
+      path: "/قیمت-دلار"
+      host: "tgju.org"
+      mode: "auto"
+
+  - name: "🇩🇪DE-271M-[a7be2b/571be1]"
+    type: "vless"
+    server: "wwww.fervian.ir"
+    port: 443
+    uuid: "81dfbb87-8a0a-4e72-b071-c0a30f63bc99"
+    udp: true
+    encryption: "mlkem768x25519plus.native.0rtt.K8eL5Z_OJxDvZjuhMYqNwVi23FNw-OaR-IeavR5WRhc"
+    tls: false
+    network: "xhttp"
+    xhttp-opts:
+      path: "/قیمت-دلار"
+      host: "tgju.org"
+      mode: "auto"
 
   - name: "🇭🇰HK-30M-[a822d8/7e01b2]"
     type: "hysteria2"
@@ -521,6 +639,22 @@ proxies:
     udp: true
     sni: "e0064cf5-tmm5c0-to0mym-z93q.hk3.hyhuawei.com"
 
+  - name: "🇵🇱PL-270M-[dc3e88/e7cc71]"
+    type: "vless"
+    server: "2.27.171.33"
+    port: 443
+    uuid: "7d2778a5-f159-475f-aab3-8afa10c52823"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "5.dzen-pl-1.com"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg"
+      short-id: "0a6ba2716a409da6"
+    network: "tcp"
+
   - name: "🇭🇰HK-21M-[e5005d/71e9db]"
     type: "hysteria2"
     server: "e96c3741-tmm5c0-tw2fdz-1s824.hk3.hyhuawei.com"
@@ -529,6 +663,22 @@ proxies:
     udp: true
     sni: "e96c3741-tmm5c0-tw2fdz-1s824.hk3.hyhuawei.com"
     skip-cert-verify: true
+
+  - name: "🇩🇪DE-276M-[e96879/96b901]"
+    type: "vless"
+    server: "217.60.187.14"
+    port: 443
+    uuid: "fbc1ecbf-bebf-4c7e-aca4-e49eb9979be3"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    servername: "ger.milas.click"
+    client-fingerprint: "firefox"
+    tls: true
+    reality-opts:
+      public-key: "pJpaRasoceUeRDJTXEZNnKT3yW5IocPXudB_B7_rBR0"
+      short-id: "4fa44664f6a566d3"
+    network: "tcp"
 
   - name: "🇭🇰HK-22M-[ead6bc/99c694]"
     type: "hysteria2"
@@ -566,10 +716,11 @@ proxy-groups:
     proxies:
       - "🇺🇸US-186M-[044f99/17fec4]"
       - "🇭🇰HK-21M-[0bfc80/220c71]"
-      - "🇺🇸US-187M-[0ed7e7/0fd231]"
+      - "🇺🇸US-48M-[0ed7e7/0fd231]"
       - "🇩🇪DE-393M-[102ded/061400]"
-      - "🇬🇧GB-384M-[1c49a6/fa01a8]"
-      - "🇺🇸US-192M-[1fa7d9/785340]"
+      - "🇬🇧GB-276M-[1c49a6/fa01a8]"
+      - "🇺🇸US-239M-[1fa7d9/785340]"
+      - "🇫🇷FR-159M-[1fe705/9e6771]"
       - "🇭🇰HK-23M-[20bc40/f3dbc3]"
       - "🇭🇰HK-22M-[2bb031/e66244]"
       - "🇭🇰HK-23M-[2e1d6f/d046a1]"
@@ -578,14 +729,18 @@ proxy-groups:
       - "🇭🇰HK-24M-[37fee2/58ed05]"
       - "🇭🇰HK-31M-[390494/374f40]"
       - "🇭🇰HK-60M-[3c3d17/b57710]"
+      - "🇩🇪DE-277M-[40e513/706534]"
       - "🇫🇮FI-355M-[44a1ee/b7459e]"
       - "🇩🇪DE-353M-[460081/dadd84]"
+      - "🇩🇪DE-276M-[481d8c/2c462e]"
+      - "🇩🇪DE-261M-[487a80/3cb17d]"
       - "🇺🇸US-24M-[4bf865/c26dae]"
       - "🇭🇰HK-100M-[57dec5/ea8ed4]"
       - "🇭🇰HK-24M-[5ad7bf/1038b0]"
       - "🇭🇰HK-25M-[5e9fdb/57e93b]"
       - "🇭🇰HK-32M-[5f6a03/737d99]"
       - "🇭🇰HK-43M-[620a02/1e855c]"
+      - "🇫🇷FR-31M-[6301a5/87cd9e]"
       - "🇭🇰HK-47M-[635d72/235782]"
       - "🇭🇰HK-25M-[6500ab/16fd77]"
       - "🇭🇰HK-22M-[670d2e/e51d55]"
@@ -596,11 +751,14 @@ proxy-groups:
       - "🇭🇰HK-33M-[707e97/3a4214]"
       - "🇭🇰HK-84M-[70ea4b/e70629]"
       - "🇵🇹PT-78M-[75604c/043437]"
+      - "🇩🇪DE-39M-[7e3177/889918]"
       - "🇺🇸US-24M-[7f27b1/7ed428]"
       - "🇫🇮FI-338M-[88ce08/7ebeaf]"
       - "🇭🇰HK-28M-[960c47/efcffb]"
       - "🇫🇮FI-336M-[99e8f5/675c8e]"
       - "🇳🇴NO-200M-[a139fd/03630f]"
+      - "🇩🇪DE-277M-[a33312/bd8dab]"
+      - "🇩🇪DE-271M-[a7be2b/571be1]"
       - "🇭🇰HK-30M-[a822d8/7e01b2]"
       - "🇭🇰HK-25M-[a9b966/9d09f3]"
       - "🇭🇰HK-22M-[ab551d/2581c1]"
@@ -617,7 +775,9 @@ proxy-groups:
       - "🇭🇰HK-29M-[d56d7c/9dfcd3]"
       - "🇭🇰HK-20M-[d81966/f6b446]"
       - "🇭🇰HK-33M-[dae5b1/c22547]"
+      - "🇵🇱PL-270M-[dc3e88/e7cc71]"
       - "🇭🇰HK-21M-[e5005d/71e9db]"
+      - "🇩🇪DE-276M-[e96879/96b901]"
       - "🇭🇰HK-22M-[ead6bc/99c694]"
       - "🇭🇰HK-33M-[ee2064/a67d81]"
       - "🇺🇸US-35M-[efc909/7982a3]"
