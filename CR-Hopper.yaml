@@ -29,7 +29,7 @@ proxies:
     udp: true
     sni: "5e367597-tmm5c0-typ01r-1p0be.hk3.hyhuawei.com"
 
-  - name: "🇺🇸US-108M-[0ed7e7/0fd231]"
+  - name: "🇺🇸US-83M-[0ed7e7/0fd231]"
     type: "ss"
     server: "45.43.206.153"
     port: 19999
@@ -53,7 +53,7 @@ proxies:
       short-id: "bb97ca24454c4148"
     network: "tcp"
 
-  - name: "🇬🇧GB-151M-[1c49a6/fa01a8]"
+  - name: "🇬🇧GB-277M-[1c49a6/fa01a8]"
     type: "ss"
     server: "188.221.79.63"
     port: 19999
@@ -61,7 +61,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇺🇸US-276M-[1fa7d9/785340]"
+  - name: "🇺🇸US-220M-[1fa7d9/785340]"
     type: "ss"
     server: "173.232.201.9"
     port: 19999
@@ -69,7 +69,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 
-  - name: "🇫🇷FR-276M-[1fe705/9e6771]"
+  - name: "🇫🇷FR-149M-[1fe705/9e6771]"
     type: "vless"
     server: "151.101.38.72"
     port: 443
@@ -217,7 +217,7 @@ proxies:
       headers:
         Host: "75TfgW6TkQ.wvSmRjYWB5.wOrKERS.DEV"
 
-  - name: "🇩🇪DE-227M-[481d8c/2c462e]"
+  - name: "🇩🇪DE-276M-[481d8c/2c462e]"
     type: "vless"
     server: "146.75.57.35"
     port: 443
@@ -395,6 +395,18 @@ proxies:
     sni: "311648fa-tm3mo0-0-1rfon.hk3.hyhuawei.com"
     skip-cert-verify: true
 
+  - name: "🇳🇱NL-276M-[6addd1/0e642f]"
+    type: "vless"
+    server: "153.70.230.248"
+    port: 24445
+    uuid: "0a057259-8100-463e-ac67-3e48b708a080"
+    udp: true
+    encryption: "mlkem768x25519plus.native.1rtt.IZ2y_N4ECxrC8M8Ddrk6dB2bDg_Xxfssw3NGCSrWZxc"
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/stream"
+
   - name: "🇳🇱NL-277M-[6addd1/d99933]"
     type: "vless"
     server: "153.70.230.248"
@@ -473,6 +485,14 @@ proxies:
       path: "/stream/PANEL_ZEUS/2be88f1accda?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM"
       headers:
         Host: "amzihve0uvgs.l9z3peezungs.workers.dev"
+
+  - name: "🌐XX-276M-[93ca74/fe474a]"
+    type: "ss"
+    server: "92.60.79.147"
+    port: 1002
+    cipher: "2022-blake3-aes-256-gcm"
+    password: "+U/FFN/loJ3KrmpbILUUlETiCNqtV5LgeD/Bbhgd9mU=:/gHVpwT8A/MfbfRECgP/ZO1jboVUVViyFXOnNMDvZ9M="
+    udp: true
 
   - name: "🇭🇰HK-28M-[960c47/efcffb]"
     type: "hysteria2"
@@ -609,6 +629,15 @@ proxies:
     udp: true
     sni: "117776f2-tmm5c0-ttxkqc-e06r.hk3.hyhuawei.com"
 
+  - name: "🇭🇰HK-21M-[b731fa/db975a]"
+    type: "hysteria2"
+    server: "117776f2-tmm5c0-ttxkqc-e06r.hk3.hyhuawei.com"
+    port: 443
+    password: "861726bb-c61a-b0e0-99fa-5ddfdcf21902"
+    udp: true
+    sni: "117776f2-tmm5c0-ttxkqc-e06r.hk3.hyhuawei.com"
+    skip-cert-verify: true
+
   - name: "🇭🇰HK-26M-[c100df/571115]"
     type: "hysteria2"
     server: "794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com"
@@ -741,7 +770,7 @@ proxies:
     udp: true
     sni: "b08d347f-tmm5c0-tu0ezx-1m7l4.hk3.hyhuawei.com"
 
-  - name: "🇺🇸US-35M-[efc909/7982a3]"
+  - name: "🇺🇸US-31M-[efc909/7982a3]"
     type: "hysteria2"
     server: "129.153.220.80"
     port: 443
@@ -776,11 +805,11 @@ proxy-groups:
     proxies:
       - "🇺🇸US-186M-[044f99/17fec4]"
       - "🇭🇰HK-21M-[0bfc80/220c71]"
-      - "🇺🇸US-108M-[0ed7e7/0fd231]"
+      - "🇺🇸US-83M-[0ed7e7/0fd231]"
       - "🇩🇪DE-393M-[102ded/061400]"
-      - "🇬🇧GB-151M-[1c49a6/fa01a8]"
-      - "🇺🇸US-276M-[1fa7d9/785340]"
-      - "🇫🇷FR-276M-[1fe705/9e6771]"
+      - "🇬🇧GB-277M-[1c49a6/fa01a8]"
+      - "🇺🇸US-220M-[1fa7d9/785340]"
+      - "🇫🇷FR-149M-[1fe705/9e6771]"
       - "🇭🇰HK-23M-[20bc40/f3dbc3]"
       - "🇭🇰HK-22M-[2bb031/e66244]"
       - "🇭🇰HK-23M-[2e1d6f/d046a1]"
@@ -793,7 +822,7 @@ proxy-groups:
       - "🇩🇪DE-276M-[40e513/e1be4d]"
       - "🇫🇮FI-355M-[44a1ee/b7459e]"
       - "🇩🇪DE-353M-[460081/dadd84]"
-      - "🇩🇪DE-227M-[481d8c/2c462e]"
+      - "🇩🇪DE-276M-[481d8c/2c462e]"
       - "🇩🇪DE-24M-[487a80/3cb17d]"
       - "🇺🇸US-24M-[4bf865/c26dae]"
       - "🇭🇰HK-100M-[57dec5/ea8ed4]"
@@ -809,6 +838,7 @@ proxy-groups:
       - "🇺🇸US-274M-[676e91/b2a5c4]"
       - "🇩🇪DE-316M-[67714a/227e9f]"
       - "🇭🇰HK-20M-[694661/45b61b]"
+      - "🇳🇱NL-276M-[6addd1/0e642f]"
       - "🇳🇱NL-277M-[6addd1/d99933]"
       - "🇭🇰HK-35M-[6cd533/f8d560]"
       - "🇭🇰HK-33M-[707e97/3a4214]"
@@ -817,6 +847,7 @@ proxy-groups:
       - "🇩🇪DE-39M-[7e3177/889918]"
       - "🇺🇸US-24M-[7f27b1/7ed428]"
       - "🇫🇮FI-338M-[88ce08/7ebeaf]"
+      - "🌐XX-276M-[93ca74/fe474a]"
       - "🇭🇰HK-28M-[960c47/efcffb]"
       - "🇫🇮FI-336M-[99e8f5/675c8e]"
       - "🇳🇴NO-200M-[a139fd/03630f]"
@@ -830,6 +861,7 @@ proxy-groups:
       - "🇭🇰HK-27M-[b208fe/35733f]"
       - "🇭🇰HK-78M-[b4e148/c443a4]"
       - "🇭🇰HK-31M-[b731fa/a7be7f]"
+      - "🇭🇰HK-21M-[b731fa/db975a]"
       - "🇭🇰HK-26M-[c100df/571115]"
       - "🇩🇪DE-111M-[c16a1d/9823a6]"
       - "🇭🇰HK-25M-[c9bfbe/4b0da4]"
@@ -844,7 +876,7 @@ proxy-groups:
       - "🇩🇪DE-276M-[e96879/96b901]"
       - "🇭🇰HK-22M-[ead6bc/99c694]"
       - "🇭🇰HK-33M-[ee2064/a67d81]"
-      - "🇺🇸US-35M-[efc909/7982a3]"
+      - "🇺🇸US-31M-[efc909/7982a3]"
       - "🇩🇪DE-208M-[ff0227/950454]"
 
 rules:
